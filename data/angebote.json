@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-11T20:27:31.125Z",
+  "generated_at": "2026-12-12T19:16:53.218Z",
   "source": "marktguru.de (inoffizielle API)",
   "query": "bier",
   "region_count": 20,
-  "offer_count": 1530,
+  "offer_count": 1397,
   "regionen": [
     {
       "stadt": "Köln",
       "plz": "50667",
       "lat": 50.9384,
       "lon": 6.9598,
-      "anzahl": 67,
+      "anzahl": 60,
       "angebote": [
         {
           "produkt": "Pils",
@@ -78,20 +78,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.78,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Biermischgetränke",
-          "marke": "Karlsberg MiXery",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 0.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.98,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -310,20 +296,6 @@
           "produkt": "Bier",
           "marke": "Corona Extra",
           "haendler": [
-            "Kaufland"
-          ],
-          "preis": 5.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.81,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Corona Extra",
-          "haendler": [
             "trinkgut"
           ],
           "preis": 6.49,
@@ -364,34 +336,6 @@
         },
         {
           "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pilsener",
-          "marke": "König Pilsener",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
           "marke": "Warsteiner",
           "haendler": [
             "REWE"
@@ -415,20 +359,6 @@
           "einheit": "Liter",
           "grundpreis": 1,
           "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Premium Pilsener",
-          "marke": "Warsteiner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-09",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
         },
@@ -657,20 +587,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Helles Lagerbier",
-          "marke": "Benediktiner Weissbier",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Czech Premium Lager",
           "marke": "Budweiser Budvar (CZ)",
           "haendler": [
@@ -713,22 +629,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Original",
-          "marke": "Heineken",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 14.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.87,
-          "gueltig_von": "2026-12-09",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Weißbier",
-          "marke": "Franziskaner",
+          "produkt": "Hell",
+          "marke": "Bayreuther Brauhaus",
           "haendler": [
             "REWE"
           ],
@@ -741,8 +643,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Hell",
-          "marke": "Bayreuther Brauhaus",
+          "produkt": "Weißbier",
+          "marke": "Franziskaner",
           "haendler": [
             "REWE"
           ],
@@ -764,6 +666,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Beck's",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.5,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -811,20 +727,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 14.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.5,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Kölsch",
           "marke": "Reissdorf",
           "haendler": [
@@ -851,6 +753,104 @@
           "gueltig_von": "2026-11-28",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
+        },
+        {
+          "produkt": "1874 Premium Lager",
+          "marke": "Kozel",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 17.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.8,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Stubbi",
+          "marke": "Bitburger",
+          "haendler": [
+            "REWE"
+          ],
+          "preis": 18.98,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.44,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Stubbi",
+          "marke": "Bitburger",
+          "haendler": [
+            "REWE"
+          ],
+          "preis": 18.98,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.44,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Helles Vollbier",
+          "marke": "Hofbräu München",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 18.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.9,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bud",
+          "marke": "Anheuser Busch",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 19.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.78,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Extra",
+          "marke": "Corona Extra",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 21.95,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.61,
+          "gueltig_von": "2026-11-30",
+          "gueltig_bis": "2026-12-31",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Pils",
+          "marke": "Bitburger",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 21.98,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
         }
       ]
     },
@@ -859,22 +859,8 @@
       "plz": "40210",
       "lat": 51.2204,
       "lon": 6.7925,
-      "anzahl": 71,
+      "anzahl": 64,
       "angebote": [
-        {
-          "produkt": "Bud Beer",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.59,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.18,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
         {
           "produkt": "Pils",
           "marke": "Krombacher",
@@ -918,6 +904,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Premium Bier",
+          "marke": "Staropramen",
+          "haendler": [
+            "Thomas Philipps"
+          ],
+          "preis": 0.77,
+          "alt_preis": 0.95,
+          "einheit": "Liter",
+          "grundpreis": 1.54,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Vatertag"
+        },
+        {
           "produkt": "Bier",
           "marke": "Beck's",
           "haendler": [
@@ -941,20 +941,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.58,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Biermischgetränke",
-          "marke": "Karlsberg MiXery",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 0.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.98,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -1159,20 +1145,6 @@
           "produkt": "Bier",
           "marke": "Corona Extra",
           "haendler": [
-            "Kaufland"
-          ],
-          "preis": 5.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.81,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Corona Extra",
-          "haendler": [
             "trinkgut"
           ],
           "preis": 6.49,
@@ -1213,34 +1185,6 @@
         },
         {
           "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pilsener",
-          "marke": "König Pilsener",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
           "marke": "Warsteiner",
           "haendler": [
             "REWE"
@@ -1250,20 +1194,6 @@
           "einheit": "Liter",
           "grundpreis": 1,
           "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Premium Pilsener",
-          "marke": "Warsteiner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-09",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
         },
@@ -1534,20 +1464,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Helles Lagerbier",
-          "marke": "Benediktiner Weissbier",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Czech Premium Lager",
           "marke": "Budweiser Budvar (CZ)",
           "haendler": [
@@ -1590,16 +1506,16 @@
           "kategorie": "Vatertag"
         },
         {
-          "produkt": "Original",
-          "marke": "Heineken",
+          "produkt": "Hell",
+          "marke": "Bayreuther Brauhaus",
           "haendler": [
-            "Kaufland"
+            "REWE"
           ],
           "preis": 14.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 1.87,
-          "gueltig_von": "2026-12-09",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
         },
@@ -1618,15 +1534,15 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Hell",
-          "marke": "Bayreuther Brauhaus",
+          "produkt": "Pils",
+          "marke": "Beck's",
           "haendler": [
-            "REWE"
+            "trinkgut"
           ],
           "preis": 14.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 1.5,
+          "grundpreis": 2.5,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -1674,20 +1590,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 14.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.5,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Kölsch",
           "marke": "Reissdorf",
           "haendler": [
@@ -1700,6 +1602,104 @@
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bierfass",
+          "marke": "Desperados",
+          "haendler": [
+            "Lidl"
+          ],
+          "preis": 15.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 3.2,
+          "gueltig_von": "2026-11-28",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "1874 Premium Lager",
+          "marke": "Kozel",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 17.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.8,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Stubbi",
+          "marke": "Bitburger",
+          "haendler": [
+            "REWE"
+          ],
+          "preis": 18.98,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.44,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Helles Vollbier",
+          "marke": "Hofbräu München",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 18.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.9,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bud",
+          "marke": "Anheuser Busch",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 19.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.78,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Extra",
+          "marke": "Corona Extra",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 21.95,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.61,
+          "gueltig_von": "2026-11-30",
+          "gueltig_bis": "2026-12-31",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Rotbier",
+          "marke": "König Pilsener",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 21.98,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
         }
       ]
     },
@@ -1708,7 +1708,7 @@
       "plz": "44137",
       "lat": 51.5142,
       "lon": 7.4653,
-      "anzahl": 83,
+      "anzahl": 76,
       "angebote": [
         {
           "produkt": "Pils",
@@ -1720,20 +1720,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.1,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bud Beer",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.59,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.18,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -1765,6 +1751,20 @@
           "gueltig_von": "2026-12-09",
           "gueltig_bis": "2026-12-16",
           "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Bier",
+          "marke": "Staropramen",
+          "haendler": [
+            "Thomas Philipps"
+          ],
+          "preis": 0.77,
+          "alt_preis": 0.95,
+          "einheit": "Liter",
+          "grundpreis": 1.54,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Vatertag"
         },
         {
           "produkt": "Bier",
@@ -1804,20 +1804,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.58,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Biermischgetränke",
-          "marke": "Karlsberg MiXery",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 0.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.98,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -2092,20 +2078,6 @@
           "produkt": "Bier",
           "marke": "Corona Extra",
           "haendler": [
-            "Kaufland"
-          ],
-          "preis": 5.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.81,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Corona Extra",
-          "haendler": [
             "trinkgut"
           ],
           "preis": 6.49,
@@ -2174,34 +2146,6 @@
         },
         {
           "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pilsener",
-          "marke": "König Pilsener",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
           "marke": "Warsteiner",
           "haendler": [
             "REWE Dortmund"
@@ -2257,20 +2201,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pilsener",
-          "marke": "Warsteiner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-09",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bier",
           "marke": "Jever",
           "haendler": [
@@ -2286,7 +2216,7 @@
         },
         {
           "produkt": "Pils",
-          "marke": "König Pilsener",
+          "marke": "Beck's",
           "haendler": [
             "REWE Dortmund"
           ],
@@ -2300,7 +2230,7 @@
         },
         {
           "produkt": "Pils",
-          "marke": "Beck's",
+          "marke": "König Pilsener",
           "haendler": [
             "REWE Dortmund"
           ],
@@ -2495,20 +2425,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Helles Lagerbier",
-          "marke": "Benediktiner Weissbier",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Czech Premium Lager",
           "marke": "Budweiser Budvar (CZ)",
           "haendler": [
@@ -2549,6 +2465,90 @@
           "gueltig_von": "2026-12-10",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Vatertag"
+        },
+        {
+          "produkt": "Pülleken Helles",
+          "marke": "Veltins",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.77,
+          "gueltig_von": "2026-12-10",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Vatertag"
+        },
+        {
+          "produkt": "Weißbier",
+          "marke": "Franziskaner",
+          "haendler": [
+            "REWE Dortmund"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Hell",
+          "marke": "Bayreuther Brauhaus",
+          "haendler": [
+            "akzenta"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Hell",
+          "marke": "Bayreuther Brauhaus",
+          "haendler": [
+            "boni Center"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Hell",
+          "marke": "Bayreuther Brauhaus",
+          "haendler": [
+            "REWE Dortmund"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Oberdorfer Helles",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
         }
       ]
     },
@@ -2557,7 +2557,7 @@
       "plz": "45127",
       "lat": 51.4566,
       "lon": 7.0123,
-      "anzahl": 84,
+      "anzahl": 77,
       "angebote": [
         {
           "produkt": "Pils",
@@ -2569,20 +2569,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.1,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bud Beer",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.59,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.18,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -2614,6 +2600,20 @@
           "gueltig_von": "2026-12-09",
           "gueltig_bis": "2026-12-16",
           "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Bier",
+          "marke": "Staropramen",
+          "haendler": [
+            "Thomas Philipps"
+          ],
+          "preis": 0.77,
+          "alt_preis": 0.95,
+          "einheit": "Liter",
+          "grundpreis": 1.54,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Vatertag"
         },
         {
           "produkt": "Bier",
@@ -2653,20 +2653,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.58,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Biermischgetränke",
-          "marke": "Karlsberg MiXery",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 0.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.98,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -2927,20 +2913,6 @@
           "produkt": "Bier",
           "marke": "Corona Extra",
           "haendler": [
-            "Kaufland"
-          ],
-          "preis": 5.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.81,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Corona Extra",
-          "haendler": [
             "trinkgut"
           ],
           "preis": 6.49,
@@ -2995,34 +2967,6 @@
         },
         {
           "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pilsener",
-          "marke": "König Pilsener",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
           "marke": "Warsteiner",
           "haendler": [
             "REWE"
@@ -3064,17 +3008,17 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pilsener",
-          "marke": "Warsteiner",
+          "produkt": "Bier",
+          "marke": "Jever",
           "haendler": [
-            "Kaufland"
+            "EDEKA Foodservice"
           ],
           "preis": 10.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-09",
-          "gueltig_bis": "2026-12-12",
+          "grundpreis": 1.39,
+          "gueltig_von": "2026-11-30",
+          "gueltig_bis": "2026-12-31",
           "kategorie": "Bier"
         },
         {
@@ -3087,20 +3031,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.1,
-          "gueltig_von": "2026-11-30",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Jever",
-          "haendler": [
-            "EDEKA Foodservice"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.39,
           "gueltig_von": "2026-11-30",
           "gueltig_bis": "2026-12-31",
           "kategorie": "Bier"
@@ -3121,7 +3051,7 @@
         },
         {
           "produkt": "Pils",
-          "marke": "König Pilsener",
+          "marke": "Beck's",
           "haendler": [
             "REWE Dortmund"
           ],
@@ -3135,7 +3065,7 @@
         },
         {
           "produkt": "Pils",
-          "marke": "Beck's",
+          "marke": "König Pilsener",
           "haendler": [
             "REWE Dortmund"
           ],
@@ -3372,10 +3302,10 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Helles Lagerbier",
-          "marke": "Benediktiner Weissbier",
+          "produkt": "Czech Premium Lager",
+          "marke": "Budweiser Budvar (CZ)",
           "haendler": [
-            "Kaufland"
+            "REWE"
           ],
           "preis": 13.99,
           "alt_preis": null,
@@ -3389,12 +3319,82 @@
           "produkt": "Czech Premium Lager",
           "marke": "Budweiser Budvar (CZ)",
           "haendler": [
-            "REWE"
+            "REWE Dortmund"
           ],
           "preis": 13.99,
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.4,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Kulmbacher Mönchshof",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.12,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Alt",
+          "marke": "Bolten",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.4,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Vatertag"
+        },
+        {
+          "produkt": "Hell",
+          "marke": "Bayreuther Brauhaus",
+          "haendler": [
+            "REWE"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Weißbier",
+          "marke": "Franziskaner",
+          "haendler": [
+            "REWE"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Weißbier",
+          "marke": "Franziskaner",
+          "haendler": [
+            "REWE Dortmund"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -3406,22 +3406,8 @@
       "plz": "47051",
       "lat": 51.4316,
       "lon": 6.7626,
-      "anzahl": 76,
+      "anzahl": 69,
       "angebote": [
-        {
-          "produkt": "Bud Beer",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.59,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.18,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
         {
           "produkt": "Pils",
           "marke": "Krombacher",
@@ -3465,6 +3451,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Premium Bier",
+          "marke": "Staropramen",
+          "haendler": [
+            "Thomas Philipps"
+          ],
+          "preis": 0.77,
+          "alt_preis": 0.95,
+          "einheit": "Liter",
+          "grundpreis": 1.54,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Vatertag"
+        },
+        {
           "produkt": "Bier",
           "marke": "Beck's",
           "haendler": [
@@ -3502,20 +3502,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.58,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Biermischgetränke",
-          "marke": "Karlsberg MiXery",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 0.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.98,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -3734,20 +3720,6 @@
           "produkt": "Bier",
           "marke": "Corona Extra",
           "haendler": [
-            "Kaufland"
-          ],
-          "preis": 5.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.81,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Corona Extra",
-          "haendler": [
             "trinkgut"
           ],
           "preis": 6.49,
@@ -3802,23 +3774,9 @@
         },
         {
           "produkt": "Pils",
-          "marke": "Beck's",
+          "marke": "Warsteiner",
           "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pilsener",
-          "marke": "König Pilsener",
-          "haendler": [
-            "Kaufland"
+            "REWE Dortmund"
           ],
           "preis": 9.99,
           "alt_preis": null,
@@ -3843,34 +3801,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Warsteiner",
-          "haendler": [
-            "REWE Dortmund"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Premium Pilsener",
-          "marke": "Warsteiner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-09",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bier",
           "marke": "Jever",
           "haendler": [
@@ -3886,7 +3816,7 @@
         },
         {
           "produkt": "Pils",
-          "marke": "König Pilsener",
+          "marke": "Beck's",
           "haendler": [
             "REWE Dortmund"
           ],
@@ -3900,7 +3830,7 @@
         },
         {
           "produkt": "Pils",
-          "marke": "Beck's",
+          "marke": "König Pilsener",
           "haendler": [
             "REWE Dortmund"
           ],
@@ -4090,7 +4020,7 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.3,
-          "gueltig_von": "2026-12-11",
+          "gueltig_von": "2026-12-09",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
         },
@@ -4104,7 +4034,7 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.3,
-          "gueltig_von": "2026-12-09",
+          "gueltig_von": "2026-12-11",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
         },
@@ -4137,20 +4067,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
-          "marke": "Hasseröder",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 12.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.17,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Pilsener",
           "marke": "Flensburger",
           "haendler": [
@@ -4165,15 +4081,15 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Helles Lagerbier",
-          "marke": "Benediktiner Weissbier",
+          "produkt": "Premium Pils",
+          "marke": "Hasseröder",
           "haendler": [
-            "Kaufland"
+            "trinkgut"
           ],
-          "preis": 13.99,
+          "preis": 12.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 1.4,
+          "grundpreis": 2.17,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -4221,20 +4137,6 @@
           "kategorie": "Vatertag"
         },
         {
-          "produkt": "Original",
-          "marke": "Heineken",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 14.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.87,
-          "gueltig_von": "2026-12-09",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Weißbier",
           "marke": "Franziskaner",
           "haendler": [
@@ -4247,6 +4149,104 @@
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
+        },
+        {
+          "produkt": "Hell",
+          "marke": "Bayreuther Brauhaus",
+          "haendler": [
+            "REWE Dortmund"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Oberdorfer Helles",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Beck's",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Helles Lager",
+          "marke": "Veltins",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.27,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Hefe-Weißbier",
+          "marke": "Paulaner",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Weißbier",
+          "marke": "Erdinger Brauhaus",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Moritz Fiege",
+          "haendler": [
+            "REWE Dortmund"
+          ],
+          "preis": 15.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.6,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
         }
       ]
     },
@@ -4255,7 +4255,7 @@
       "plz": "44787",
       "lat": 51.4818,
       "lon": 7.2162,
-      "anzahl": 81,
+      "anzahl": 74,
       "angebote": [
         {
           "produkt": "Pils",
@@ -4267,20 +4267,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.1,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bud Beer",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.59,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.18,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -4312,6 +4298,20 @@
           "gueltig_von": "2026-12-09",
           "gueltig_bis": "2026-12-16",
           "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Bier",
+          "marke": "Staropramen",
+          "haendler": [
+            "Thomas Philipps"
+          ],
+          "preis": 0.77,
+          "alt_preis": 0.95,
+          "einheit": "Liter",
+          "grundpreis": 1.54,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Vatertag"
         },
         {
           "produkt": "Bier",
@@ -4351,20 +4351,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.58,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Biermischgetränke",
-          "marke": "Karlsberg MiXery",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 0.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.98,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -4625,20 +4611,6 @@
           "produkt": "Bier",
           "marke": "Corona Extra",
           "haendler": [
-            "Kaufland"
-          ],
-          "preis": 5.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.81,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Corona Extra",
-          "haendler": [
             "REWE Dortmund"
           ],
           "preis": 5.99,
@@ -4707,48 +4679,6 @@
         },
         {
           "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pilsener",
-          "marke": "König Pilsener",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Hell",
-          "marke": "Schmackes",
-          "haendler": [
-            "REWE Dortmund"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.51,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
           "marke": "Warsteiner",
           "haendler": [
             "REWE Dortmund"
@@ -4776,6 +4706,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Hell",
+          "marke": "Schmackes",
+          "haendler": [
+            "REWE Dortmund"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.51,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
@@ -4786,20 +4730,6 @@
           "einheit": "Liter",
           "grundpreis": 1.05,
           "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Premium Pilsener",
-          "marke": "Warsteiner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-09",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
         },
@@ -4833,7 +4763,7 @@
         },
         {
           "produkt": "Pils",
-          "marke": "König Pilsener",
+          "marke": "Beck's",
           "haendler": [
             "REWE Dortmund"
           ],
@@ -4847,7 +4777,7 @@
         },
         {
           "produkt": "Pils",
-          "marke": "Beck's",
+          "marke": "König Pilsener",
           "haendler": [
             "REWE Dortmund"
           ],
@@ -5042,20 +4972,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
-          "marke": "Hasseröder",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 12.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.17,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Pilsener",
           "marke": "Flensburger",
           "haendler": [
@@ -5065,6 +4981,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.97,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Pils",
+          "marke": "Hasseröder",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 12.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.17,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -5084,15 +5014,85 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Helles Lagerbier",
-          "marke": "Benediktiner Weissbier",
+          "produkt": "Czech Premium Lager",
+          "marke": "Budweiser Budvar (CZ)",
           "haendler": [
-            "Kaufland"
+            "REWE Dortmund"
           ],
           "preis": 13.99,
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.4,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Kulmbacher Mönchshof",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.12,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Weißbier",
+          "marke": "Franziskaner",
+          "haendler": [
+            "REWE Dortmund"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Hell",
+          "marke": "Bayreuther Brauhaus",
+          "haendler": [
+            "boni Center"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Hell",
+          "marke": "Bayreuther Brauhaus",
+          "haendler": [
+            "REWE Dortmund"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Oberdorfer Helles",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -5104,7 +5104,7 @@
       "plz": "42103",
       "lat": 51.2562,
       "lon": 7.1508,
-      "anzahl": 65,
+      "anzahl": 58,
       "angebote": [
         {
           "produkt": "Pils",
@@ -5116,20 +5116,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.1,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bud Beer",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.59,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.18,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -5177,6 +5163,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Premium Bier",
+          "marke": "Staropramen",
+          "haendler": [
+            "Thomas Philipps"
+          ],
+          "preis": 0.77,
+          "alt_preis": 0.95,
+          "einheit": "Liter",
+          "grundpreis": 1.54,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Vatertag"
+        },
+        {
           "produkt": "Bier",
           "marke": "Beck's",
           "haendler": [
@@ -5214,20 +5214,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.58,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Biermischgetränke",
-          "marke": "Karlsberg MiXery",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 0.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.98,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -5390,20 +5376,6 @@
           "produkt": "Bier",
           "marke": "Corona Extra",
           "haendler": [
-            "Kaufland"
-          ],
-          "preis": 5.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.81,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Corona Extra",
-          "haendler": [
             "trinkgut"
           ],
           "preis": 6.49,
@@ -5486,34 +5458,6 @@
         },
         {
           "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pilsener",
-          "marke": "König Pilsener",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
           "marke": "Warsteiner",
           "haendler": [
             "akzenta"
@@ -5537,20 +5481,6 @@
           "einheit": "Liter",
           "grundpreis": 1.05,
           "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Premium Pilsener",
-          "marke": "Warsteiner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-09",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
         },
@@ -5723,20 +5653,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
-          "marke": "Hasseröder",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 12.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.17,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Pilsener",
           "marke": "Flensburger",
           "haendler": [
@@ -5751,15 +5667,15 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Helles Lagerbier",
-          "marke": "Benediktiner Weissbier",
+          "produkt": "Premium Pils",
+          "marke": "Hasseröder",
           "haendler": [
-            "Kaufland"
+            "trinkgut"
           ],
-          "preis": 13.99,
+          "preis": 12.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 1.4,
+          "grundpreis": 2.17,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -5793,20 +5709,6 @@
           "kategorie": "Vatertag"
         },
         {
-          "produkt": "Original",
-          "marke": "Heineken",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 14.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.87,
-          "gueltig_von": "2026-12-09",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Hell",
           "marke": "Bayreuther Brauhaus",
           "haendler": [
@@ -5830,6 +5732,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Beck's",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.5,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -5872,20 +5788,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.5,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 14.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.5,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -5945,6 +5847,76 @@
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bud",
+          "marke": "Anheuser Busch",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 19.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.78,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsener",
+          "marke": "Veltins",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 20,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Extra",
+          "marke": "Corona Extra",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 21.95,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.61,
+          "gueltig_von": "2026-11-30",
+          "gueltig_bis": "2026-12-31",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Alt",
+          "marke": "Diebels",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 22,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Pils",
+          "marke": "Bitburger",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 22.98,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.15,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
         }
       ]
     },
@@ -5953,7 +5925,7 @@
       "plz": "33602",
       "lat": 52.0211,
       "lon": 8.5347,
-      "anzahl": 90,
+      "anzahl": 83,
       "angebote": [
         {
           "produkt": "5,0 Original Pils",
@@ -6077,20 +6049,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.58,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Biermischgetränke",
-          "marke": "Karlsberg MiXery",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 0.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.98,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -6335,20 +6293,6 @@
         },
         {
           "produkt": "Bier",
-          "marke": "Corona Extra",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 5.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.81,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
           "marke": "Maisel & Friends",
           "haendler": [
             "Combi"
@@ -6405,34 +6349,6 @@
         },
         {
           "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pilsener",
-          "marke": "König Pilsener",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
           "marke": "Warsteiner",
           "haendler": [
             "REWE"
@@ -6442,20 +6358,6 @@
           "einheit": "Liter",
           "grundpreis": 1,
           "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Premium Pilsener",
-          "marke": "Warsteiner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-09",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
         },
@@ -6530,20 +6432,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Herforder",
-          "haendler": [
-            "Netto Marken-Discount"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.23,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Pilsener",
           "marke": "Warsteiner",
           "haendler": [
@@ -6553,6 +6441,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.39,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Herforder",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.23,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -6645,7 +6547,7 @@
           "produkt": "Bier",
           "marke": "Paulaner",
           "haendler": [
-            "EDEKA Foodservice"
+            "Handelshof"
           ],
           "preis": 11.99,
           "alt_preis": null,
@@ -6659,7 +6561,7 @@
           "produkt": "Bier",
           "marke": "Paulaner",
           "haendler": [
-            "Handelshof"
+            "EDEKA Foodservice"
           ],
           "preis": 11.99,
           "alt_preis": null,
@@ -6768,6 +6670,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Pilsener",
+          "marke": "Flensburger",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 12.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.97,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Premium Pils",
           "marke": "Hasseröder",
           "haendler": [
@@ -6782,15 +6698,71 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "Flensburger",
+          "produkt": "Pülleken Helles",
+          "marke": "Veltins",
           "haendler": [
-            "trinkgut"
+            "Netto Marken-Discount"
           ],
           "preis": 12.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 1.97,
+          "grundpreis": 1.64,
+          "gueltig_von": "2026-12-09",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Vatertag"
+        },
+        {
+          "produkt": "Czech Premium Lager",
+          "marke": "Budweiser Budvar (CZ)",
+          "haendler": [
+            "REWE"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.4,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Schwarzbier",
+          "marke": "Köstritzer",
+          "haendler": [
+            "Combi"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.4,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Kellerbier",
+          "marke": "Kulmbacher Mönchshof",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.4,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Kulmbacher Mönchshof",
+          "haendler": [
+            "Combi"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.4,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -6802,7 +6774,7 @@
       "plz": "53111",
       "lat": 50.7339,
       "lon": 7.0997,
-      "anzahl": 64,
+      "anzahl": 57,
       "angebote": [
         {
           "produkt": "Pils",
@@ -6870,20 +6842,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.78,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Biermischgetränke",
-          "marke": "Karlsberg MiXery",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 0.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.98,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -7102,20 +7060,6 @@
           "produkt": "Bier",
           "marke": "Corona Extra",
           "haendler": [
-            "Kaufland"
-          ],
-          "preis": 5.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.81,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Corona Extra",
-          "haendler": [
             "trinkgut"
           ],
           "preis": 6.49,
@@ -7156,34 +7100,6 @@
         },
         {
           "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pilsener",
-          "marke": "König Pilsener",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
           "marke": "Warsteiner",
           "haendler": [
             "REWE"
@@ -7193,20 +7109,6 @@
           "einheit": "Liter",
           "grundpreis": 1,
           "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Premium Pilsener",
-          "marke": "Warsteiner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-09",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
         },
@@ -7421,20 +7323,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Helles Lagerbier",
-          "marke": "Benediktiner Weissbier",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Czech Premium Lager",
           "marke": "Budweiser Budvar (CZ)",
           "haendler": [
@@ -7477,22 +7365,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Original",
-          "marke": "Heineken",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 14.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.87,
-          "gueltig_von": "2026-12-09",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Weißbier",
-          "marke": "Franziskaner",
+          "produkt": "Hell",
+          "marke": "Bayreuther Brauhaus",
           "haendler": [
             "REWE"
           ],
@@ -7505,8 +7379,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Hell",
-          "marke": "Bayreuther Brauhaus",
+          "produkt": "Weißbier",
+          "marke": "Franziskaner",
           "haendler": [
             "REWE"
           ],
@@ -7640,6 +7514,62 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.44,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Helles Vollbier",
+          "marke": "Hofbräu München",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 18.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.9,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bud",
+          "marke": "Anheuser Busch",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 19.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.78,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Extra",
+          "marke": "Corona Extra",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 21.95,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.61,
+          "gueltig_von": "2026-11-30",
+          "gueltig_bis": "2026-12-31",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Pils",
+          "marke": "Bitburger",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 21.98,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -8089,7 +8019,7 @@
         },
         {
           "produkt": "Pils",
-          "marke": "König Pilsener",
+          "marke": "Beck's",
           "haendler": [
             "REWE Dortmund"
           ],
@@ -8103,7 +8033,7 @@
         },
         {
           "produkt": "Pils",
-          "marke": "Beck's",
+          "marke": "König Pilsener",
           "haendler": [
             "REWE Dortmund"
           ],
@@ -8340,8 +8270,8 @@
           "kategorie": "Vatertag"
         },
         {
-          "produkt": "Weißbier",
-          "marke": "Franziskaner",
+          "produkt": "Hell",
+          "marke": "Bayreuther Brauhaus",
           "haendler": [
             "REWE"
           ],
@@ -8354,8 +8284,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Hell",
-          "marke": "Bayreuther Brauhaus",
+          "produkt": "Weißbier",
+          "marke": "Franziskaner",
           "haendler": [
             "REWE"
           ],
@@ -8500,7 +8430,7 @@
       "plz": "52062",
       "lat": 50.7753,
       "lon": 6.0839,
-      "anzahl": 57,
+      "anzahl": 50,
       "angebote": [
         {
           "produkt": "Pils",
@@ -8554,20 +8484,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.78,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Biermischgetränke",
-          "marke": "Karlsberg MiXery",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 0.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.98,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -8772,20 +8688,6 @@
           "produkt": "Bier",
           "marke": "Corona Extra",
           "haendler": [
-            "Kaufland"
-          ],
-          "preis": 5.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.81,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Corona Extra",
-          "haendler": [
             "trinkgut"
           ],
           "preis": 6.49,
@@ -8826,34 +8728,6 @@
         },
         {
           "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pilsener",
-          "marke": "König Pilsener",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
           "marke": "Warsteiner",
           "haendler": [
             "REWE"
@@ -8863,20 +8737,6 @@
           "einheit": "Liter",
           "grundpreis": 1,
           "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Premium Pilsener",
-          "marke": "Warsteiner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-09",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
         },
@@ -9035,20 +8895,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Helles Lagerbier",
-          "marke": "Benediktiner Weissbier",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Czech Premium Lager",
           "marke": "Budweiser Budvar (CZ)",
           "haendler": [
@@ -9091,22 +8937,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Original",
-          "marke": "Heineken",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 14.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.87,
-          "gueltig_von": "2026-12-09",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Weißbier",
-          "marke": "Franziskaner",
+          "produkt": "Hell",
+          "marke": "Bayreuther Brauhaus",
           "haendler": [
             "REWE"
           ],
@@ -9119,8 +8951,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Hell",
-          "marke": "Bayreuther Brauhaus",
+          "produkt": "Weißbier",
+          "marke": "Franziskaner",
           "haendler": [
             "REWE"
           ],
@@ -9307,7 +9139,7 @@
       "plz": "41061",
       "lat": 51.1947,
       "lon": 6.4344,
-      "anzahl": 65,
+      "anzahl": 58,
       "angebote": [
         {
           "produkt": "Pils",
@@ -9375,20 +9207,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.58,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Biermischgetränke",
-          "marke": "Karlsberg MiXery",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 0.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.98,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -9579,20 +9397,6 @@
           "produkt": "Bier",
           "marke": "Corona Extra",
           "haendler": [
-            "Kaufland"
-          ],
-          "preis": 5.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.81,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Corona Extra",
-          "haendler": [
             "trinkgut"
           ],
           "preis": 6.49,
@@ -9633,34 +9437,6 @@
         },
         {
           "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pilsener",
-          "marke": "König Pilsener",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
           "marke": "Warsteiner",
           "haendler": [
             "REWE"
@@ -9670,20 +9446,6 @@
           "einheit": "Liter",
           "grundpreis": 1,
           "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Premium Pilsener",
-          "marke": "Warsteiner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-09",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
         },
@@ -9912,20 +9674,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Helles Lagerbier",
-          "marke": "Benediktiner Weissbier",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Czech Premium Lager",
           "marke": "Budweiser Budvar (CZ)",
           "haendler": [
@@ -9968,22 +9716,8 @@
           "kategorie": "Vatertag"
         },
         {
-          "produkt": "Original",
-          "marke": "Heineken",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 14.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.87,
-          "gueltig_von": "2026-12-09",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Weißbier",
-          "marke": "Franziskaner",
+          "produkt": "Hell",
+          "marke": "Bayreuther Brauhaus",
           "haendler": [
             "REWE"
           ],
@@ -9996,8 +9730,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Hell",
-          "marke": "Bayreuther Brauhaus",
+          "produkt": "Weißbier",
+          "marke": "Franziskaner",
           "haendler": [
             "REWE"
           ],
@@ -10148,6 +9882,76 @@
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
+        },
+        {
+          "produkt": "Extra",
+          "marke": "Corona Extra",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 21.95,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.61,
+          "gueltig_von": "2026-11-30",
+          "gueltig_bis": "2026-12-31",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsener",
+          "marke": "König Pilsener",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 21.98,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Pils",
+          "marke": "Bitburger",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 21.98,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Alt",
+          "marke": "Diebels",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 22,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Biber-Bettwäsche",
+          "marke": "Blerbaum",
+          "haendler": [
+            "Knuffmann"
+          ],
+          "preis": 29.99,
+          "alt_preis": 44.95,
+          "einheit": "Stück",
+          "grundpreis": 29.99,
+          "gueltig_von": "2026-12-01",
+          "gueltig_bis": "2026-12-23",
+          "kategorie": "Heimtextilien"
         }
       ]
     },
@@ -10156,7 +9960,7 @@
       "plz": "45879",
       "lat": 51.5099,
       "lon": 7.0963,
-      "anzahl": 76,
+      "anzahl": 69,
       "angebote": [
         {
           "produkt": "Pils",
@@ -10238,20 +10042,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.58,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Biermischgetränke",
-          "marke": "Karlsberg MiXery",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 0.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.98,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -10470,20 +10260,6 @@
           "produkt": "Bier",
           "marke": "Corona Extra",
           "haendler": [
-            "Kaufland"
-          ],
-          "preis": 5.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.81,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Corona Extra",
-          "haendler": [
             "trinkgut"
           ],
           "preis": 6.49,
@@ -10538,51 +10314,9 @@
         },
         {
           "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pilsener",
-          "marke": "König Pilsener",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
           "marke": "Warsteiner",
           "haendler": [
             "REWE"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
-          "marke": "Warsteiner",
-          "haendler": [
-            "REWE Dortmund"
           ],
           "preis": 9.99,
           "alt_preis": null,
@@ -10607,16 +10341,16 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pilsener",
+          "produkt": "Pils",
           "marke": "Warsteiner",
           "haendler": [
-            "Kaufland"
+            "REWE Dortmund"
           ],
-          "preis": 10.99,
+          "preis": 9.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-09",
+          "grundpreis": 1,
+          "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
         },
@@ -10650,7 +10384,7 @@
         },
         {
           "produkt": "Pils",
-          "marke": "König Pilsener",
+          "marke": "Beck's",
           "haendler": [
             "REWE Dortmund"
           ],
@@ -10664,7 +10398,7 @@
         },
         {
           "produkt": "Pils",
-          "marke": "Beck's",
+          "marke": "König Pilsener",
           "haendler": [
             "REWE Dortmund"
           ],
@@ -10873,20 +10607,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "Flensburger",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 12.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.97,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Premium Pils",
           "marke": "Hasseröder",
           "haendler": [
@@ -10901,15 +10621,15 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Helles Lagerbier",
-          "marke": "Benediktiner Weissbier",
+          "produkt": "Pilsener",
+          "marke": "Flensburger",
           "haendler": [
-            "Kaufland"
+            "trinkgut"
           ],
-          "preis": 13.99,
+          "preis": 12.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 1.4,
+          "grundpreis": 1.97,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -10957,16 +10677,16 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Original",
-          "marke": "Heineken",
+          "produkt": "Hell",
+          "marke": "Bayreuther Brauhaus",
           "haendler": [
-            "Kaufland"
+            "REWE"
           ],
           "preis": 14.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 1.87,
-          "gueltig_von": "2026-12-09",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
         },
@@ -10985,15 +10705,99 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Hell",
-          "marke": "Bayreuther Brauhaus",
+          "produkt": "Weißbier",
+          "marke": "Franziskaner",
           "haendler": [
-            "REWE"
+            "REWE Dortmund"
           ],
           "preis": 14.99,
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Hell",
+          "marke": "Bayreuther Brauhaus",
+          "haendler": [
+            "REWE Dortmund"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Oberdorfer Helles",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Helles Lager",
+          "marke": "Veltins",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.27,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Hefe-Weißbier",
+          "marke": "Paulaner",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Weißbier",
+          "marke": "Erdinger Brauhaus",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Beck's",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.5,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -11005,7 +10809,7 @@
       "plz": "47798",
       "lat": 51.3388,
       "lon": 6.5853,
-      "anzahl": 61,
+      "anzahl": 54,
       "angebote": [
         {
           "produkt": "Pils",
@@ -11073,20 +10877,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.58,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Biermischgetränke",
-          "marke": "Karlsberg MiXery",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 0.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.98,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -11235,20 +11025,6 @@
           "produkt": "Bier",
           "marke": "Corona Extra",
           "haendler": [
-            "Kaufland"
-          ],
-          "preis": 5.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.81,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Corona Extra",
-          "haendler": [
             "trinkgut"
           ],
           "preis": 6.49,
@@ -11289,34 +11065,6 @@
         },
         {
           "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pilsener",
-          "marke": "König Pilsener",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
           "marke": "Warsteiner",
           "haendler": [
             "REWE"
@@ -11326,20 +11074,6 @@
           "einheit": "Liter",
           "grundpreis": 1,
           "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Premium Pilsener",
-          "marke": "Warsteiner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-09",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
         },
@@ -11568,20 +11302,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Helles Lagerbier",
-          "marke": "Benediktiner Weissbier",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Czech Premium Lager",
           "marke": "Budweiser Budvar (CZ)",
           "haendler": [
@@ -11624,16 +11344,16 @@
           "kategorie": "Vatertag"
         },
         {
-          "produkt": "Original",
-          "marke": "Heineken",
+          "produkt": "Hell",
+          "marke": "Bayreuther Brauhaus",
           "haendler": [
-            "Kaufland"
+            "REWE"
           ],
           "preis": 14.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 1.87,
-          "gueltig_von": "2026-12-09",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
         },
@@ -11652,15 +11372,15 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Hell",
-          "marke": "Bayreuther Brauhaus",
+          "produkt": "Pils",
+          "marke": "Beck's",
           "haendler": [
-            "REWE"
+            "trinkgut"
           ],
           "preis": 14.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 1.5,
+          "grundpreis": 2.5,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -11703,20 +11423,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.5,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 14.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.5,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -11806,8 +11512,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "König Pilsener",
+          "produkt": "Premium Pils",
+          "marke": "Bitburger",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -11820,8 +11526,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
+          "produkt": "Pilsener",
+          "marke": "König Pilsener",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -11846,6 +11552,20 @@
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
+        },
+        {
+          "produkt": "Biber-Bettwäsche",
+          "marke": "Blerbaum",
+          "haendler": [
+            "Knuffmann"
+          ],
+          "preis": 29.99,
+          "alt_preis": 44.95,
+          "einheit": "Stück",
+          "grundpreis": 29.99,
+          "gueltig_von": "2026-12-01",
+          "gueltig_bis": "2026-12-23",
+          "kategorie": "Heimtextilien"
         }
       ]
     },
@@ -11854,7 +11574,7 @@
       "plz": "58095",
       "lat": 51.3671,
       "lon": 7.4633,
-      "anzahl": 95,
+      "anzahl": 88,
       "angebote": [
         {
           "produkt": "Pils",
@@ -11936,20 +11656,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.58,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Biermischgetränke",
-          "marke": "Karlsberg MiXery",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 0.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.98,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -12194,20 +11900,6 @@
         },
         {
           "produkt": "Bier",
-          "marke": "Corona Extra",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 5.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.81,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
           "marke": "Guinness",
           "haendler": [
             "Getränke Hoffmann"
@@ -12319,34 +12011,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pilsener",
-          "marke": "König Pilsener",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Hell",
           "marke": "Schmackes",
           "haendler": [
@@ -12403,20 +12067,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pilsener",
-          "marke": "Warsteiner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-09",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bier",
           "marke": "Jever",
           "haendler": [
@@ -12432,7 +12082,7 @@
         },
         {
           "produkt": "Pils",
-          "marke": "König Pilsener",
+          "marke": "Beck's",
           "haendler": [
             "REWE Dortmund"
           ],
@@ -12446,7 +12096,7 @@
         },
         {
           "produkt": "Pils",
-          "marke": "Beck's",
+          "marke": "König Pilsener",
           "haendler": [
             "REWE Dortmund"
           ],
@@ -12695,6 +12345,76 @@
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Pils",
+          "marke": "Hasseröder",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 12.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.17,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsener",
+          "marke": "Flensburger",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 12.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.97,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Czech Premium Lager",
+          "marke": "Budweiser Budvar (CZ)",
+          "haendler": [
+            "REWE Dortmund"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.4,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Alt",
+          "marke": "Frankenheim",
+          "haendler": [
+            "Getränke Hoffmann"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.4,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Kulmbacher Mönchshof",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.12,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
         }
       ]
     },
@@ -12703,7 +12423,7 @@
       "plz": "59065",
       "lat": 51.6739,
       "lon": 7.815,
-      "anzahl": 76,
+      "anzahl": 69,
       "angebote": [
         {
           "produkt": "Pils",
@@ -12715,20 +12435,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.1,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bud Beer",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.59,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.18,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -12760,6 +12466,20 @@
           "gueltig_von": "2026-12-09",
           "gueltig_bis": "2026-12-16",
           "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Bier",
+          "marke": "Staropramen",
+          "haendler": [
+            "Thomas Philipps"
+          ],
+          "preis": 0.77,
+          "alt_preis": 0.95,
+          "einheit": "Liter",
+          "grundpreis": 1.54,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Vatertag"
         },
         {
           "produkt": "Bier",
@@ -12799,20 +12519,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.58,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Biermischgetränke",
-          "marke": "Karlsberg MiXery",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 0.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.98,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -13031,20 +12737,6 @@
           "produkt": "Bier",
           "marke": "Corona Extra",
           "haendler": [
-            "Kaufland"
-          ],
-          "preis": 5.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.81,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Corona Extra",
-          "haendler": [
             "trinkgut"
           ],
           "preis": 6.49,
@@ -13099,34 +12791,6 @@
         },
         {
           "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pilsener",
-          "marke": "König Pilsener",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
           "marke": "Warsteiner",
           "haendler": [
             "REWE"
@@ -13164,20 +12828,6 @@
           "einheit": "Liter",
           "grundpreis": 1,
           "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Premium Pilsener",
-          "marke": "Warsteiner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-09",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
         },
@@ -13392,8 +13042,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
-          "marke": "Hasseröder",
+          "produkt": "Alt",
+          "marke": "Diebels",
           "haendler": [
             "trinkgut"
           ],
@@ -13406,8 +13056,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Alt",
-          "marke": "Diebels",
+          "produkt": "Premium Pils",
+          "marke": "Hasseröder",
           "haendler": [
             "trinkgut"
           ],
@@ -13429,20 +13079,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.97,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Helles Lagerbier",
-          "marke": "Benediktiner Weissbier",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -13518,16 +13154,44 @@
           "kategorie": "Vatertag"
         },
         {
-          "produkt": "Original",
-          "marke": "Heineken",
+          "produkt": "Hell",
+          "marke": "Bayreuther Brauhaus",
           "haendler": [
-            "Kaufland"
+            "REWE"
           ],
           "preis": 14.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 1.87,
-          "gueltig_von": "2026-12-09",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Weißbier",
+          "marke": "Franziskaner",
+          "haendler": [
+            "REWE"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Weißbier",
+          "marke": "Franziskaner",
+          "haendler": [
+            "REWE Dortmund"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
         },
@@ -13535,7 +13199,63 @@
           "produkt": "Hell",
           "marke": "Bayreuther Brauhaus",
           "haendler": [
-            "REWE"
+            "REWE Dortmund"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Oberdorfer Helles",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Helles Lager",
+          "marke": "Veltins",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.27,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Hefe-Weißbier",
+          "marke": "Paulaner",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Weißbier",
+          "marke": "Erdinger Brauhaus",
+          "haendler": [
+            "trinkgut"
           ],
           "preis": 14.99,
           "alt_preis": null,
@@ -13552,7 +13272,7 @@
       "plz": "57072",
       "lat": 50.8748,
       "lon": 8.0243,
-      "anzahl": 78,
+      "anzahl": 71,
       "angebote": [
         {
           "produkt": "Pils",
@@ -13564,20 +13284,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.1,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bud Beer",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.59,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.18,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -13595,6 +13301,20 @@
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Bier",
+          "marke": "Staropramen",
+          "haendler": [
+            "Thomas Philipps"
+          ],
+          "preis": 0.77,
+          "alt_preis": 0.95,
+          "einheit": "Liter",
+          "grundpreis": 1.54,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Vatertag"
         },
         {
           "produkt": "Bier",
@@ -13634,20 +13354,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.78,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Biermischgetränke",
-          "marke": "Karlsberg MiXery",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 0.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.98,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -13892,20 +13598,6 @@
         },
         {
           "produkt": "Bier",
-          "marke": "Corona Extra",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 5.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.81,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
           "marke": "Guinness",
           "haendler": [
             "Getränke Hoffmann"
@@ -13990,34 +13682,6 @@
         },
         {
           "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pilsener",
-          "marke": "König Pilsener",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
           "marke": "Warsteiner",
           "haendler": [
             "REWE"
@@ -14059,20 +13723,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pilsener",
-          "marke": "Warsteiner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-09",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Pils",
           "marke": "Beck's",
           "haendler": [
@@ -14087,8 +13737,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "König Pilsener",
+          "produkt": "Pils",
+          "marke": "Beck's",
           "haendler": [
             "REWE Petz"
           ],
@@ -14101,8 +13751,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Beck's",
+          "produkt": "Pilsener",
+          "marke": "König Pilsener",
           "haendler": [
             "REWE Petz"
           ],
@@ -14255,20 +13905,6 @@
           "kategorie": "Vatertag"
         },
         {
-          "produkt": "Helles Lagerbier",
-          "marke": "Benediktiner Weissbier",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Pils",
           "marke": "Hachenburger",
           "haendler": [
@@ -14339,16 +13975,16 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Original",
-          "marke": "Heineken",
+          "produkt": "Hell",
+          "marke": "Bayreuther Brauhaus",
           "haendler": [
-            "Kaufland"
+            "REWE"
           ],
           "preis": 14.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 1.87,
-          "gueltig_von": "2026-12-09",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
         },
@@ -14367,10 +14003,10 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Hell",
-          "marke": "Bayreuther Brauhaus",
+          "produkt": "Weißbier",
+          "marke": "Franziskaner",
           "haendler": [
-            "REWE"
+            "REWE Petz"
           ],
           "preis": 14.99,
           "alt_preis": null,
@@ -14393,6 +14029,90 @@
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsener",
+          "marke": "Warsteiner",
+          "haendler": [
+            "Getränke Hoffmann"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Hell",
+          "marke": "Kreuzer",
+          "haendler": [
+            "Getränke Hoffmann"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Oberdorfer Helles",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier + Cola + X",
+          "marke": "Karlsberg MiXery",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Hachenburger",
+          "haendler": [
+            "Getränke Hoffmann"
+          ],
+          "preis": 15.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.6,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Weihnachtsbier",
+          "marke": "Engel",
+          "haendler": [
+            "Getränke Hoffmann"
+          ],
+          "preis": 15.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.13,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
         }
       ]
     },
@@ -14401,7 +14121,7 @@
       "plz": "33098",
       "lat": 51.7189,
       "lon": 8.7575,
-      "anzahl": 82,
+      "anzahl": 75,
       "angebote": [
         {
           "produkt": "5,0 Original Pils",
@@ -14497,20 +14217,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.58,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Biermischgetränke",
-          "marke": "Karlsberg MiXery",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 0.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.98,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -14741,20 +14447,6 @@
         },
         {
           "produkt": "Bier",
-          "marke": "Corona Extra",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 5.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.81,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
           "marke": "Maisel & Friends",
           "haendler": [
             "Combi"
@@ -14811,34 +14503,6 @@
         },
         {
           "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pilsener",
-          "marke": "König Pilsener",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
           "marke": "Warsteiner",
           "haendler": [
             "REWE"
@@ -14848,20 +14512,6 @@
           "einheit": "Liter",
           "grundpreis": 1,
           "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Premium Pilsener",
-          "marke": "Warsteiner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-09",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
         },
@@ -15160,20 +14810,6 @@
           "kategorie": "Vatertag"
         },
         {
-          "produkt": "Helles Lagerbier",
-          "marke": "Benediktiner Weissbier",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Czech Premium Lager",
           "marke": "Budweiser Budvar (CZ)",
           "haendler": [
@@ -15242,6 +14878,90 @@
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pülleken Helles",
+          "marke": "Veltins",
+          "haendler": [
+            "Combi"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.77,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Vatertag"
+        },
+        {
+          "produkt": "Hell",
+          "marke": "Bayreuther Brauhaus",
+          "haendler": [
+            "REWE"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Weißbier",
+          "marke": "Franziskaner",
+          "haendler": [
+            "REWE"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Oberdorfer Helles",
+          "haendler": [
+            "Combi"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "König Ludwig",
+          "haendler": [
+            "Combi"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Hell",
+          "marke": "Bayreuther Brauhaus",
+          "haendler": [
+            "Combi"
+          ],
+          "preis": 14.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.5,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
         }
       ]
     },
@@ -15250,7 +14970,7 @@
       "plz": "45657",
       "lat": 51.6144,
       "lon": 7.1979,
-      "anzahl": 100,
+      "anzahl": 93,
       "angebote": [
         {
           "produkt": "Pils",
@@ -15262,20 +14982,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.1,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bud Beer",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.59,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.18,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -15307,6 +15013,20 @@
           "gueltig_von": "2026-12-09",
           "gueltig_bis": "2026-12-16",
           "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Bier",
+          "marke": "Staropramen",
+          "haendler": [
+            "Thomas Philipps"
+          ],
+          "preis": 0.77,
+          "alt_preis": 0.95,
+          "einheit": "Liter",
+          "grundpreis": 1.54,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Vatertag"
         },
         {
           "produkt": "Bier",
@@ -15346,20 +15066,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.58,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Biermischgetränke",
-          "marke": "Karlsberg MiXery",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 0.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.98,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -15590,20 +15296,6 @@
         },
         {
           "produkt": "Bier",
-          "marke": "Corona Extra",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 5.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.81,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
           "marke": "Guinness",
           "haendler": [
             "Getränke Hoffmann"
@@ -15743,34 +15435,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pilsener",
-          "marke": "König Pilsener",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Hell",
           "marke": "Schmackes",
           "haendler": [
@@ -15813,22 +15477,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pilsener",
-          "marke": "Warsteiner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-09",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Pils",
-          "marke": "König Pilsener",
+          "marke": "Beck's",
           "haendler": [
             "REWE Dortmund"
           ],
@@ -15842,7 +15492,7 @@
         },
         {
           "produkt": "Pils",
-          "marke": "Beck's",
+          "marke": "König Pilsener",
           "haendler": [
             "REWE Dortmund"
           ],
@@ -16091,6 +15741,76 @@
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pülleken Helles",
+          "marke": "Veltins",
+          "haendler": [
+            "Getränke Hoffmann"
+          ],
+          "preis": 12.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.64,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Vatertag"
+        },
+        {
+          "produkt": "Alt",
+          "marke": "Diebels",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 12.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.17,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Pils",
+          "marke": "Hasseröder",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 12.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.17,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsener",
+          "marke": "Flensburger",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 12.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.97,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Czech Premium Lager",
+          "marke": "Budweiser Budvar (CZ)",
+          "haendler": [
+            "REWE Dortmund"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.4,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
         }
       ]
     },
@@ -16099,7 +15819,7 @@
       "plz": "59821",
       "lat": 51.3963,
       "lon": 8.0631,
-      "anzahl": 94,
+      "anzahl": 87,
       "angebote": [
         {
           "produkt": "5,0 Original Pils",
@@ -16125,20 +15845,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.1,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bud Beer",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.59,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.18,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -16186,6 +15892,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Premium Bier",
+          "marke": "Staropramen",
+          "haendler": [
+            "Thomas Philipps"
+          ],
+          "preis": 0.77,
+          "alt_preis": 0.95,
+          "einheit": "Liter",
+          "grundpreis": 1.54,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Vatertag"
+        },
+        {
           "produkt": "Bier",
           "marke": "Beck's",
           "haendler": [
@@ -16223,20 +15943,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.58,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Biermischgetränke",
-          "marke": "Karlsberg MiXery",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 0.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.98,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -16439,20 +16145,6 @@
         },
         {
           "produkt": "Bier",
-          "marke": "Corona Extra",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 5.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.81,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
           "marke": "Maisel & Friends",
           "haendler": [
             "Combi"
@@ -16522,34 +16214,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pilsener",
-          "marke": "König Pilsener",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Hell",
           "marke": "Schmackes",
           "haendler": [
@@ -16574,20 +16238,6 @@
           "einheit": "Liter",
           "grundpreis": 1,
           "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Premium Pilsener",
-          "marke": "Warsteiner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-09",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
         },
@@ -16648,20 +16298,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "Warsteiner",
-          "haendler": [
-            "Combi"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.39,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Pils",
           "marke": "Herforder",
           "haendler": [
@@ -16671,6 +16307,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.23,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsener",
+          "marke": "Warsteiner",
+          "haendler": [
+            "Combi"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.39,
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
@@ -16844,8 +16494,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
-          "marke": "Hasseröder",
+          "produkt": "Alt",
+          "marke": "Diebels",
           "haendler": [
             "trinkgut"
           ],
@@ -16858,8 +16508,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Alt",
-          "marke": "Diebels",
+          "produkt": "Premium Pils",
+          "marke": "Hasseröder",
           "haendler": [
             "trinkgut"
           ],
@@ -16914,20 +16564,6 @@
           "kategorie": "Vatertag"
         },
         {
-          "produkt": "Helles Lagerbier",
-          "marke": "Benediktiner Weissbier",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-06",
-          "gueltig_bis": "2026-12-12",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Czech Premium Lager",
           "marke": "Budweiser Budvar (CZ)",
           "haendler": [
@@ -16940,6 +16576,90 @@
           "gueltig_von": "2026-12-06",
           "gueltig_bis": "2026-12-12",
           "kategorie": "Bier"
+        },
+        {
+          "produkt": "Kellerbier",
+          "marke": "Kulmbacher Mönchshof",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.4,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Kellerbier",
+          "marke": "Kulmbacher Mönchshof",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.4,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Schwarzbier",
+          "marke": "Köstritzer",
+          "haendler": [
+            "Combi"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.4,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Kulmbacher Mönchshof",
+          "haendler": [
+            "Combi"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.4,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Kulmbacher Mönchshof",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.12,
+          "gueltig_von": "2026-12-06",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pülleken Helles",
+          "marke": "Veltins",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.77,
+          "gueltig_von": "2026-12-10",
+          "gueltig_bis": "2026-12-12",
+          "kategorie": "Vatertag"
         }
       ]
     }
