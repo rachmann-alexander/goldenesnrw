@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-14T20:24:47.223Z",
+  "generated_at": "2026-12-16T00:00:48.521Z",
   "source": "marktguru.de (inoffizielle API)",
   "query": "bier",
   "region_count": 20,
-  "offer_count": 2090,
+  "offer_count": 2144,
   "regionen": [
     {
       "stadt": "Köln",
       "plz": "50667",
       "lat": 50.9384,
       "lon": 6.9598,
-      "anzahl": 101,
+      "anzahl": 104,
       "angebote": [
         {
           "produkt": "Biere",
@@ -335,8 +335,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Especial",
-          "marke": "San Miguel",
+          "produkt": "Weißbier",
+          "marke": "Erdinger Weißbräu",
           "haendler": [
             "trinkgut"
           ],
@@ -349,8 +349,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbier",
-          "marke": "Erdinger Weißbräu",
+          "produkt": "Especial",
+          "marke": "San Miguel",
           "haendler": [
             "trinkgut"
           ],
@@ -399,35 +399,35 @@
           "preis": 5.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 3.33,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bud",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "REWE"
-          ],
-          "preis": 5.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 3.33,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bud",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "REWE"
-          ],
-          "preis": 5.99,
-          "alt_preis": null,
-          "einheit": "Liter",
           "grundpreis": 3.03,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bud",
+          "marke": "Anheuser Busch",
+          "haendler": [
+            "REWE"
+          ],
+          "preis": 5.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 3.33,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bud",
+          "marke": "Anheuser Busch",
+          "haendler": [
+            "REWE"
+          ],
+          "preis": 5.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 3.33,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -573,6 +573,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Bier",
+          "marke": "Flensburger",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.67,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Pilsener",
           "marke": "Veltins",
           "haendler": [
@@ -643,6 +657,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Bier",
+          "marke": "Krombacher",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.51,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Pils",
           "marke": "Kulmbacher Mönchshof",
           "haendler": [
@@ -699,6 +727,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Bier",
+          "marke": "Erdinger Brauhaus",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 12.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.58,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Kölsch",
           "marke": "Privatbrauerei Gaffel",
           "haendler": [
@@ -727,20 +769,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Bud",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "METRO"
-          ],
-          "preis": 12.99,
-          "alt_preis": 15.46,
-          "einheit": "Liter",
-          "grundpreis": 1.8,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Hell",
           "marke": "Bayreuther Brauhaus",
           "haendler": [
@@ -750,6 +778,20 @@
           "alt_preis": 15.46,
           "einheit": "Liter",
           "grundpreis": 1.3,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bud",
+          "marke": "Anheuser Busch",
+          "haendler": [
+            "METRO"
+          ],
+          "preis": 12.99,
+          "alt_preis": 15.46,
+          "einheit": "Liter",
+          "grundpreis": 1.8,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -809,48 +851,6 @@
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
-        },
-        {
-          "produkt": "Kölsch",
-          "marke": "Privatbrauerei Gaffel",
-          "haendler": [
-            "REWE"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Brau-Spezialitäten",
-          "marke": "Kulmbacher Mönchshof",
-          "haendler": [
-            "REWE"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Weißbiere",
-          "marke": "Paulaner",
-          "haendler": [
-            "REWE"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
         }
       ]
     },
@@ -859,7 +859,7 @@
       "plz": "40210",
       "lat": 51.2204,
       "lon": 6.7925,
-      "anzahl": 104,
+      "anzahl": 107,
       "angebote": [
         {
           "produkt": "Biere",
@@ -1184,8 +1184,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Especial",
-          "marke": "San Miguel",
+          "produkt": "Weißbier",
+          "marke": "Erdinger Weißbräu",
           "haendler": [
             "trinkgut"
           ],
@@ -1198,8 +1198,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbier",
-          "marke": "Erdinger Weißbräu",
+          "produkt": "Especial",
+          "marke": "San Miguel",
           "haendler": [
             "trinkgut"
           ],
@@ -1248,7 +1248,7 @@
           "preis": 5.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 3.33,
+          "grundpreis": 3.03,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -1262,7 +1262,7 @@
           "preis": 5.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 3.03,
+          "grundpreis": 3.33,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -1408,6 +1408,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Bier",
+          "marke": "Flensburger",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.67,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Premium Altbier",
           "marke": "Diebels",
           "haendler": [
@@ -1534,6 +1548,34 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Bier",
+          "marke": "Krombacher",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.51,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Kulmbacher Mönchshof",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.82,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Pils",
           "marke": "Kulmbacher Mönchshof",
           "haendler": [
@@ -1557,20 +1599,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.2,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
-          "marke": "Kulmbacher Mönchshof",
-          "haendler": [
-            "Netto Marken-Discount"
-          ],
-          "preis": 11.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.82,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -1605,6 +1633,20 @@
         },
         {
           "produkt": "Bier",
+          "marke": "Erdinger Brauhaus",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 12.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.58,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
           "marke": "Budweiser Budvar (CZ)",
           "haendler": [
             "Handelshof"
@@ -1615,20 +1657,6 @@
           "grundpreis": 1.64,
           "gueltig_von": "2026-12-09",
           "gueltig_bis": "2026-12-16",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bud",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "METRO"
-          ],
-          "preis": 12.99,
-          "alt_preis": 15.46,
-          "einheit": "Liter",
-          "grundpreis": 1.8,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
         },
         {
@@ -1646,6 +1674,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Bud",
+          "marke": "Anheuser Busch",
+          "haendler": [
+            "METRO"
+          ],
+          "preis": 12.99,
+          "alt_preis": 15.46,
+          "einheit": "Liter",
+          "grundpreis": 1.8,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Edelherb",
           "marke": "Kulmbacher",
           "haendler": [
@@ -1658,48 +1700,6 @@
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Vatertag"
-        },
-        {
-          "produkt": "Premium Weissbier",
-          "marke": "Franziskaner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Brau-Spezialitäten",
-          "marke": "Kulmbacher Mönchshof",
-          "haendler": [
-            "REWE"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Weißbiere",
-          "marke": "Paulaner",
-          "haendler": [
-            "REWE"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
         }
       ]
     },
@@ -1708,7 +1708,7 @@
       "plz": "44137",
       "lat": 51.5142,
       "lon": 7.4653,
-      "anzahl": 119,
+      "anzahl": 122,
       "angebote": [
         {
           "produkt": "Biere",
@@ -2005,8 +2005,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Lager",
-          "marke": "Budweiser Budvar (CZ)",
+          "produkt": "Weißbiere",
+          "marke": "Paulaner",
           "haendler": [
             "REWE"
           ],
@@ -2019,8 +2019,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbiere",
-          "marke": "Paulaner",
+          "produkt": "Premium Lager",
+          "marke": "Budweiser Budvar (CZ)",
           "haendler": [
             "REWE"
           ],
@@ -2075,8 +2075,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Especial",
-          "marke": "San Miguel",
+          "produkt": "Weißbier",
+          "marke": "Erdinger Weißbräu",
           "haendler": [
             "trinkgut"
           ],
@@ -2089,8 +2089,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbier",
-          "marke": "Erdinger Weißbräu",
+          "produkt": "Especial",
+          "marke": "San Miguel",
           "haendler": [
             "trinkgut"
           ],
@@ -2232,7 +2232,7 @@
           "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
-            "akzenta"
+            "boni Center"
           ],
           "preis": 9.99,
           "alt_preis": 17.99,
@@ -2246,7 +2246,7 @@
           "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
-            "boni Center"
+            "akzenta"
           ],
           "preis": 9.99,
           "alt_preis": 17.99,
@@ -2342,6 +2342,20 @@
         },
         {
           "produkt": "Bier",
+          "marke": "Flensburger",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.67,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
             "Netto Marken-Discount"
@@ -2355,8 +2369,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Beck's",
+          "produkt": "Pilsener",
+          "marke": "König Pilsener",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -2369,8 +2383,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "König Pilsener",
+          "produkt": "Pils",
+          "marke": "Beck's",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -2526,28 +2540,14 @@
           "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
-            "Netto Marken-Discount"
+            "Handelshof"
           ],
           "preis": 11.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 1.2,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
-          "marke": "Kulmbacher Mönchshof",
-          "haendler": [
-            "Netto Marken-Discount"
-          ],
-          "preis": 11.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.82,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
+          "grundpreis": 1.51,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
         }
       ]
@@ -2557,7 +2557,7 @@
       "plz": "45127",
       "lat": 51.4566,
       "lon": 7.0123,
-      "anzahl": 125,
+      "anzahl": 128,
       "angebote": [
         {
           "produkt": "Biere",
@@ -2882,8 +2882,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Lager",
-          "marke": "Budweiser Budvar (CZ)",
+          "produkt": "Weißbiere",
+          "marke": "Paulaner",
           "haendler": [
             "REWE"
           ],
@@ -2896,8 +2896,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbiere",
-          "marke": "Paulaner",
+          "produkt": "Premium Lager",
+          "marke": "Budweiser Budvar (CZ)",
           "haendler": [
             "REWE"
           ],
@@ -2952,8 +2952,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Especial",
-          "marke": "San Miguel",
+          "produkt": "Weißbier",
+          "marke": "Erdinger Weißbräu",
           "haendler": [
             "trinkgut"
           ],
@@ -2966,8 +2966,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbier",
-          "marke": "Erdinger Weißbräu",
+          "produkt": "Especial",
+          "marke": "San Miguel",
           "haendler": [
             "trinkgut"
           ],
@@ -3247,6 +3247,20 @@
         },
         {
           "produkt": "Bier",
+          "marke": "Flensburger",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.67,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
             "Netto Marken-Discount"
@@ -3384,20 +3398,6 @@
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Paulaner",
-          "haendler": [
-            "Handelshof"
-          ],
-          "preis": 11.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.51,
-          "gueltig_von": "2026-12-09",
-          "gueltig_bis": "2026-12-16",
-          "kategorie": "Bier"
         }
       ]
     },
@@ -3406,7 +3406,7 @@
       "plz": "47051",
       "lat": 51.4316,
       "lon": 6.7626,
-      "anzahl": 110,
+      "anzahl": 113,
       "angebote": [
         {
           "produkt": "Biere",
@@ -3745,8 +3745,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Especial",
-          "marke": "San Miguel",
+          "produkt": "Weißbier",
+          "marke": "Erdinger Weißbräu",
           "haendler": [
             "trinkgut"
           ],
@@ -3759,8 +3759,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbier",
-          "marke": "Erdinger Weißbräu",
+          "produkt": "Especial",
+          "marke": "San Miguel",
           "haendler": [
             "trinkgut"
           ],
@@ -4012,6 +4012,20 @@
         },
         {
           "produkt": "Bier",
+          "marke": "Flensburger",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.67,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
             "Netto Marken-Discount"
@@ -4137,6 +4151,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Bier",
+          "marke": "Krombacher",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.51,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Pils",
           "marke": "Kulmbacher Mönchshof",
           "haendler": [
@@ -4179,8 +4207,8 @@
           "kategorie": "Alkoholfreies Bier"
         },
         {
-          "produkt": "Pilsner",
-          "marke": "Radeberger Pilsner",
+          "produkt": "Pilsener",
+          "marke": "König Pilsener",
           "haendler": [
             "trinkgut"
           ],
@@ -4193,8 +4221,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "König Pilsener",
+          "produkt": "Pilsner",
+          "marke": "Radeberger Pilsner",
           "haendler": [
             "trinkgut"
           ],
@@ -4219,34 +4247,6 @@
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
-        },
-        {
-          "produkt": "Premium Altbier",
-          "marke": "Diebels",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 12.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.3,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Budweiser Budvar (CZ)",
-          "haendler": [
-            "Handelshof"
-          ],
-          "preis": 12.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.64,
-          "gueltig_von": "2026-12-09",
-          "gueltig_bis": "2026-12-16",
-          "kategorie": "Bier"
         }
       ]
     },
@@ -4255,7 +4255,7 @@
       "plz": "44787",
       "lat": 51.4818,
       "lon": 7.2162,
-      "anzahl": 117,
+      "anzahl": 120,
       "angebote": [
         {
           "produkt": "Biere",
@@ -4636,8 +4636,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Especial",
-          "marke": "San Miguel",
+          "produkt": "Weißbier",
+          "marke": "Erdinger Weißbräu",
           "haendler": [
             "trinkgut"
           ],
@@ -4650,8 +4650,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbier",
-          "marke": "Erdinger Weißbräu",
+          "produkt": "Especial",
+          "marke": "San Miguel",
           "haendler": [
             "trinkgut"
           ],
@@ -4959,6 +4959,20 @@
         },
         {
           "produkt": "Bier",
+          "marke": "Flensburger",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.67,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
             "Netto Marken-Discount"
@@ -5070,32 +5084,18 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Kulmbacher Mönchshof",
+          "produkt": "Bier",
+          "marke": "Krombacher",
           "haendler": [
-            "Netto Marken-Discount"
+            "Handelshof"
           ],
           "preis": 11.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 1.82,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
+          "grundpreis": 1.51,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
-        },
-        {
-          "produkt": "Alkoholfreies Malzgetränk",
-          "marke": "Vitamalz",
-          "haendler": [
-            "Netto Marken-Discount"
-          ],
-          "preis": 11.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.2,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Alkoholfreies Bier"
         }
       ]
     },
@@ -5104,7 +5104,7 @@
       "plz": "42103",
       "lat": 51.2562,
       "lon": 7.1508,
-      "anzahl": 101,
+      "anzahl": 104,
       "angebote": [
         {
           "produkt": "Biere",
@@ -5387,8 +5387,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Especial",
-          "marke": "San Miguel",
+          "produkt": "Weißbier",
+          "marke": "Erdinger Weißbräu",
           "haendler": [
             "trinkgut"
           ],
@@ -5401,8 +5401,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbier",
-          "marke": "Erdinger Weißbräu",
+          "produkt": "Especial",
+          "marke": "San Miguel",
           "haendler": [
             "trinkgut"
           ],
@@ -5654,6 +5654,20 @@
         },
         {
           "produkt": "Bier",
+          "marke": "Flensburger",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.67,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
             "Netto Marken-Discount"
@@ -5807,6 +5821,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Bier",
+          "marke": "Krombacher",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.51,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Pilsner",
           "marke": "Landskron",
           "haendler": [
@@ -5864,6 +5892,20 @@
         },
         {
           "produkt": "Bier",
+          "marke": "Erdinger Brauhaus",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 12.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.58,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
           "marke": "Budweiser Budvar (CZ)",
           "haendler": [
             "Handelshof"
@@ -5874,20 +5916,6 @@
           "grundpreis": 1.64,
           "gueltig_von": "2026-12-09",
           "gueltig_bis": "2026-12-16",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bud",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "METRO"
-          ],
-          "preis": 12.99,
-          "alt_preis": 15.46,
-          "einheit": "Liter",
-          "grundpreis": 1.8,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
         },
         {
@@ -5905,43 +5933,15 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Edelherb",
-          "marke": "Kulmbacher",
+          "produkt": "Bud",
+          "marke": "Anheuser Busch",
           "haendler": [
-            "trinkgut"
+            "METRO"
           ],
           "preis": 12.99,
-          "alt_preis": null,
+          "alt_preis": 15.46,
           "einheit": "Liter",
-          "grundpreis": 1.3,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Vatertag"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Paulaner",
-          "haendler": [
-            "akzenta"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Kölsch",
-          "marke": "Reissdorf",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
+          "grundpreis": 1.8,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -5953,7 +5953,7 @@
       "plz": "33602",
       "lat": 52.0211,
       "lon": 8.5347,
-      "anzahl": 100,
+      "anzahl": 106,
       "angebote": [
         {
           "produkt": "Biere",
@@ -6320,8 +6320,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Especial",
-          "marke": "San Miguel",
+          "produkt": "Weißbier",
+          "marke": "Erdinger Weißbräu",
           "haendler": [
             "trinkgut"
           ],
@@ -6334,8 +6334,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbier",
-          "marke": "Erdinger Weißbräu",
+          "produkt": "Especial",
+          "marke": "San Miguel",
           "haendler": [
             "trinkgut"
           ],
@@ -6370,7 +6370,7 @@
           "preis": 5.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 3.33,
+          "grundpreis": 3.03,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -6384,7 +6384,7 @@
           "preis": 5.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 3.03,
+          "grundpreis": 3.33,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -6559,6 +6559,34 @@
         },
         {
           "produkt": "Bier",
+          "marke": "Flensburger",
+          "haendler": [
+            "EDEKA Foodservice"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.67,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Flensburger",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.67,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
             "Netto Marken-Discount"
@@ -6701,7 +6729,7 @@
           "produkt": "Bier",
           "marke": "Paulaner",
           "haendler": [
-            "EDEKA Foodservice"
+            "Handelshof"
           ],
           "preis": 11.99,
           "alt_preis": null,
@@ -6715,7 +6743,7 @@
           "produkt": "Bier",
           "marke": "Paulaner",
           "haendler": [
-            "Handelshof"
+            "EDEKA Foodservice"
           ],
           "preis": 11.99,
           "alt_preis": null,
@@ -6723,6 +6751,34 @@
           "grundpreis": 1.51,
           "gueltig_von": "2026-12-09",
           "gueltig_bis": "2026-12-16",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Krombacher",
+          "haendler": [
+            "EDEKA Foodservice"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.51,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Krombacher",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.51,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
         },
         {
@@ -6738,62 +6794,6 @@
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
-          "marke": "Veltins",
-          "haendler": [
-            "Combi"
-          ],
-          "preis": 11.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.82,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Das Original",
-          "marke": "Vitamalz",
-          "haendler": [
-            "Combi"
-          ],
-          "preis": 11.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.51,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Alkoholfreies Bier"
-        },
-        {
-          "produkt": "Pilsner",
-          "marke": "Radeberger Pilsner",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 11.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.2,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Budweiser Budvar (CZ)",
-          "haendler": [
-            "Handelshof"
-          ],
-          "preis": 12.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.64,
-          "gueltig_von": "2026-12-09",
-          "gueltig_bis": "2026-12-16",
-          "kategorie": "Bier"
         }
       ]
     },
@@ -6802,7 +6802,7 @@
       "plz": "53111",
       "lat": 50.7339,
       "lon": 7.0997,
-      "anzahl": 96,
+      "anzahl": 99,
       "angebote": [
         {
           "produkt": "Biere",
@@ -7113,8 +7113,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Especial",
-          "marke": "San Miguel",
+          "produkt": "Weißbier",
+          "marke": "Erdinger Weißbräu",
           "haendler": [
             "trinkgut"
           ],
@@ -7127,8 +7127,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbier",
-          "marke": "Erdinger Weißbräu",
+          "produkt": "Especial",
+          "marke": "San Miguel",
           "haendler": [
             "trinkgut"
           ],
@@ -7177,7 +7177,7 @@
           "preis": 5.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 3.33,
+          "grundpreis": 3.03,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -7191,7 +7191,7 @@
           "preis": 5.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 3.03,
+          "grundpreis": 3.33,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -7323,6 +7323,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Bier",
+          "marke": "Flensburger",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.67,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Pilsener",
           "marke": "Veltins",
           "haendler": [
@@ -7393,6 +7407,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Bier",
+          "marke": "Krombacher",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.51,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Pils",
           "marke": "Kulmbacher Mönchshof",
           "haendler": [
@@ -7449,6 +7477,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Bier",
+          "marke": "Erdinger Brauhaus",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 12.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.58,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Kölsch",
           "marke": "Privatbrauerei Gaffel",
           "haendler": [
@@ -7477,20 +7519,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Bud",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "METRO"
-          ],
-          "preis": 12.99,
-          "alt_preis": 15.46,
-          "einheit": "Liter",
-          "grundpreis": 1.8,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Hell",
           "marke": "Bayreuther Brauhaus",
           "haendler": [
@@ -7500,6 +7528,20 @@
           "alt_preis": 15.46,
           "einheit": "Liter",
           "grundpreis": 1.3,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bud",
+          "marke": "Anheuser Busch",
+          "haendler": [
+            "METRO"
+          ],
+          "preis": 12.99,
+          "alt_preis": 15.46,
+          "einheit": "Liter",
+          "grundpreis": 1.8,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -7519,20 +7561,6 @@
           "kategorie": "Vatertag"
         },
         {
-          "produkt": "Kölsch",
-          "marke": "Reissdorf",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.77,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Premium Weissbier",
           "marke": "Franziskaner",
           "haendler": [
@@ -7548,14 +7576,14 @@
         },
         {
           "produkt": "Kölsch",
-          "marke": "Privatbrauerei Gaffel",
+          "marke": "Reissdorf",
           "haendler": [
-            "REWE"
+            "Kaufland"
           ],
           "preis": 13.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 1.4,
+          "grundpreis": 1.77,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -7589,13 +7617,13 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Beck's",
+          "produkt": "Kölsch",
+          "marke": "Privatbrauerei Gaffel",
           "haendler": [
-            "METRO"
+            "REWE"
           ],
           "preis": 13.99,
-          "alt_preis": 16.65,
+          "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.4,
           "gueltig_von": "2026-12-13",
@@ -7603,41 +7631,13 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pülleken Helles",
-          "marke": "Veltins",
+          "produkt": "Pils",
+          "marke": "Beck's",
           "haendler": [
-            "REWE"
+            "METRO"
           ],
           "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.77,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Vatertag"
-        },
-        {
-          "produkt": "Ur-Bock Hell",
-          "marke": "Einbecker Brauhaus",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.12,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bayrisch Hell",
-          "marke": "Maximilian",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
+          "alt_preis": 16.65,
           "einheit": "Liter",
           "grundpreis": 1.4,
           "gueltig_von": "2026-12-13",
@@ -7948,8 +7948,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Especial",
-          "marke": "San Miguel",
+          "produkt": "Weißbier",
+          "marke": "Erdinger Weißbräu",
           "haendler": [
             "trinkgut"
           ],
@@ -7962,8 +7962,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbier",
-          "marke": "Erdinger Weißbräu",
+          "produkt": "Especial",
+          "marke": "San Miguel",
           "haendler": [
             "trinkgut"
           ],
@@ -7998,7 +7998,7 @@
           "preis": 5.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 3.33,
+          "grundpreis": 3.03,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -8012,7 +8012,7 @@
           "preis": 5.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 3.03,
+          "grundpreis": 3.33,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -8298,20 +8298,6 @@
           "kategorie": "Vatertag"
         },
         {
-          "produkt": "Kölsch",
-          "marke": "Privatbrauerei Gaffel",
-          "haendler": [
-            "REWE"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Brau-Spezialitäten",
           "marke": "Kulmbacher Mönchshof",
           "haendler": [
@@ -8328,6 +8314,20 @@
         {
           "produkt": "Weißbiere",
           "marke": "Paulaner",
+          "haendler": [
+            "REWE"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.4,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Kölsch",
+          "marke": "Privatbrauerei Gaffel",
           "haendler": [
             "REWE"
           ],
@@ -8410,20 +8410,6 @@
           "kategorie": "Vatertag"
         },
         {
-          "produkt": "Ur-Bock Hell",
-          "marke": "Einbecker Brauhaus",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.12,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bayrisch Hell",
           "marke": "Maximilian",
           "haendler": [
@@ -8433,6 +8419,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.4,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Ur-Bock Hell",
+          "marke": "Einbecker Brauhaus",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.12,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -8480,15 +8480,15 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Landbier",
-          "marke": "Pott's",
+          "produkt": "Premium Beer",
+          "marke": "Heineken",
           "haendler": [
             "REWE Dortmund"
           ],
           "preis": 14.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 2.27,
+          "grundpreis": 1.5,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -8741,8 +8741,8 @@
           "kategorie": "Vatertag"
         },
         {
-          "produkt": "Premium Lager",
-          "marke": "Budweiser Budvar (CZ)",
+          "produkt": "Weißbiere",
+          "marke": "Paulaner",
           "haendler": [
             "REWE"
           ],
@@ -8755,8 +8755,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbiere",
-          "marke": "Paulaner",
+          "produkt": "Premium Lager",
+          "marke": "Budweiser Budvar (CZ)",
           "haendler": [
             "REWE"
           ],
@@ -8811,8 +8811,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Especial",
-          "marke": "San Miguel",
+          "produkt": "Weißbier",
+          "marke": "Erdinger Weißbräu",
           "haendler": [
             "trinkgut"
           ],
@@ -8825,8 +8825,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbier",
-          "marke": "Erdinger Weißbräu",
+          "produkt": "Especial",
+          "marke": "San Miguel",
           "haendler": [
             "trinkgut"
           ],
@@ -9119,20 +9119,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Bud",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "METRO"
-          ],
-          "preis": 12.99,
-          "alt_preis": 15.46,
-          "einheit": "Liter",
-          "grundpreis": 1.8,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Hell",
           "marke": "Bayreuther Brauhaus",
           "haendler": [
@@ -9142,6 +9128,20 @@
           "alt_preis": 15.46,
           "einheit": "Liter",
           "grundpreis": 1.3,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bud",
+          "marke": "Anheuser Busch",
+          "haendler": [
+            "METRO"
+          ],
+          "preis": 12.99,
+          "alt_preis": 15.46,
+          "einheit": "Liter",
+          "grundpreis": 1.8,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -9259,20 +9259,6 @@
           "kategorie": "Vatertag"
         },
         {
-          "produkt": "Ur-Bock Hell",
-          "marke": "Einbecker Brauhaus",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.12,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bayrisch Hell",
           "marke": "Maximilian",
           "haendler": [
@@ -9296,6 +9282,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.4,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Ur-Bock Hell",
+          "marke": "Einbecker Brauhaus",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.12,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -9349,7 +9349,7 @@
       "plz": "41061",
       "lat": 51.1947,
       "lon": 6.4344,
-      "anzahl": 97,
+      "anzahl": 100,
       "angebote": [
         {
           "produkt": "Biere",
@@ -9590,8 +9590,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Lager",
-          "marke": "Budweiser Budvar (CZ)",
+          "produkt": "Weißbiere",
+          "marke": "Paulaner",
           "haendler": [
             "REWE"
           ],
@@ -9604,8 +9604,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbiere",
-          "marke": "Paulaner",
+          "produkt": "Premium Lager",
+          "marke": "Budweiser Budvar (CZ)",
           "haendler": [
             "REWE"
           ],
@@ -9660,8 +9660,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Especial",
-          "marke": "San Miguel",
+          "produkt": "Weißbier",
+          "marke": "Erdinger Weißbräu",
           "haendler": [
             "trinkgut"
           ],
@@ -9674,8 +9674,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbier",
-          "marke": "Erdinger Weißbräu",
+          "produkt": "Especial",
+          "marke": "San Miguel",
           "haendler": [
             "trinkgut"
           ],
@@ -9870,6 +9870,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Bier",
+          "marke": "Flensburger",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.67,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Premium Altbier",
           "marke": "Diebels",
           "haendler": [
@@ -9968,6 +9982,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Bier",
+          "marke": "Krombacher",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.51,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Pils",
           "marke": "Kulmbacher Mönchshof",
           "haendler": [
@@ -10025,6 +10053,20 @@
         },
         {
           "produkt": "Bier",
+          "marke": "Erdinger Brauhaus",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 12.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.58,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
           "marke": "Budweiser Budvar (CZ)",
           "haendler": [
             "Handelshof"
@@ -10038,20 +10080,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Bud",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "METRO"
-          ],
-          "preis": 12.99,
-          "alt_preis": 15.46,
-          "einheit": "Liter",
-          "grundpreis": 1.8,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Hell",
           "marke": "Bayreuther Brauhaus",
           "haendler": [
@@ -10061,6 +10089,20 @@
           "alt_preis": 15.46,
           "einheit": "Liter",
           "grundpreis": 1.3,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bud",
+          "marke": "Anheuser Busch",
+          "haendler": [
+            "METRO"
+          ],
+          "preis": 12.99,
+          "alt_preis": 15.46,
+          "einheit": "Liter",
+          "grundpreis": 1.8,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -10148,48 +10190,6 @@
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pülleken Helles",
-          "marke": "Veltins",
-          "haendler": [
-            "REWE"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.77,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Vatertag"
-        },
-        {
-          "produkt": "Ur-Bock Hell",
-          "marke": "Einbecker Brauhaus",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.12,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bayrisch Hell",
-          "marke": "Maximilian",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
         }
       ]
     },
@@ -10198,7 +10198,7 @@
       "plz": "45879",
       "lat": 51.5099,
       "lon": 7.0963,
-      "anzahl": 112,
+      "anzahl": 115,
       "angebote": [
         {
           "produkt": "Biere",
@@ -10523,8 +10523,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Especial",
-          "marke": "San Miguel",
+          "produkt": "Weißbier",
+          "marke": "Erdinger Weißbräu",
           "haendler": [
             "trinkgut"
           ],
@@ -10537,8 +10537,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbier",
-          "marke": "Erdinger Weißbräu",
+          "produkt": "Especial",
+          "marke": "San Miguel",
           "haendler": [
             "trinkgut"
           ],
@@ -10790,6 +10790,20 @@
         },
         {
           "produkt": "Bier",
+          "marke": "Flensburger",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.67,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
             "Netto Marken-Discount"
@@ -10915,6 +10929,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Bier",
+          "marke": "Krombacher",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.51,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Pils",
           "marke": "Kulmbacher Mönchshof",
           "haendler": [
@@ -10986,6 +11014,20 @@
         },
         {
           "produkt": "Bier",
+          "marke": "Erdinger Brauhaus",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 12.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.58,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
           "marke": "Budweiser Budvar (CZ)",
           "haendler": [
             "Handelshof"
@@ -10997,48 +11039,6 @@
           "gueltig_von": "2026-12-09",
           "gueltig_bis": "2026-12-16",
           "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bud",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "METRO"
-          ],
-          "preis": 12.99,
-          "alt_preis": 15.46,
-          "einheit": "Liter",
-          "grundpreis": 1.8,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Hell",
-          "marke": "Bayreuther Brauhaus",
-          "haendler": [
-            "METRO"
-          ],
-          "preis": 12.99,
-          "alt_preis": 15.46,
-          "einheit": "Liter",
-          "grundpreis": 1.3,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Edelherb",
-          "marke": "Kulmbacher",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 12.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.3,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Vatertag"
         }
       ]
     },
@@ -11047,7 +11047,7 @@
       "plz": "47798",
       "lat": 51.3388,
       "lon": 6.5853,
-      "anzahl": 93,
+      "anzahl": 96,
       "angebote": [
         {
           "produkt": "Biere",
@@ -11288,8 +11288,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Especial",
-          "marke": "San Miguel",
+          "produkt": "Weißbier",
+          "marke": "Erdinger Weißbräu",
           "haendler": [
             "trinkgut"
           ],
@@ -11302,8 +11302,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbier",
-          "marke": "Erdinger Weißbräu",
+          "produkt": "Especial",
+          "marke": "San Miguel",
           "haendler": [
             "trinkgut"
           ],
@@ -11498,6 +11498,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Bier",
+          "marke": "Flensburger",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.67,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Premium Altbier",
           "marke": "Diebels",
           "haendler": [
@@ -11610,6 +11624,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Bier",
+          "marke": "Krombacher",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.51,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Pils",
           "marke": "Kulmbacher Mönchshof",
           "haendler": [
@@ -11667,6 +11695,20 @@
         },
         {
           "produkt": "Bier",
+          "marke": "Erdinger Brauhaus",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 12.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.58,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
           "marke": "Budweiser Budvar (CZ)",
           "haendler": [
             "Handelshof"
@@ -11680,20 +11722,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Bud",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "METRO"
-          ],
-          "preis": 12.99,
-          "alt_preis": 15.46,
-          "einheit": "Liter",
-          "grundpreis": 1.8,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Hell",
           "marke": "Bayreuther Brauhaus",
           "haendler": [
@@ -11703,6 +11731,20 @@
           "alt_preis": 15.46,
           "einheit": "Liter",
           "grundpreis": 1.3,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bud",
+          "marke": "Anheuser Busch",
+          "haendler": [
+            "METRO"
+          ],
+          "preis": 12.99,
+          "alt_preis": 15.46,
+          "einheit": "Liter",
+          "grundpreis": 1.8,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -11806,20 +11848,6 @@
           "kategorie": "Vatertag"
         },
         {
-          "produkt": "Ur-Bock Hell",
-          "marke": "Einbecker Brauhaus",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.12,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bayrisch Hell",
           "marke": "Maximilian",
           "haendler": [
@@ -11829,6 +11857,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.4,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Ur-Bock Hell",
+          "marke": "Einbecker Brauhaus",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.12,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -11846,48 +11888,6 @@
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
-        },
-        {
-          "produkt": "Alt",
-          "marke": "Bolten",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Vatertag"
-        },
-        {
-          "produkt": "Weißbier",
-          "marke": "Erdinger Weißbräu",
-          "haendler": [
-            "METRO"
-          ],
-          "preis": 14.39,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.44,
-          "gueltig_von": "2026-11-30",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Extra Stout",
-          "marke": "Guinness",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 14.49,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.63,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
         }
       ]
     },
@@ -11896,7 +11896,7 @@
       "plz": "58095",
       "lat": 51.3671,
       "lon": 7.4633,
-      "anzahl": 127,
+      "anzahl": 130,
       "angebote": [
         {
           "produkt": "Biere",
@@ -12277,8 +12277,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Especial",
-          "marke": "San Miguel",
+          "produkt": "Weißbier",
+          "marke": "Erdinger Weißbräu",
           "haendler": [
             "trinkgut"
           ],
@@ -12291,8 +12291,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbier",
-          "marke": "Erdinger Weißbräu",
+          "produkt": "Especial",
+          "marke": "San Miguel",
           "haendler": [
             "trinkgut"
           ],
@@ -12544,6 +12544,20 @@
         },
         {
           "produkt": "Bier",
+          "marke": "Flensburger",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.67,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
             "Netto Marken-Discount"
@@ -12711,31 +12725,17 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Kulmbacher Mönchshof",
+          "produkt": "Bier",
+          "marke": "Krombacher",
           "haendler": [
-            "Netto Marken-Discount"
+            "Handelshof"
           ],
           "preis": 11.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 1.82,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pilsner",
-          "marke": "Radeberger Pilsner",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 11.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.2,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
+          "grundpreis": 1.51,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
         }
       ]
@@ -12745,7 +12745,7 @@
       "plz": "59065",
       "lat": 51.6739,
       "lon": 7.815,
-      "anzahl": 96,
+      "anzahl": 99,
       "angebote": [
         {
           "produkt": "Biere",
@@ -13042,8 +13042,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Especial",
-          "marke": "San Miguel",
+          "produkt": "Weißbier",
+          "marke": "Erdinger Weißbräu",
           "haendler": [
             "trinkgut"
           ],
@@ -13056,8 +13056,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbier",
-          "marke": "Erdinger Weißbräu",
+          "produkt": "Especial",
+          "marke": "San Miguel",
           "haendler": [
             "trinkgut"
           ],
@@ -13253,6 +13253,20 @@
         },
         {
           "produkt": "Bier",
+          "marke": "Flensburger",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.67,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
             "Netto Marken-Discount"
@@ -13420,6 +13434,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Bier",
+          "marke": "Krombacher",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.51,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Pils",
           "marke": "Kulmbacher Mönchshof",
           "haendler": [
@@ -13477,6 +13505,20 @@
         },
         {
           "produkt": "Bier",
+          "marke": "Erdinger Brauhaus",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 12.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.58,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
           "marke": "Budweiser Budvar (CZ)",
           "haendler": [
             "Handelshof"
@@ -13518,20 +13560,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Kölsch",
-          "marke": "Privatbrauerei Gaffel",
-          "haendler": [
-            "REWE"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Brau-Spezialitäten",
           "marke": "Kulmbacher Mönchshof",
           "haendler": [
@@ -13550,34 +13578,6 @@
           "marke": "Paulaner",
           "haendler": [
             "REWE"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Brau-Spezialitäten",
-          "marke": "Kulmbacher Mönchshof",
-          "haendler": [
-            "REWE Dortmund"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Weißbier",
-          "marke": "Paulaner",
-          "haendler": [
-            "REWE Dortmund"
           ],
           "preis": 13.99,
           "alt_preis": null,
@@ -13983,7 +13983,7 @@
           "preis": 5.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 3.33,
+          "grundpreis": 3.03,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -13997,7 +13997,7 @@
           "preis": 5.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 3.03,
+          "grundpreis": 3.33,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -14269,20 +14269,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Bud",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "METRO"
-          ],
-          "preis": 12.99,
-          "alt_preis": 15.46,
-          "einheit": "Liter",
-          "grundpreis": 1.8,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Hell",
           "marke": "Bayreuther Brauhaus",
           "haendler": [
@@ -14292,6 +14278,20 @@
           "alt_preis": 15.46,
           "einheit": "Liter",
           "grundpreis": 1.3,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bud",
+          "marke": "Anheuser Busch",
+          "haendler": [
+            "METRO"
+          ],
+          "preis": 12.99,
+          "alt_preis": 15.46,
+          "einheit": "Liter",
+          "grundpreis": 1.8,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -14353,20 +14353,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Kölsch",
-          "marke": "Privatbrauerei Gaffel",
-          "haendler": [
-            "REWE"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Brau-Spezialitäten",
           "marke": "Kulmbacher Mönchshof",
           "haendler": [
@@ -14383,6 +14369,20 @@
         {
           "produkt": "Weißbiere",
           "marke": "Paulaner",
+          "haendler": [
+            "REWE"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.4,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Kölsch",
+          "marke": "Privatbrauerei Gaffel",
           "haendler": [
             "REWE"
           ],
@@ -14443,7 +14443,7 @@
       "plz": "33098",
       "lat": 51.7189,
       "lon": 8.7575,
-      "anzahl": 93,
+      "anzahl": 96,
       "angebote": [
         {
           "produkt": "Biere",
@@ -14796,8 +14796,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Especial",
-          "marke": "San Miguel",
+          "produkt": "Weißbier",
+          "marke": "Erdinger Weißbräu",
           "haendler": [
             "trinkgut"
           ],
@@ -14810,8 +14810,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbier",
-          "marke": "Erdinger Weißbräu",
+          "produkt": "Especial",
+          "marke": "San Miguel",
           "haendler": [
             "trinkgut"
           ],
@@ -14846,7 +14846,7 @@
           "preis": 5.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 3.33,
+          "grundpreis": 3.03,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -14860,7 +14860,7 @@
           "preis": 5.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 3.03,
+          "grundpreis": 3.33,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -15021,6 +15021,20 @@
         },
         {
           "produkt": "Bier",
+          "marke": "Flensburger",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.67,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
             "Netto Marken-Discount"
@@ -15160,6 +15174,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Bier",
+          "marke": "Krombacher",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.51,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Pils",
           "marke": "Kulmbacher Mönchshof",
           "haendler": [
@@ -15217,6 +15245,20 @@
         },
         {
           "produkt": "Bier",
+          "marke": "Erdinger Brauhaus",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 12.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.58,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
           "marke": "Budweiser Budvar (CZ)",
           "haendler": [
             "Handelshof"
@@ -15242,48 +15284,6 @@
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Craft Beer"
-        },
-        {
-          "produkt": "Edelherb",
-          "marke": "Kulmbacher",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 12.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.3,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Vatertag"
-        },
-        {
-          "produkt": "Premium Weissbier",
-          "marke": "Franziskaner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Brau-Spezialitäten",
-          "marke": "Kulmbacher Mönchshof",
-          "haendler": [
-            "REWE"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
         }
       ]
     },
@@ -15292,7 +15292,7 @@
       "plz": "45657",
       "lat": 51.6144,
       "lon": 7.1979,
-      "anzahl": 132,
+      "anzahl": 135,
       "angebote": [
         {
           "produkt": "Biere",
@@ -15687,8 +15687,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Especial",
-          "marke": "San Miguel",
+          "produkt": "Weißbier",
+          "marke": "Erdinger Weißbräu",
           "haendler": [
             "trinkgut"
           ],
@@ -15701,8 +15701,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbier",
-          "marke": "Erdinger Weißbräu",
+          "produkt": "Especial",
+          "marke": "San Miguel",
           "haendler": [
             "trinkgut"
           ],
@@ -15968,6 +15968,20 @@
         },
         {
           "produkt": "Bier",
+          "marke": "Flensburger",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.67,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
             "Netto Marken-Discount"
@@ -15981,8 +15995,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Beck's",
+          "produkt": "Pilsener",
+          "marke": "König Pilsener",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -15995,8 +16009,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "König Pilsener",
+          "produkt": "Pils",
+          "marke": "Beck's",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -16119,20 +16133,6 @@
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Vatertag"
-        },
-        {
-          "produkt": "Premium Lager",
-          "marke": "Tyskie",
-          "haendler": [
-            "Handelshof"
-          ],
-          "preis": 11.79,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.18,
-          "gueltig_von": "2026-12-09",
-          "gueltig_bis": "2026-12-16",
-          "kategorie": "Bier"
         }
       ]
     },
@@ -16141,7 +16141,7 @@
       "plz": "59821",
       "lat": 51.3963,
       "lon": 8.0631,
-      "anzahl": 99,
+      "anzahl": 102,
       "angebote": [
         {
           "produkt": "Biere",
@@ -16452,8 +16452,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Especial",
-          "marke": "San Miguel",
+          "produkt": "Weißbier",
+          "marke": "Erdinger Weißbräu",
           "haendler": [
             "trinkgut"
           ],
@@ -16466,8 +16466,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbier",
-          "marke": "Erdinger Weißbräu",
+          "produkt": "Especial",
+          "marke": "San Miguel",
           "haendler": [
             "trinkgut"
           ],
@@ -16663,6 +16663,20 @@
         },
         {
           "produkt": "Bier",
+          "marke": "Flensburger",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.67,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
             "Netto Marken-Discount"
@@ -16847,6 +16861,20 @@
           "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
+            "Handelshof"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.51,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Krombacher",
+          "haendler": [
             "Netto Marken-Discount"
           ],
           "preis": 11.99,
@@ -16929,6 +16957,20 @@
         },
         {
           "produkt": "Bier",
+          "marke": "Erdinger Brauhaus",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 12.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.58,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
           "marke": "Budweiser Budvar (CZ)",
           "haendler": [
             "Handelshof"
@@ -16939,48 +16981,6 @@
           "grundpreis": 1.64,
           "gueltig_von": "2026-12-09",
           "gueltig_bis": "2026-12-16",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Edelherb",
-          "marke": "Kulmbacher",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 12.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.3,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Vatertag"
-        },
-        {
-          "produkt": "Premium Weissbier",
-          "marke": "Franziskaner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Brau-Spezialitäten",
-          "marke": "Kulmbacher Mönchshof",
-          "haendler": [
-            "REWE Dortmund"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
         }
       ]
