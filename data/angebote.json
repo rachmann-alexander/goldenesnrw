@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:45:58.059Z",
+  "generated_at": "2026-12-18T10:19:51.370Z",
   "source": "marktguru.de (inoffizielle API)",
   "query": "bier",
   "region_count": 20,
@@ -251,8 +251,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbiere",
-          "marke": "Paulaner",
+          "produkt": "Premium Lager",
+          "marke": "Budweiser Budvar (CZ)",
           "haendler": [
             "REWE"
           ],
@@ -265,8 +265,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Lager",
-          "marke": "Budweiser Budvar (CZ)",
+          "produkt": "Weißbiere",
+          "marke": "Paulaner",
           "haendler": [
             "REWE"
           ],
@@ -321,8 +321,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Especial",
-          "marke": "San Miguel",
+          "produkt": "Weißbier",
+          "marke": "Erdinger Weißbräu",
           "haendler": [
             "trinkgut"
           ],
@@ -335,8 +335,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbier",
-          "marke": "Erdinger Weißbräu",
+          "produkt": "Especial",
+          "marke": "San Miguel",
           "haendler": [
             "trinkgut"
           ],
@@ -385,35 +385,35 @@
           "preis": 5.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 3.33,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bud",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "REWE"
-          ],
-          "preis": 5.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 3.33,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bud",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "REWE"
-          ],
-          "preis": 5.99,
-          "alt_preis": null,
-          "einheit": "Liter",
           "grundpreis": 3.03,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bud",
+          "marke": "Anheuser Busch",
+          "haendler": [
+            "REWE"
+          ],
+          "preis": 5.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 3.33,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bud",
+          "marke": "Anheuser Busch",
+          "haendler": [
+            "REWE"
+          ],
+          "preis": 5.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 3.33,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -475,8 +475,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Krombacher",
+          "produkt": "Kölsch",
+          "marke": "Sester",
           "haendler": [
             "REWE"
           ],
@@ -489,8 +489,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Kölsch",
-          "marke": "Sester",
+          "produkt": "Pils",
+          "marke": "Krombacher",
           "haendler": [
             "REWE"
           ],
@@ -531,20 +531,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsner",
-          "marke": "Radeberger Pilsner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bier",
           "marke": "Jever",
           "haendler": [
@@ -570,6 +556,20 @@
           "grundpreis": 1.67,
           "gueltig_von": "2026-12-16",
           "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsner",
+          "marke": "Radeberger Pilsner",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
         },
         {
@@ -601,20 +601,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "Jever",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 11.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.2,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
@@ -626,6 +612,20 @@
           "grundpreis": 1.51,
           "gueltig_von": "2026-12-16",
           "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsener",
+          "marke": "Jever",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.2,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
         },
         {
@@ -713,20 +713,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Bud",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "METRO"
-          ],
-          "preis": 12.99,
-          "alt_preis": 15.46,
-          "einheit": "Liter",
-          "grundpreis": 1.8,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Hell",
           "marke": "Bayreuther Brauhaus",
           "haendler": [
@@ -736,6 +722,20 @@
           "alt_preis": 15.46,
           "einheit": "Liter",
           "grundpreis": 1.3,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bud",
+          "marke": "Anheuser Busch",
+          "haendler": [
+            "METRO"
+          ],
+          "preis": 12.99,
+          "alt_preis": 15.46,
+          "einheit": "Liter",
+          "grundpreis": 1.8,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -769,20 +769,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Kölsch",
-          "marke": "Reissdorf",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.77,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Premium Weissbier",
           "marke": "Franziskaner",
           "haendler": [
@@ -798,28 +784,14 @@
         },
         {
           "produkt": "Kölsch",
-          "marke": "Privatbrauerei Gaffel",
+          "marke": "Reissdorf",
           "haendler": [
-            "REWE"
+            "Kaufland"
           ],
           "preis": 13.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Kölsch",
-          "marke": "Privatbrauerei Gaffel",
-          "haendler": [
-            "REWE"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
+          "grundpreis": 1.77,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -841,6 +813,34 @@
         {
           "produkt": "Weißbiere",
           "marke": "Paulaner",
+          "haendler": [
+            "REWE"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.4,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Kölsch",
+          "marke": "Privatbrauerei Gaffel",
+          "haendler": [
+            "REWE"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.4,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Kölsch",
+          "marke": "Privatbrauerei Gaffel",
           "haendler": [
             "REWE"
           ],
@@ -1100,8 +1100,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbiere",
-          "marke": "Paulaner",
+          "produkt": "Premium Lager",
+          "marke": "Budweiser Budvar (CZ)",
           "haendler": [
             "REWE"
           ],
@@ -1114,8 +1114,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Lager",
-          "marke": "Budweiser Budvar (CZ)",
+          "produkt": "Weißbiere",
+          "marke": "Paulaner",
           "haendler": [
             "REWE"
           ],
@@ -1170,8 +1170,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Especial",
-          "marke": "San Miguel",
+          "produkt": "Weißbier",
+          "marke": "Erdinger Weißbräu",
           "haendler": [
             "trinkgut"
           ],
@@ -1184,8 +1184,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbier",
-          "marke": "Erdinger Weißbräu",
+          "produkt": "Especial",
+          "marke": "San Miguel",
           "haendler": [
             "trinkgut"
           ],
@@ -1234,7 +1234,7 @@
           "preis": 5.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 3.33,
+          "grundpreis": 3.03,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -1248,7 +1248,7 @@
           "preis": 5.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 3.03,
+          "grundpreis": 3.33,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -1352,34 +1352,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsner",
-          "marke": "Radeberger Pilsner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Alt",
-          "marke": "Schlösser",
-          "haendler": [
-            "REWE"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bier",
           "marke": "Jever",
           "haendler": [
@@ -1408,6 +1380,48 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Pilsner",
+          "marke": "Radeberger Pilsner",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Alt",
+          "marke": "Schlösser",
+          "haendler": [
+            "REWE"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Altbier",
+          "marke": "Diebels",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Premium Altbier",
           "marke": "Diebels",
           "haendler": [
@@ -1432,20 +1446,6 @@
           "einheit": "Liter",
           "grundpreis": 1.1,
           "gueltig_von": "2026-12-17",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Premium Altbier",
-          "marke": "Diebels",
-          "haendler": [
-            "Netto Marken-Discount"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-16",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
         },
@@ -1492,20 +1492,6 @@
           "kategorie": "Vatertag"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "Jever",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 11.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.2,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
@@ -1520,6 +1506,34 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Pilsener",
+          "marke": "Jever",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.2,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Kulmbacher Mönchshof",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.82,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Pils",
           "marke": "Kulmbacher Mönchshof",
           "haendler": [
@@ -1543,20 +1557,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.2,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
-          "marke": "Kulmbacher Mönchshof",
-          "haendler": [
-            "Netto Marken-Discount"
-          ],
-          "preis": 11.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.82,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -1604,20 +1604,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Bud",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "METRO"
-          ],
-          "preis": 12.99,
-          "alt_preis": 15.46,
-          "einheit": "Liter",
-          "grundpreis": 1.8,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Hell",
           "marke": "Bayreuther Brauhaus",
           "haendler": [
@@ -1627,6 +1613,20 @@
           "alt_preis": 15.46,
           "einheit": "Liter",
           "grundpreis": 1.3,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bud",
+          "marke": "Anheuser Busch",
+          "haendler": [
+            "METRO"
+          ],
+          "preis": 12.99,
+          "alt_preis": 15.46,
+          "einheit": "Liter",
+          "grundpreis": 1.8,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -1660,20 +1660,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Kölsch",
-          "marke": "Privatbrauerei Gaffel",
-          "haendler": [
-            "REWE"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Brau-Spezialitäten",
           "marke": "Kulmbacher Mönchshof",
           "haendler": [
@@ -1690,6 +1676,20 @@
         {
           "produkt": "Weißbiere",
           "marke": "Paulaner",
+          "haendler": [
+            "REWE"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.4,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Kölsch",
+          "marke": "Privatbrauerei Gaffel",
           "haendler": [
             "REWE"
           ],
@@ -2120,7 +2120,7 @@
           "produkt": "Bier",
           "marke": "Corona Extra",
           "haendler": [
-            "akzenta"
+            "boni Center"
           ],
           "preis": 5.99,
           "alt_preis": null,
@@ -2134,7 +2134,7 @@
           "produkt": "Bier",
           "marke": "Corona Extra",
           "haendler": [
-            "boni Center"
+            "akzenta"
           ],
           "preis": 5.99,
           "alt_preis": null,
@@ -2299,20 +2299,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsner",
-          "marke": "Radeberger Pilsner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bier",
           "marke": "Jever",
           "haendler": [
@@ -2338,6 +2324,20 @@
           "grundpreis": 1.67,
           "gueltig_von": "2026-12-16",
           "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsner",
+          "marke": "Radeberger Pilsner",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
         },
         {
@@ -2481,20 +2481,6 @@
           "kategorie": "Vatertag"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "Jever",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 11.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.2,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
@@ -2506,6 +2492,20 @@
           "grundpreis": 1.51,
           "gueltig_von": "2026-12-16",
           "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsener",
+          "marke": "Jever",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.2,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
         },
         {
@@ -3190,20 +3190,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsner",
-          "marke": "Radeberger Pilsner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bier",
           "marke": "Jever",
           "haendler": [
@@ -3243,6 +3229,20 @@
           "grundpreis": 1.67,
           "gueltig_von": "2026-12-16",
           "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsner",
+          "marke": "Radeberger Pilsner",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
         },
         {
@@ -3330,8 +3330,22 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Altbier",
-          "marke": "Diebels",
+          "produkt": "Bier",
+          "marke": "Krombacher",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.51,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsener",
+          "marke": "Jever",
           "haendler": [
             "Kaufland"
           ],
@@ -3358,8 +3372,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "Jever",
+          "produkt": "Premium Altbier",
+          "marke": "Diebels",
           "haendler": [
             "Kaufland"
           ],
@@ -3369,20 +3383,6 @@
           "grundpreis": 1.2,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Krombacher",
-          "haendler": [
-            "Handelshof"
-          ],
-          "preis": 11.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.51,
-          "gueltig_von": "2026-12-16",
-          "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
         },
         {
@@ -3969,20 +3969,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsner",
-          "marke": "Radeberger Pilsner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bier",
           "marke": "Jever",
           "haendler": [
@@ -4008,6 +3994,20 @@
           "grundpreis": 1.67,
           "gueltig_von": "2026-12-16",
           "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsner",
+          "marke": "Radeberger Pilsner",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
         },
         {
@@ -4081,6 +4081,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Bier",
+          "marke": "Krombacher",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.51,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Premium Altbier",
           "marke": "Diebels",
           "haendler": [
@@ -4106,20 +4120,6 @@
           "grundpreis": 1.2,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Krombacher",
-          "haendler": [
-            "Handelshof"
-          ],
-          "preis": 11.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.51,
-          "gueltig_von": "2026-12-16",
-          "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
         },
         {
@@ -4888,6 +4888,48 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Bier",
+          "marke": "Jever",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-11-30",
+          "gueltig_bis": "2026-12-31",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Jever",
+          "haendler": [
+            "EDEKA Foodservice"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.39,
+          "gueltig_von": "2026-11-30",
+          "gueltig_bis": "2026-12-31",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Flensburger",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.67,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Pilsner",
           "marke": "Radeberger Pilsner",
           "haendler": [
@@ -4913,48 +4955,6 @@
           "grundpreis": 1.1,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Jever",
-          "haendler": [
-            "EDEKA Foodservice"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.39,
-          "gueltig_von": "2026-11-30",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Jever",
-          "haendler": [
-            "Handelshof"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-11-30",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Flensburger",
-          "haendler": [
-            "Handelshof"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.67,
-          "gueltig_von": "2026-12-16",
-          "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
         },
         {
@@ -5028,20 +5028,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "Jever",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 11.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.2,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
@@ -5053,6 +5039,20 @@
           "grundpreis": 1.51,
           "gueltig_von": "2026-12-16",
           "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsener",
+          "marke": "Jever",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.2,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
         },
         {
@@ -5373,8 +5373,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Especial",
-          "marke": "San Miguel",
+          "produkt": "Weißbier",
+          "marke": "Erdinger Weißbräu",
           "haendler": [
             "trinkgut"
           ],
@@ -5387,8 +5387,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbier",
-          "marke": "Erdinger Weißbräu",
+          "produkt": "Especial",
+          "marke": "San Miguel",
           "haendler": [
             "trinkgut"
           ],
@@ -5611,20 +5611,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsner",
-          "marke": "Radeberger Pilsner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bier",
           "marke": "Jever",
           "haendler": [
@@ -5650,6 +5636,20 @@
           "grundpreis": 1.67,
           "gueltig_von": "2026-12-16",
           "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsner",
+          "marke": "Radeberger Pilsner",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
         },
         {
@@ -5751,6 +5751,20 @@
           "kategorie": "Vatertag"
         },
         {
+          "produkt": "Bier",
+          "marke": "Krombacher",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.51,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Alt",
           "marke": "Frankenheim",
           "haendler": [
@@ -5776,20 +5790,6 @@
           "grundpreis": 1.2,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Krombacher",
-          "haendler": [
-            "Handelshof"
-          ],
-          "preis": 11.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.51,
-          "gueltig_von": "2026-12-16",
-          "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
         },
         {
@@ -5863,20 +5863,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Bud",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "METRO"
-          ],
-          "preis": 12.99,
-          "alt_preis": 15.46,
-          "einheit": "Liter",
-          "grundpreis": 1.8,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Hell",
           "marke": "Bayreuther Brauhaus",
           "haendler": [
@@ -5886,6 +5872,20 @@
           "alt_preis": 15.46,
           "einheit": "Liter",
           "grundpreis": 1.3,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bud",
+          "marke": "Anheuser Busch",
+          "haendler": [
+            "METRO"
+          ],
+          "preis": 12.99,
+          "alt_preis": 15.46,
+          "einheit": "Liter",
+          "grundpreis": 1.8,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -6460,6 +6460,62 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Bier",
+          "marke": "Jever",
+          "haendler": [
+            "EDEKA Foodservice"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.39,
+          "gueltig_von": "2026-11-30",
+          "gueltig_bis": "2026-12-31",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Jever",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-11-30",
+          "gueltig_bis": "2026-12-31",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Flensburger",
+          "haendler": [
+            "EDEKA Foodservice"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.67,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Flensburger",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.67,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Pilsner",
           "marke": "Radeberger Pilsner",
           "haendler": [
@@ -6499,62 +6555,6 @@
           "grundpreis": 1.39,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Jever",
-          "haendler": [
-            "EDEKA Foodservice"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.39,
-          "gueltig_von": "2026-11-30",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Jever",
-          "haendler": [
-            "Handelshof"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-11-30",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Flensburger",
-          "haendler": [
-            "EDEKA Foodservice"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.67,
-          "gueltig_von": "2026-12-16",
-          "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Flensburger",
-          "haendler": [
-            "Handelshof"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.67,
-          "gueltig_von": "2026-12-16",
-          "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
         },
         {
@@ -6656,20 +6656,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "Jever",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 11.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.2,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
@@ -6695,6 +6681,20 @@
           "grundpreis": 1.51,
           "gueltig_von": "2026-12-16",
           "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsener",
+          "marke": "Jever",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.2,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
         },
         {
@@ -6757,7 +6757,7 @@
           "produkt": "Bier",
           "marke": "Erdinger Brauhaus",
           "haendler": [
-            "EDEKA Foodservice"
+            "Handelshof"
           ],
           "preis": 12.49,
           "alt_preis": null,
@@ -6771,7 +6771,7 @@
           "produkt": "Bier",
           "marke": "Erdinger Brauhaus",
           "haendler": [
-            "Handelshof"
+            "EDEKA Foodservice"
           ],
           "preis": 12.49,
           "alt_preis": null,
@@ -7029,8 +7029,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbiere",
-          "marke": "Paulaner",
+          "produkt": "Premium Lager",
+          "marke": "Budweiser Budvar (CZ)",
           "haendler": [
             "REWE"
           ],
@@ -7043,8 +7043,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Lager",
-          "marke": "Budweiser Budvar (CZ)",
+          "produkt": "Weißbiere",
+          "marke": "Paulaner",
           "haendler": [
             "REWE"
           ],
@@ -7099,8 +7099,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Especial",
-          "marke": "San Miguel",
+          "produkt": "Weißbier",
+          "marke": "Erdinger Weißbräu",
           "haendler": [
             "trinkgut"
           ],
@@ -7113,8 +7113,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbier",
-          "marke": "Erdinger Weißbräu",
+          "produkt": "Especial",
+          "marke": "San Miguel",
           "haendler": [
             "trinkgut"
           ],
@@ -7163,7 +7163,7 @@
           "preis": 5.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 3.33,
+          "grundpreis": 3.03,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -7177,7 +7177,7 @@
           "preis": 5.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 3.03,
+          "grundpreis": 3.33,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -7281,20 +7281,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsner",
-          "marke": "Radeberger Pilsner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bier",
           "marke": "Jever",
           "haendler": [
@@ -7320,6 +7306,20 @@
           "grundpreis": 1.67,
           "gueltig_von": "2026-12-16",
           "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsner",
+          "marke": "Radeberger Pilsner",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
         },
         {
@@ -7351,20 +7351,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "Jever",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 11.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.2,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
@@ -7376,6 +7362,20 @@
           "grundpreis": 1.51,
           "gueltig_von": "2026-12-16",
           "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsener",
+          "marke": "Jever",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.2,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
         },
         {
@@ -7463,20 +7463,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Bud",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "METRO"
-          ],
-          "preis": 12.99,
-          "alt_preis": 15.46,
-          "einheit": "Liter",
-          "grundpreis": 1.8,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Hell",
           "marke": "Bayreuther Brauhaus",
           "haendler": [
@@ -7486,6 +7472,20 @@
           "alt_preis": 15.46,
           "einheit": "Liter",
           "grundpreis": 1.3,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bud",
+          "marke": "Anheuser Busch",
+          "haendler": [
+            "METRO"
+          ],
+          "preis": 12.99,
+          "alt_preis": 15.46,
+          "einheit": "Liter",
+          "grundpreis": 1.8,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -7603,20 +7603,6 @@
           "kategorie": "Vatertag"
         },
         {
-          "produkt": "Ur-Bock Hell",
-          "marke": "Einbecker Brauhaus",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.12,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bayrisch Hell",
           "marke": "Maximilian",
           "haendler": [
@@ -7626,6 +7612,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.4,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Ur-Bock Hell",
+          "marke": "Einbecker Brauhaus",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.12,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -8480,15 +8480,15 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Landbier",
-          "marke": "Pott's",
+          "produkt": "Premium Beer",
+          "marke": "Heineken",
           "haendler": [
             "REWE Dortmund"
           ],
           "preis": 14.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 2.27,
+          "grundpreis": 1.5,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -9119,20 +9119,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Bud",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "METRO"
-          ],
-          "preis": 12.99,
-          "alt_preis": 15.46,
-          "einheit": "Liter",
-          "grundpreis": 1.8,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Hell",
           "marke": "Bayreuther Brauhaus",
           "haendler": [
@@ -9142,6 +9128,20 @@
           "alt_preis": 15.46,
           "einheit": "Liter",
           "grundpreis": 1.3,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bud",
+          "marke": "Anheuser Busch",
+          "haendler": [
+            "METRO"
+          ],
+          "preis": 12.99,
+          "alt_preis": 15.46,
+          "einheit": "Liter",
+          "grundpreis": 1.8,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -9259,6 +9259,20 @@
           "kategorie": "Vatertag"
         },
         {
+          "produkt": "Kölsch",
+          "marke": "Privatbrauerei Gaffel",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.4,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Ur-Bock Hell",
           "marke": "Einbecker Brauhaus",
           "haendler": [
@@ -9275,20 +9289,6 @@
         {
           "produkt": "Bayrisch Hell",
           "marke": "Maximilian",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Kölsch",
-          "marke": "Privatbrauerei Gaffel",
           "haendler": [
             "trinkgut"
           ],
@@ -9814,34 +9814,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsner",
-          "marke": "Radeberger Pilsner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Alt",
-          "marke": "Schlösser",
-          "haendler": [
-            "REWE"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bier",
           "marke": "Jever",
           "haendler": [
@@ -9867,6 +9839,34 @@
           "grundpreis": 1.67,
           "gueltig_von": "2026-12-16",
           "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsner",
+          "marke": "Radeberger Pilsner",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Alt",
+          "marke": "Schlösser",
+          "haendler": [
+            "REWE"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
         },
         {
@@ -9926,20 +9926,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "Jever",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 11.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.2,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
@@ -9951,6 +9937,20 @@
           "grundpreis": 1.51,
           "gueltig_von": "2026-12-16",
           "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsener",
+          "marke": "Jever",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.2,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
         },
         {
@@ -10024,20 +10024,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Bud",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "METRO"
-          ],
-          "preis": 12.99,
-          "alt_preis": 15.46,
-          "einheit": "Liter",
-          "grundpreis": 1.8,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Hell",
           "marke": "Bayreuther Brauhaus",
           "haendler": [
@@ -10047,6 +10033,20 @@
           "alt_preis": 15.46,
           "einheit": "Liter",
           "grundpreis": 1.3,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bud",
+          "marke": "Anheuser Busch",
+          "haendler": [
+            "METRO"
+          ],
+          "preis": 12.99,
+          "alt_preis": 15.46,
+          "einheit": "Liter",
+          "grundpreis": 1.8,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -10150,6 +10150,20 @@
           "kategorie": "Vatertag"
         },
         {
+          "produkt": "Kölsch",
+          "marke": "Privatbrauerei Gaffel",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.4,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Ur-Bock Hell",
           "marke": "Einbecker Brauhaus",
           "haendler": [
@@ -10166,20 +10180,6 @@
         {
           "produkt": "Bayrisch Hell",
           "marke": "Maximilian",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Kölsch",
-          "marke": "Privatbrauerei Gaffel",
           "haendler": [
             "trinkgut"
           ],
@@ -10747,20 +10747,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsner",
-          "marke": "Radeberger Pilsner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bier",
           "marke": "Jever",
           "haendler": [
@@ -10786,6 +10772,20 @@
           "grundpreis": 1.67,
           "gueltig_von": "2026-12-16",
           "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsner",
+          "marke": "Radeberger Pilsner",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
         },
         {
@@ -10873,20 +10873,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "Jever",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 11.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.2,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
@@ -10898,6 +10884,20 @@
           "grundpreis": 1.51,
           "gueltig_von": "2026-12-16",
           "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsener",
+          "marke": "Jever",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.2,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
         },
         {
@@ -10985,20 +10985,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Bud",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "METRO"
-          ],
-          "preis": 12.99,
-          "alt_preis": 15.46,
-          "einheit": "Liter",
-          "grundpreis": 1.8,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Hell",
           "marke": "Bayreuther Brauhaus",
           "haendler": [
@@ -11008,6 +10994,20 @@
           "alt_preis": 15.46,
           "einheit": "Liter",
           "grundpreis": 1.3,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bud",
+          "marke": "Anheuser Busch",
+          "haendler": [
+            "METRO"
+          ],
+          "preis": 12.99,
+          "alt_preis": 15.46,
+          "einheit": "Liter",
+          "grundpreis": 1.8,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -11442,34 +11442,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsner",
-          "marke": "Radeberger Pilsner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Alt",
-          "marke": "Schlösser",
-          "haendler": [
-            "REWE"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bier",
           "marke": "Jever",
           "haendler": [
@@ -11495,6 +11467,34 @@
           "grundpreis": 1.67,
           "gueltig_von": "2026-12-16",
           "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsner",
+          "marke": "Radeberger Pilsner",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Alt",
+          "marke": "Schlösser",
+          "haendler": [
+            "REWE"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
         },
         {
@@ -11554,17 +11554,17 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Altbier",
-          "marke": "Diebels",
+          "produkt": "Bier",
+          "marke": "Krombacher",
           "haendler": [
-            "Kaufland"
+            "Handelshof"
           ],
           "preis": 11.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 1.2,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
+          "grundpreis": 1.51,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
         },
         {
@@ -11582,17 +11582,17 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Bier",
-          "marke": "Krombacher",
+          "produkt": "Premium Altbier",
+          "marke": "Diebels",
           "haendler": [
-            "Handelshof"
+            "Kaufland"
           ],
           "preis": 11.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 1.51,
-          "gueltig_von": "2026-12-16",
-          "gueltig_bis": "2026-12-24",
+          "grundpreis": 1.2,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
         },
         {
@@ -11666,20 +11666,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Bud",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "METRO"
-          ],
-          "preis": 12.99,
-          "alt_preis": 15.46,
-          "einheit": "Liter",
-          "grundpreis": 1.8,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Hell",
           "marke": "Bayreuther Brauhaus",
           "haendler": [
@@ -11689,6 +11675,20 @@
           "alt_preis": 15.46,
           "einheit": "Liter",
           "grundpreis": 1.3,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bud",
+          "marke": "Anheuser Busch",
+          "haendler": [
+            "METRO"
+          ],
+          "preis": 12.99,
+          "alt_preis": 15.46,
+          "einheit": "Liter",
+          "grundpreis": 1.8,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -12501,20 +12501,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsner",
-          "marke": "Radeberger Pilsner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bier",
           "marke": "Jever",
           "haendler": [
@@ -12540,6 +12526,20 @@
           "grundpreis": 1.67,
           "gueltig_von": "2026-12-16",
           "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsner",
+          "marke": "Radeberger Pilsner",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
         },
         {
@@ -12669,20 +12669,6 @@
           "kategorie": "Vatertag"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "Jever",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 11.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.2,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
@@ -12694,6 +12680,20 @@
           "grundpreis": 1.51,
           "gueltig_von": "2026-12-16",
           "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsener",
+          "marke": "Jever",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.2,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
         },
         {
@@ -13210,20 +13210,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsner",
-          "marke": "Radeberger Pilsner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bier",
           "marke": "Jever",
           "haendler": [
@@ -13249,6 +13235,20 @@
           "grundpreis": 1.67,
           "gueltig_von": "2026-12-16",
           "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsner",
+          "marke": "Radeberger Pilsner",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
         },
         {
@@ -13378,20 +13378,6 @@
           "kategorie": "Vatertag"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "Jever",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 11.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.2,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
@@ -13403,6 +13389,20 @@
           "grundpreis": 1.51,
           "gueltig_von": "2026-12-16",
           "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsener",
+          "marke": "Jever",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.2,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
         },
         {
@@ -14269,20 +14269,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Bud",
-          "marke": "Anheuser Busch",
-          "haendler": [
-            "METRO"
-          ],
-          "preis": 12.99,
-          "alt_preis": 15.46,
-          "einheit": "Liter",
-          "grundpreis": 1.8,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Hell",
           "marke": "Bayreuther Brauhaus",
           "haendler": [
@@ -14292,6 +14278,20 @@
           "alt_preis": 15.46,
           "einheit": "Liter",
           "grundpreis": 1.3,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bud",
+          "marke": "Anheuser Busch",
+          "haendler": [
+            "METRO"
+          ],
+          "preis": 12.99,
+          "alt_preis": 15.46,
+          "einheit": "Liter",
+          "grundpreis": 1.8,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
@@ -14950,6 +14950,34 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Bier",
+          "marke": "Jever",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-11-30",
+          "gueltig_bis": "2026-12-31",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Flensburger",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.67,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Pilsner",
           "marke": "Radeberger Pilsner",
           "haendler": [
@@ -14989,34 +15017,6 @@
           "grundpreis": 1.39,
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Jever",
-          "haendler": [
-            "Handelshof"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-11-30",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Flensburger",
-          "haendler": [
-            "Handelshof"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.67,
-          "gueltig_von": "2026-12-16",
-          "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
         },
         {
@@ -15118,20 +15118,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "Jever",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 11.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.2,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
@@ -15143,6 +15129,20 @@
           "grundpreis": 1.51,
           "gueltig_von": "2026-12-16",
           "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsener",
+          "marke": "Jever",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.2,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
         },
         {
@@ -15939,20 +15939,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsner",
-          "marke": "Radeberger Pilsner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bier",
           "marke": "Flensburger",
           "haendler": [
@@ -15964,6 +15950,20 @@
           "grundpreis": 1.67,
           "gueltig_von": "2026-12-16",
           "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsner",
+          "marke": "Radeberger Pilsner",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
         },
         {
@@ -16121,17 +16121,17 @@
           "kategorie": "Vatertag"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "Jever",
+          "produkt": "Bier",
+          "marke": "Krombacher",
           "haendler": [
-            "Kaufland"
+            "Handelshof"
           ],
           "preis": 11.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 1.2,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
+          "grundpreis": 1.51,
+          "gueltig_von": "2026-12-16",
+          "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
         }
       ]
@@ -16620,20 +16620,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsner",
-          "marke": "Radeberger Pilsner",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bier",
           "marke": "Jever",
           "haendler": [
@@ -16659,6 +16645,20 @@
           "grundpreis": 1.67,
           "gueltig_von": "2026-12-16",
           "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsner",
+          "marke": "Radeberger Pilsner",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
         },
         {
@@ -16704,6 +16704,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Pils",
+          "marke": "Krombacher",
+          "haendler": [
+            "Combi"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.39,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Premium Pilsener",
           "marke": "Brinkhoff's No. 1",
           "haendler": [
@@ -16730,20 +16744,6 @@
           "gueltig_von": "2026-12-13",
           "gueltig_bis": "2026-12-19",
           "kategorie": "Vatertag"
-        },
-        {
-          "produkt": "Pils",
-          "marke": "Krombacher",
-          "haendler": [
-            "Combi"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.39,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
         },
         {
           "produkt": "Frische-Fässchen",
@@ -16802,20 +16802,6 @@
           "kategorie": "Vatertag"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "Jever",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 11.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.2,
-          "gueltig_von": "2026-12-13",
-          "gueltig_bis": "2026-12-19",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
@@ -16827,6 +16813,20 @@
           "grundpreis": 1.51,
           "gueltig_von": "2026-12-16",
           "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsener",
+          "marke": "Jever",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.2,
+          "gueltig_von": "2026-12-13",
+          "gueltig_bis": "2026-12-19",
           "kategorie": "Bier"
         },
         {
