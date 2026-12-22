@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:30:47.049Z",
+  "generated_at": "2026-12-22T10:59:19.124Z",
   "source": "marktguru.de (inoffizielle API)",
   "query": "bier",
   "region_count": 20,
@@ -139,7 +139,7 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Malzgetränk",
+          "produkt": "Das Original",
           "marke": "Vitamalz",
           "haendler": [
             "REWE"
@@ -153,7 +153,7 @@
           "kategorie": "Alkoholfreies Bier"
         },
         {
-          "produkt": "Das Original",
+          "produkt": "Malzgetränk",
           "marke": "Vitamalz",
           "haendler": [
             "REWE"
@@ -293,6 +293,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Premium Beer",
+          "marke": "Heineken",
+          "haendler": [
+            "REWE"
+          ],
+          "preis": 4.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.52,
+          "gueltig_von": "2026-12-20",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Nastro Azzuro",
           "marke": "Peroni",
           "haendler": [
@@ -309,20 +323,6 @@
         {
           "produkt": "Nastro Azzurro",
           "marke": "Peroni",
-          "haendler": [
-            "REWE"
-          ],
-          "preis": 4.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.52,
-          "gueltig_von": "2026-12-20",
-          "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Premium Beer",
-          "marke": "Heineken",
           "haendler": [
             "REWE"
           ],
@@ -461,20 +461,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "REWE"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1,
-          "gueltig_von": "2026-12-20",
-          "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Kölsch",
           "marke": "Privatbrauerei Gaffel",
           "haendler": [
@@ -484,20 +470,6 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 2,
-          "gueltig_von": "2026-12-20",
-          "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "REWE"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
@@ -526,6 +498,34 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 2,
+          "gueltig_von": "2026-12-20",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Bitburger",
+          "haendler": [
+            "REWE"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1,
+          "gueltig_von": "2026-12-20",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Bitburger",
+          "haendler": [
+            "REWE"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
@@ -742,7 +742,7 @@
         },
         {
           "produkt": "Pilsener",
-          "marke": "Krombacher",
+          "marke": "Jever",
           "haendler": [
             "METRO"
           ],
@@ -756,7 +756,7 @@
         },
         {
           "produkt": "Pilsener",
-          "marke": "Jever",
+          "marke": "Krombacher",
           "haendler": [
             "METRO"
           ],
@@ -1156,8 +1156,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Nastro Azzurro",
-          "marke": "Peroni",
+          "produkt": "Premium Beer",
+          "marke": "Heineken",
           "haendler": [
             "REWE"
           ],
@@ -1170,8 +1170,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Beer",
-          "marke": "Heineken",
+          "produkt": "Nastro Azzurro",
+          "marke": "Peroni",
           "haendler": [
             "REWE"
           ],
@@ -1352,20 +1352,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "REWE"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1,
-          "gueltig_von": "2026-12-20",
-          "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Hell",
           "marke": "Schmackes",
           "haendler": [
@@ -1389,6 +1375,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 2,
+          "gueltig_von": "2026-12-20",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Bitburger",
+          "haendler": [
+            "REWE"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
@@ -1795,17 +1795,17 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Natur Radler",
-          "marke": "Gösser",
+          "produkt": "Hefe-Weißbier",
+          "marke": "Paulaner",
           "haendler": [
             "ALDI NORD"
           ],
           "preis": 0.79,
-          "alt_preis": 1.15,
+          "alt_preis": 1.19,
           "einheit": "Liter",
           "grundpreis": 1.58,
-          "gueltig_von": "2026-12-20",
-          "gueltig_bis": "2026-12-24",
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
         },
         {
@@ -1823,17 +1823,17 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Hefe-Weißbier",
-          "marke": "Paulaner",
+          "produkt": "Natur Radler",
+          "marke": "Gösser",
           "haendler": [
             "ALDI NORD"
           ],
           "preis": 0.79,
-          "alt_preis": 1.19,
+          "alt_preis": 1.15,
           "einheit": "Liter",
           "grundpreis": 1.58,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
+          "gueltig_von": "2026-12-20",
+          "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
         },
         {
@@ -1994,7 +1994,7 @@
           "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
-            "akzenta"
+            "boni Center"
           ],
           "preis": 3.99,
           "alt_preis": null,
@@ -2008,7 +2008,7 @@
           "produkt": "Bier",
           "marke": "Krombacher",
           "haendler": [
-            "boni Center"
+            "akzenta"
           ],
           "preis": 3.99,
           "alt_preis": null,
@@ -2117,8 +2117,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Nastro Azzurro",
-          "marke": "Peroni",
+          "produkt": "Premium Beer",
+          "marke": "Heineken",
           "haendler": [
             "REWE"
           ],
@@ -2131,8 +2131,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Beer",
-          "marke": "Heineken",
+          "produkt": "Nastro Azzurro",
+          "marke": "Peroni",
           "haendler": [
             "REWE"
           ],
@@ -2355,20 +2355,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "Veltins",
-          "haendler": [
-            "boni Center"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1,
-          "gueltig_von": "2026-12-20",
-          "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Pils",
           "marke": "Bitburger",
           "haendler": [
@@ -2397,8 +2383,22 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsner",
-          "marke": "Radeberger Pilsner",
+          "produkt": "Pilsener",
+          "marke": "Veltins",
+          "haendler": [
+            "boni Center"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1,
+          "gueltig_von": "2026-12-20",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsener",
+          "marke": "Jever",
           "haendler": [
             "REWE Dortmund"
           ],
@@ -2411,8 +2411,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "Jever",
+          "produkt": "Pilsner",
+          "marke": "Radeberger Pilsner",
           "haendler": [
             "REWE Dortmund"
           ],
@@ -2644,17 +2644,17 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Natur Radler",
-          "marke": "Gösser",
+          "produkt": "Hefe-Weißbier",
+          "marke": "Paulaner",
           "haendler": [
             "ALDI NORD"
           ],
           "preis": 0.79,
-          "alt_preis": 1.15,
+          "alt_preis": 1.19,
           "einheit": "Liter",
           "grundpreis": 1.58,
-          "gueltig_von": "2026-12-20",
-          "gueltig_bis": "2026-12-24",
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
         },
         {
@@ -2672,17 +2672,17 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Hefe-Weißbier",
-          "marke": "Paulaner",
+          "produkt": "Natur Radler",
+          "marke": "Gösser",
           "haendler": [
             "ALDI NORD"
           ],
           "preis": 0.79,
-          "alt_preis": 1.19,
+          "alt_preis": 1.15,
           "einheit": "Liter",
           "grundpreis": 1.58,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
+          "gueltig_von": "2026-12-20",
+          "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
         },
         {
@@ -2994,8 +2994,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Nastro Azzurro",
-          "marke": "Peroni",
+          "produkt": "Premium Beer",
+          "marke": "Heineken",
           "haendler": [
             "REWE"
           ],
@@ -3008,8 +3008,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Beer",
-          "marke": "Heineken",
+          "produkt": "Nastro Azzurro",
+          "marke": "Peroni",
           "haendler": [
             "REWE"
           ],
@@ -3232,20 +3232,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "REWE"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1,
-          "gueltig_von": "2026-12-20",
-          "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Hell",
           "marke": "Schmackes",
           "haendler": [
@@ -3277,6 +3263,20 @@
           "produkt": "Pils",
           "marke": "Bitburger",
           "haendler": [
+            "REWE"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1,
+          "gueltig_von": "2026-12-20",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Bitburger",
+          "haendler": [
             "REWE Dortmund"
           ],
           "preis": 9.99,
@@ -3316,8 +3316,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsner",
-          "marke": "Radeberger Pilsner",
+          "produkt": "Pilsener",
+          "marke": "Jever",
           "haendler": [
             "REWE Dortmund"
           ],
@@ -3330,8 +3330,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "Jever",
+          "produkt": "Pilsner",
+          "marke": "Radeberger Pilsner",
           "haendler": [
             "REWE Dortmund"
           ],
@@ -3563,8 +3563,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "König Pilsener",
+          "produkt": "Hell",
+          "marke": "Schmackes",
           "haendler": [
             "REWE Dortmund"
           ],
@@ -3577,8 +3577,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Hell",
-          "marke": "Schmackes",
+          "produkt": "Pilsener",
+          "marke": "König Pilsener",
           "haendler": [
             "REWE Dortmund"
           ],
@@ -3759,8 +3759,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Nastro Azzurro",
-          "marke": "Peroni",
+          "produkt": "Premium Beer",
+          "marke": "Heineken",
           "haendler": [
             "REWE"
           ],
@@ -3773,8 +3773,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Beer",
-          "marke": "Heineken",
+          "produkt": "Nastro Azzurro",
+          "marke": "Peroni",
           "haendler": [
             "REWE"
           ],
@@ -3969,8 +3969,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsner",
-          "marke": "Radeberger Pilsner",
+          "produkt": "Pilsener",
+          "marke": "Jever",
           "haendler": [
             "REWE Dortmund"
           ],
@@ -3983,8 +3983,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "Jever",
+          "produkt": "Pilsner",
+          "marke": "Radeberger Pilsner",
           "haendler": [
             "REWE Dortmund"
           ],
@@ -4342,17 +4342,17 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Natur Radler",
-          "marke": "Gösser",
+          "produkt": "Hefe-Weißbier",
+          "marke": "Paulaner",
           "haendler": [
             "ALDI NORD"
           ],
           "preis": 0.79,
-          "alt_preis": 1.15,
+          "alt_preis": 1.19,
           "einheit": "Liter",
           "grundpreis": 1.58,
-          "gueltig_von": "2026-12-20",
-          "gueltig_bis": "2026-12-24",
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
         },
         {
@@ -4370,17 +4370,17 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Hefe-Weißbier",
-          "marke": "Paulaner",
+          "produkt": "Natur Radler",
+          "marke": "Gösser",
           "haendler": [
             "ALDI NORD"
           ],
           "preis": 0.79,
-          "alt_preis": 1.19,
+          "alt_preis": 1.15,
           "einheit": "Liter",
           "grundpreis": 1.58,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
+          "gueltig_von": "2026-12-20",
+          "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
         },
         {
@@ -4650,8 +4650,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Nastro Azzurro",
-          "marke": "Peroni",
+          "produkt": "Premium Beer",
+          "marke": "Heineken",
           "haendler": [
             "REWE"
           ],
@@ -4664,8 +4664,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Beer",
-          "marke": "Heineken",
+          "produkt": "Nastro Azzurro",
+          "marke": "Peroni",
           "haendler": [
             "REWE"
           ],
@@ -4860,20 +4860,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "Veltins",
-          "haendler": [
-            "boni Center"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1,
-          "gueltig_von": "2026-12-20",
-          "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Pils",
           "marke": "Bitburger",
           "haendler": [
@@ -4888,8 +4874,22 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsner",
-          "marke": "Radeberger Pilsner",
+          "produkt": "Pilsener",
+          "marke": "Veltins",
+          "haendler": [
+            "boni Center"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1,
+          "gueltig_von": "2026-12-20",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsener",
+          "marke": "Jever",
           "haendler": [
             "REWE Dortmund"
           ],
@@ -4902,8 +4902,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "Jever",
+          "produkt": "Pilsner",
+          "marke": "Radeberger Pilsner",
           "haendler": [
             "REWE Dortmund"
           ],
@@ -5163,6 +5163,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Hefe-Weißbier",
+          "marke": "Paulaner",
+          "haendler": [
+            "ALDI NORD"
+          ],
+          "preis": 0.79,
+          "alt_preis": 1.19,
+          "einheit": "Liter",
+          "grundpreis": 1.58,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Münchner Hell",
           "marke": "Hacker-Pschorr",
           "haendler": [
@@ -5188,20 +5202,6 @@
           "grundpreis": 1.58,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Hefe-Weißbier",
-          "marke": "Paulaner",
-          "haendler": [
-            "ALDI NORD"
-          ],
-          "preis": 0.79,
-          "alt_preis": 1.19,
-          "einheit": "Liter",
-          "grundpreis": 1.58,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
         },
         {
@@ -5541,20 +5541,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Krombacher",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 10.49,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.05,
-          "gueltig_von": "2026-12-20",
-          "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Weizen Naturtrüb",
           "marke": "Schöfferhofer",
           "haendler": [
@@ -5564,6 +5550,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.91,
+          "gueltig_von": "2026-12-20",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Krombacher",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 10.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.05,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
@@ -5863,8 +5863,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Helles",
-          "marke": "Oberdorfer Helles",
+          "produkt": "Hell",
+          "marke": "Bayreuther Brauhaus",
           "haendler": [
             "Kaufland"
           ],
@@ -5877,8 +5877,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Hell",
-          "marke": "Bayreuther Brauhaus",
+          "produkt": "Helles",
+          "marke": "Oberdorfer Helles",
           "haendler": [
             "Kaufland"
           ],
@@ -6012,8 +6012,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "Veltins",
+          "produkt": "Pils",
+          "marke": "Beck's",
           "haendler": [
             "REWE"
           ],
@@ -6026,8 +6026,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Beck's",
+          "produkt": "Pilsener",
+          "marke": "Veltins",
           "haendler": [
             "REWE"
           ],
@@ -6051,6 +6051,20 @@
           "grundpreis": 1.39,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Hefe-Weißbier",
+          "marke": "Paulaner",
+          "haendler": [
+            "ALDI NORD"
+          ],
+          "preis": 0.79,
+          "alt_preis": 1.19,
+          "einheit": "Liter",
+          "grundpreis": 1.58,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
         },
         {
@@ -6079,20 +6093,6 @@
           "grundpreis": 1.58,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Hefe-Weißbier",
-          "marke": "Paulaner",
-          "haendler": [
-            "ALDI NORD"
-          ],
-          "preis": 0.79,
-          "alt_preis": 1.19,
-          "einheit": "Liter",
-          "grundpreis": 1.58,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
         },
         {
@@ -6516,20 +6516,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Krombacher",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 10.49,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.05,
-          "gueltig_von": "2026-12-20",
-          "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Weizen Naturtrüb",
           "marke": "Schöfferhofer",
           "haendler": [
@@ -6539,6 +6525,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.91,
+          "gueltig_von": "2026-12-20",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Krombacher",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 10.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.05,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
@@ -6917,7 +6917,7 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Das Original",
+          "produkt": "Malzgetränk",
           "marke": "Vitamalz",
           "haendler": [
             "REWE"
@@ -6931,7 +6931,7 @@
           "kategorie": "Alkoholfreies Bier"
         },
         {
-          "produkt": "Malzgetränk",
+          "produkt": "Das Original",
           "marke": "Vitamalz",
           "haendler": [
             "REWE"
@@ -7309,20 +7309,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Krombacher",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 10.49,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.05,
-          "gueltig_von": "2026-12-20",
-          "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Weizen Naturtrüb",
           "marke": "Schöfferhofer",
           "haendler": [
@@ -7332,6 +7318,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.91,
+          "gueltig_von": "2026-12-20",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Krombacher",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 10.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.05,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
@@ -7379,8 +7379,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
+          "produkt": "Kölsch",
+          "marke": "Sester",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -7393,8 +7393,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Kölsch",
-          "marke": "Sester",
+          "produkt": "Premium Pils",
+          "marke": "Bitburger",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -7631,8 +7631,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Helles",
-          "marke": "Oberdorfer Helles",
+          "produkt": "Hell",
+          "marke": "Bayreuther Brauhaus",
           "haendler": [
             "Kaufland"
           ],
@@ -7724,6 +7724,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Hefe-Weißbier",
+          "marke": "Paulaner",
+          "haendler": [
+            "ALDI NORD"
+          ],
+          "preis": 0.79,
+          "alt_preis": 1.19,
+          "einheit": "Liter",
+          "grundpreis": 1.58,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Münchner Hell",
           "marke": "Hacker-Pschorr",
           "haendler": [
@@ -7749,20 +7763,6 @@
           "grundpreis": 1.58,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Hefe-Weißbier",
-          "marke": "Paulaner",
-          "haendler": [
-            "ALDI NORD"
-          ],
-          "preis": 0.79,
-          "alt_preis": 1.19,
-          "einheit": "Liter",
-          "grundpreis": 1.58,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
         },
         {
@@ -7850,7 +7850,7 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Das Original",
+          "produkt": "Malzgetränk",
           "marke": "Vitamalz",
           "haendler": [
             "REWE"
@@ -7864,7 +7864,7 @@
           "kategorie": "Alkoholfreies Bier"
         },
         {
-          "produkt": "Malzgetränk",
+          "produkt": "Das Original",
           "marke": "Vitamalz",
           "haendler": [
             "REWE"
@@ -8354,20 +8354,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Krombacher",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 10.49,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.05,
-          "gueltig_von": "2026-12-20",
-          "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Weizen Naturtrüb",
           "marke": "Schöfferhofer",
           "haendler": [
@@ -8377,6 +8363,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.91,
+          "gueltig_von": "2026-12-20",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Krombacher",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 10.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.05,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
@@ -8615,7 +8615,7 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Das Original",
+          "produkt": "Malzgetränk",
           "marke": "Vitamalz",
           "haendler": [
             "REWE"
@@ -8629,7 +8629,7 @@
           "kategorie": "Alkoholfreies Bier"
         },
         {
-          "produkt": "Malzgetränk",
+          "produkt": "Das Original",
           "marke": "Vitamalz",
           "haendler": [
             "REWE"
@@ -8979,20 +8979,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Krombacher",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 10.49,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.05,
-          "gueltig_von": "2026-12-20",
-          "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Weizen Naturtrüb",
           "marke": "Schöfferhofer",
           "haendler": [
@@ -9002,6 +8988,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.91,
+          "gueltig_von": "2026-12-20",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Krombacher",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 10.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.05,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
@@ -9021,8 +9021,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
+          "produkt": "Kölsch",
+          "marke": "Sester",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -9035,8 +9035,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Kölsch",
-          "marke": "Sester",
+          "produkt": "Premium Pils",
+          "marke": "Bitburger",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -9245,8 +9245,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Helles",
-          "marke": "Oberdorfer Helles",
+          "produkt": "Hell",
+          "marke": "Bayreuther Brauhaus",
           "haendler": [
             "Kaufland"
           ],
@@ -9259,8 +9259,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Hell",
-          "marke": "Bayreuther Brauhaus",
+          "produkt": "Helles",
+          "marke": "Oberdorfer Helles",
           "haendler": [
             "Kaufland"
           ],
@@ -9464,7 +9464,7 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Das Original",
+          "produkt": "Malzgetränk",
           "marke": "Vitamalz",
           "haendler": [
             "REWE"
@@ -9478,7 +9478,7 @@
           "kategorie": "Alkoholfreies Bier"
         },
         {
-          "produkt": "Malzgetränk",
+          "produkt": "Das Original",
           "marke": "Vitamalz",
           "haendler": [
             "REWE"
@@ -9842,20 +9842,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Krombacher",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 10.49,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.05,
-          "gueltig_von": "2026-12-20",
-          "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Weizen Naturtrüb",
           "marke": "Schöfferhofer",
           "haendler": [
@@ -9865,6 +9851,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.91,
+          "gueltig_von": "2026-12-20",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Krombacher",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 10.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.05,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
@@ -10150,8 +10150,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Helles",
-          "marke": "Oberdorfer Helles",
+          "produkt": "Hell",
+          "marke": "Bayreuther Brauhaus",
           "haendler": [
             "Kaufland"
           ],
@@ -10164,8 +10164,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Hell",
-          "marke": "Bayreuther Brauhaus",
+          "produkt": "Helles",
+          "marke": "Oberdorfer Helles",
           "haendler": [
             "Kaufland"
           ],
@@ -10271,6 +10271,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Hefe-Weißbier",
+          "marke": "Paulaner",
+          "haendler": [
+            "ALDI NORD"
+          ],
+          "preis": 0.79,
+          "alt_preis": 1.19,
+          "einheit": "Liter",
+          "grundpreis": 1.58,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Münchner Hell",
           "marke": "Hacker-Pschorr",
           "haendler": [
@@ -10296,20 +10310,6 @@
           "grundpreis": 1.58,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Hefe-Weißbier",
-          "marke": "Paulaner",
-          "haendler": [
-            "ALDI NORD"
-          ],
-          "preis": 0.79,
-          "alt_preis": 1.19,
-          "einheit": "Liter",
-          "grundpreis": 1.58,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
         },
         {
@@ -10915,20 +10915,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Krombacher",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 10.49,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.05,
-          "gueltig_von": "2026-12-20",
-          "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Weizen Naturtrüb",
           "marke": "Schöfferhofer",
           "haendler": [
@@ -10938,6 +10924,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.91,
+          "gueltig_von": "2026-12-20",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Krombacher",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 10.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.05,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
@@ -11498,20 +11498,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Krombacher",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 10.49,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.05,
-          "gueltig_von": "2026-12-20",
-          "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Weizen Naturtrüb",
           "marke": "Schöfferhofer",
           "haendler": [
@@ -11521,6 +11507,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.91,
+          "gueltig_von": "2026-12-20",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Krombacher",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 10.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.05,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
@@ -11806,8 +11806,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Helles",
-          "marke": "Oberdorfer Helles",
+          "produkt": "Hell",
+          "marke": "Bayreuther Brauhaus",
           "haendler": [
             "Kaufland"
           ],
@@ -11820,8 +11820,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Hell",
-          "marke": "Bayreuther Brauhaus",
+          "produkt": "Helles",
+          "marke": "Oberdorfer Helles",
           "haendler": [
             "Kaufland"
           ],
@@ -11955,6 +11955,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Hefe-Weißbier",
+          "marke": "Paulaner",
+          "haendler": [
+            "ALDI NORD"
+          ],
+          "preis": 0.79,
+          "alt_preis": 1.19,
+          "einheit": "Liter",
+          "grundpreis": 1.58,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Münchner Hell",
           "marke": "Hacker-Pschorr",
           "haendler": [
@@ -11980,20 +11994,6 @@
           "grundpreis": 1.58,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Hefe-Weißbier",
-          "marke": "Paulaner",
-          "haendler": [
-            "ALDI NORD"
-          ],
-          "preis": 0.79,
-          "alt_preis": 1.19,
-          "einheit": "Liter",
-          "grundpreis": 1.58,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
         },
         {
@@ -12291,10 +12291,10 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Alkoholfrei Bier",
-          "marke": "Bitburger",
+          "produkt": "Nastro Azzurro",
+          "marke": "Peroni",
           "haendler": [
-            "Getränke Hoffmann"
+            "REWE Dortmund"
           ],
           "preis": 4.99,
           "alt_preis": null,
@@ -12302,7 +12302,7 @@
           "grundpreis": 2.52,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
-          "kategorie": "Alkoholfreies Bier"
+          "kategorie": "Bier"
         },
         {
           "produkt": "Premium Beer",
@@ -12319,10 +12319,10 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Nastro Azzurro",
-          "marke": "Peroni",
+          "produkt": "Alkoholfrei Bier",
+          "marke": "Bitburger",
           "haendler": [
-            "REWE Dortmund"
+            "Getränke Hoffmann"
           ],
           "preis": 4.99,
           "alt_preis": null,
@@ -12330,7 +12330,7 @@
           "grundpreis": 2.52,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
+          "kategorie": "Alkoholfreies Bier"
         },
         {
           "produkt": "Pilsener",
@@ -12585,20 +12585,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Krombacher",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 10.49,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.05,
-          "gueltig_von": "2026-12-20",
-          "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Weizen Naturtrüb",
           "marke": "Schöfferhofer",
           "haendler": [
@@ -12608,6 +12594,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.91,
+          "gueltig_von": "2026-12-20",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Krombacher",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 10.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.05,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
@@ -12832,6 +12832,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Hefe-Weißbier",
+          "marke": "Paulaner",
+          "haendler": [
+            "ALDI NORD"
+          ],
+          "preis": 0.79,
+          "alt_preis": 1.19,
+          "einheit": "Liter",
+          "grundpreis": 1.58,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Münchner Hell",
           "marke": "Hacker-Pschorr",
           "haendler": [
@@ -12857,20 +12871,6 @@
           "grundpreis": 1.58,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Hefe-Weißbier",
-          "marke": "Paulaner",
-          "haendler": [
-            "ALDI NORD"
-          ],
-          "preis": 0.79,
-          "alt_preis": 1.19,
-          "einheit": "Liter",
-          "grundpreis": 1.58,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
         },
         {
@@ -13168,8 +13168,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Beer",
-          "marke": "Heineken",
+          "produkt": "Nastro Azzurro",
+          "marke": "Peroni",
           "haendler": [
             "REWE Dortmund"
           ],
@@ -13182,8 +13182,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Nastro Azzurro",
-          "marke": "Peroni",
+          "produkt": "Premium Beer",
+          "marke": "Heineken",
           "haendler": [
             "REWE Dortmund"
           ],
@@ -13364,20 +13364,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Hell",
-          "marke": "Schmackes",
-          "haendler": [
-            "REWE"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.51,
-          "gueltig_von": "2026-12-20",
-          "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Kölsch",
           "marke": "Privatbrauerei Gaffel",
           "haendler": [
@@ -13406,6 +13392,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Hell",
+          "marke": "Schmackes",
+          "haendler": [
+            "REWE"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.51,
+          "gueltig_von": "2026-12-20",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Pils",
           "marke": "Bitburger",
           "haendler": [
@@ -13476,20 +13476,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Krombacher",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 10.49,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.05,
-          "gueltig_von": "2026-12-20",
-          "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Weizen Naturtrüb",
           "marke": "Schöfferhofer",
           "haendler": [
@@ -13499,6 +13485,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.91,
+          "gueltig_von": "2026-12-20",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Krombacher",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 10.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.05,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
@@ -13695,6 +13695,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Hefe-Weißbier",
+          "marke": "Paulaner",
+          "haendler": [
+            "ALDI NORD"
+          ],
+          "preis": 0.79,
+          "alt_preis": 1.19,
+          "einheit": "Liter",
+          "grundpreis": 1.58,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Münchner Hell",
           "marke": "Hacker-Pschorr",
           "haendler": [
@@ -13720,20 +13734,6 @@
           "grundpreis": 1.58,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Hefe-Weißbier",
-          "marke": "Paulaner",
-          "haendler": [
-            "ALDI NORD"
-          ],
-          "preis": 0.79,
-          "alt_preis": 1.19,
-          "einheit": "Liter",
-          "grundpreis": 1.58,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
         },
         {
@@ -14003,6 +14003,62 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Premium Beer",
+          "marke": "Heineken",
+          "haendler": [
+            "REWE"
+          ],
+          "preis": 4.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.52,
+          "gueltig_von": "2026-12-20",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Nastro Azzurro",
+          "marke": "Peroni",
+          "haendler": [
+            "REWE"
+          ],
+          "preis": 4.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.52,
+          "gueltig_von": "2026-12-20",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Beer",
+          "marke": "Heineken",
+          "haendler": [
+            "REWE Petz"
+          ],
+          "preis": 4.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.52,
+          "gueltig_von": "2026-12-20",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Nastro Azzurro",
+          "marke": "Peroni",
+          "haendler": [
+            "REWE Petz"
+          ],
+          "preis": 4.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.52,
+          "gueltig_von": "2026-12-20",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Alkoholfrei Bier",
           "marke": "Bitburger",
           "haendler": [
@@ -14015,62 +14071,6 @@
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
           "kategorie": "Alkoholfreies Bier"
-        },
-        {
-          "produkt": "Premium Beer",
-          "marke": "Heineken",
-          "haendler": [
-            "REWE"
-          ],
-          "preis": 4.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.52,
-          "gueltig_von": "2026-12-20",
-          "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Nastro Azzurro",
-          "marke": "Peroni",
-          "haendler": [
-            "REWE"
-          ],
-          "preis": 4.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.52,
-          "gueltig_von": "2026-12-20",
-          "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Premium Beer",
-          "marke": "Heineken",
-          "haendler": [
-            "REWE Petz"
-          ],
-          "preis": 4.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.52,
-          "gueltig_von": "2026-12-20",
-          "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Nastro Azzurro",
-          "marke": "Peroni",
-          "haendler": [
-            "REWE Petz"
-          ],
-          "preis": 4.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.52,
-          "gueltig_von": "2026-12-20",
-          "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
         },
         {
           "produkt": "Pilsener",
@@ -14255,20 +14255,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Hell",
-          "marke": "Schmackes",
-          "haendler": [
-            "REWE"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.51,
-          "gueltig_von": "2026-12-20",
-          "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Kölsch",
           "marke": "Privatbrauerei Gaffel",
           "haendler": [
@@ -14300,12 +14286,26 @@
           "produkt": "Hell",
           "marke": "Schmackes",
           "haendler": [
-            "REWE Petz"
+            "REWE"
           ],
           "preis": 9.99,
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.51,
+          "gueltig_von": "2026-12-20",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Kölsch",
+          "marke": "Privatbrauerei Gaffel",
+          "haendler": [
+            "REWE Petz"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
@@ -14325,15 +14325,15 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Kölsch",
-          "marke": "Privatbrauerei Gaffel",
+          "produkt": "Hell",
+          "marke": "Schmackes",
           "haendler": [
             "REWE Petz"
           ],
           "preis": 9.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 2,
+          "grundpreis": 1.51,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
@@ -14530,6 +14530,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Hefe-Weißbier",
+          "marke": "Paulaner",
+          "haendler": [
+            "ALDI NORD"
+          ],
+          "preis": 0.79,
+          "alt_preis": 1.19,
+          "einheit": "Liter",
+          "grundpreis": 1.58,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Münchner Hell",
           "marke": "Hacker-Pschorr",
           "haendler": [
@@ -14555,20 +14569,6 @@
           "grundpreis": 1.58,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Hefe-Weißbier",
-          "marke": "Paulaner",
-          "haendler": [
-            "ALDI NORD"
-          ],
-          "preis": 0.79,
-          "alt_preis": 1.19,
-          "einheit": "Liter",
-          "grundpreis": 1.58,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
         },
         {
@@ -14768,8 +14768,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Nastro Azzurro",
-          "marke": "Peroni",
+          "produkt": "Premium Beer",
+          "marke": "Heineken",
           "haendler": [
             "REWE"
           ],
@@ -14782,8 +14782,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Beer",
-          "marke": "Heineken",
+          "produkt": "Nastro Azzurro",
+          "marke": "Peroni",
           "haendler": [
             "REWE"
           ],
@@ -14964,20 +14964,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Krombacher",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 10.49,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.05,
-          "gueltig_von": "2026-12-20",
-          "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Weizen Naturtrüb",
           "marke": "Schöfferhofer",
           "haendler": [
@@ -14987,6 +14973,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.91,
+          "gueltig_von": "2026-12-20",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Krombacher",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 10.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.05,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
@@ -15230,8 +15230,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Helles",
-          "marke": "Oberdorfer Helles",
+          "produkt": "Hell",
+          "marke": "Bayreuther Brauhaus",
           "haendler": [
             "Kaufland"
           ],
@@ -15244,8 +15244,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Hell",
-          "marke": "Bayreuther Brauhaus",
+          "produkt": "Helles",
+          "marke": "Oberdorfer Helles",
           "haendler": [
             "Kaufland"
           ],
@@ -15365,6 +15365,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Hefe-Weißbier",
+          "marke": "Paulaner",
+          "haendler": [
+            "ALDI NORD"
+          ],
+          "preis": 0.79,
+          "alt_preis": 1.19,
+          "einheit": "Liter",
+          "grundpreis": 1.58,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Münchner Hell",
           "marke": "Hacker-Pschorr",
           "haendler": [
@@ -15390,20 +15404,6 @@
           "grundpreis": 1.58,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Hefe-Weißbier",
-          "marke": "Paulaner",
-          "haendler": [
-            "ALDI NORD"
-          ],
-          "preis": 0.79,
-          "alt_preis": 1.19,
-          "einheit": "Liter",
-          "grundpreis": 1.58,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
         },
         {
@@ -15701,10 +15701,10 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Alkoholfrei Bier",
-          "marke": "Bitburger",
+          "produkt": "Nastro Azzurro",
+          "marke": "Peroni",
           "haendler": [
-            "Getränke Hoffmann"
+            "REWE Dortmund"
           ],
           "preis": 4.99,
           "alt_preis": null,
@@ -15712,7 +15712,7 @@
           "grundpreis": 2.52,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
-          "kategorie": "Alkoholfreies Bier"
+          "kategorie": "Bier"
         },
         {
           "produkt": "Premium Beer",
@@ -15729,10 +15729,10 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Nastro Azzurro",
-          "marke": "Peroni",
+          "produkt": "Alkoholfrei Bier",
+          "marke": "Bitburger",
           "haendler": [
-            "REWE Dortmund"
+            "Getränke Hoffmann"
           ],
           "preis": 4.99,
           "alt_preis": null,
@@ -15740,7 +15740,7 @@
           "grundpreis": 2.52,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
+          "kategorie": "Alkoholfreies Bier"
         },
         {
           "produkt": "Pilsener",
@@ -16023,20 +16023,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Krombacher",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 10.49,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.05,
-          "gueltig_von": "2026-12-20",
-          "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Weizen Naturtrüb",
           "marke": "Schöfferhofer",
           "haendler": [
@@ -16046,6 +16032,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.91,
+          "gueltig_von": "2026-12-20",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Krombacher",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 10.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.05,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
@@ -16107,8 +16107,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "Veltins",
+          "produkt": "Premium Pils",
+          "marke": "Bitburger",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -16121,8 +16121,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
+          "produkt": "Pilsener",
+          "marke": "Veltins",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -16214,6 +16214,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Hefe-Weißbier",
+          "marke": "Paulaner",
+          "haendler": [
+            "ALDI NORD"
+          ],
+          "preis": 0.79,
+          "alt_preis": 1.19,
+          "einheit": "Liter",
+          "grundpreis": 1.58,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Münchner Hell",
           "marke": "Hacker-Pschorr",
           "haendler": [
@@ -16239,20 +16253,6 @@
           "grundpreis": 1.58,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Hefe-Weißbier",
-          "marke": "Paulaner",
-          "haendler": [
-            "ALDI NORD"
-          ],
-          "preis": 0.79,
-          "alt_preis": 1.19,
-          "einheit": "Liter",
-          "grundpreis": 1.58,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
         },
         {
@@ -16466,8 +16466,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Beer",
-          "marke": "Heineken",
+          "produkt": "Nastro Azzurro",
+          "marke": "Peroni",
           "haendler": [
             "REWE Dortmund"
           ],
@@ -16480,8 +16480,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Nastro Azzurro",
-          "marke": "Peroni",
+          "produkt": "Premium Beer",
+          "marke": "Heineken",
           "haendler": [
             "REWE Dortmund"
           ],
@@ -16732,20 +16732,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Krombacher",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 10.49,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.05,
-          "gueltig_von": "2026-12-20",
-          "gueltig_bis": "2026-12-24",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Weizen Naturtrüb",
           "marke": "Schöfferhofer",
           "haendler": [
@@ -16755,6 +16741,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.91,
+          "gueltig_von": "2026-12-20",
+          "gueltig_bis": "2026-12-24",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Krombacher",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 10.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.05,
           "gueltig_von": "2026-12-20",
           "gueltig_bis": "2026-12-24",
           "kategorie": "Bier"
@@ -16830,7 +16830,7 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
+          "produkt": "Premium-Pilsener",
           "marke": "Bitburger",
           "haendler": [
             "Netto Marken-Discount"
@@ -16844,7 +16844,7 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium-Pilsener",
+          "produkt": "Premium Pils",
           "marke": "Bitburger",
           "haendler": [
             "Netto Marken-Discount"
