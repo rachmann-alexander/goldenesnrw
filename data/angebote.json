@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T11:32:58.983Z",
+  "generated_at": "2026-12-31T11:55:49.514Z",
   "source": "marktguru.de (inoffizielle API)",
   "query": "bier",
   "region_count": 20,
-  "offer_count": 1778,
+  "offer_count": 1738,
   "regionen": [
     {
       "stadt": "Köln",
@@ -475,6 +475,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Pils",
+          "marke": "Beck's",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Premium Pils",
           "marke": "Bitburger",
           "haendler": [
@@ -489,34 +503,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pilsener",
-          "marke": "Beck's",
-          "haendler": [
-            "REWE"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Pilsener",
           "marke": "Beck's",
           "haendler": [
@@ -532,6 +518,20 @@
         },
         {
           "produkt": "Pils",
+          "marke": "Beck's",
+          "haendler": [
+            "REWE"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsener",
           "marke": "Beck's",
           "haendler": [
             "REWE"
@@ -574,20 +574,6 @@
         },
         {
           "produkt": "Bier",
-          "marke": "Beck's",
-          "haendler": [
-            "Handelshof"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.39,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-06",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
           "marke": "Jever",
           "haendler": [
             "Handelshof"
@@ -598,6 +584,20 @@
           "grundpreis": 1.1,
           "gueltig_von": "2026-11-30",
           "gueltig_bis": "2026-12-31",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Beck's",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.39,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-06",
           "kategorie": "Bier"
         },
         {
@@ -699,8 +699,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Alkoholfreies Malzgetränk",
-          "marke": "Vitamalz",
+          "produkt": "Fun Alkoholfrei",
+          "marke": "Jever",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -713,8 +713,8 @@
           "kategorie": "Alkoholfreies Bier"
         },
         {
-          "produkt": "Fun Alkoholfrei",
-          "marke": "Jever",
+          "produkt": "Alkoholfreies Malzgetränk",
+          "marke": "Vitamalz",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -859,7 +859,7 @@
       "plz": "40210",
       "lat": 51.2204,
       "lon": 6.7925,
-      "anzahl": 90,
+      "anzahl": 86,
       "angebote": [
         {
           "produkt": "Premium Pils",
@@ -887,34 +887,6 @@
           "grundpreis": 0.98,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.59,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.18,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.69,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.38,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
           "kategorie": "Bier"
         },
         {
@@ -974,8 +946,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsener",
-          "marke": "König Pilsener",
+          "produkt": "Premium Pils",
+          "marke": "Bitburger",
           "haendler": [
             "PENNY"
           ],
@@ -988,8 +960,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
+          "produkt": "Pilsener",
+          "marke": "König Pilsener",
           "haendler": [
             "PENNY"
           ],
@@ -1014,20 +986,6 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
-        },
-        {
-          "produkt": "Alkoholfreies Malzgetränk",
-          "marke": "Vitamalz",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.32,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Alkoholfreies Bier"
         },
         {
           "produkt": "Bierschinken",
@@ -1254,20 +1212,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils Partyfass",
-          "marke": "Bitburger",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 7.77,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.55,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Stubbi",
           "marke": "Bitburger",
           "haendler": [
@@ -1366,20 +1310,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Pils",
           "marke": "Beck's",
           "haendler": [
@@ -1389,6 +1319,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Pils",
+          "marke": "Bitburger",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.26,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
@@ -1465,20 +1409,6 @@
         },
         {
           "produkt": "Bier",
-          "marke": "Beck's",
-          "haendler": [
-            "Handelshof"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.39,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-06",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
           "marke": "Jever",
           "haendler": [
             "Handelshof"
@@ -1489,6 +1419,20 @@
           "grundpreis": 1.1,
           "gueltig_von": "2026-11-30",
           "gueltig_bis": "2026-12-31",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Beck's",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.39,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-06",
           "kategorie": "Bier"
         },
         {
@@ -1618,20 +1562,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Alkoholfreies Malzgetränk",
-          "marke": "Vitamalz",
-          "haendler": [
-            "Netto Marken-Discount"
-          ],
-          "preis": 11.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.2,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Alkoholfreies Bier"
-        },
-        {
           "produkt": "Fun Alkoholfrei",
           "marke": "Jever",
           "haendler": [
@@ -1662,6 +1592,20 @@
         {
           "produkt": "Fun Alkoholfrei",
           "marke": "Jever",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.2,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Alkoholfreies Bier"
+        },
+        {
+          "produkt": "Alkoholfreies Malzgetränk",
+          "marke": "Vitamalz",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -1700,6 +1644,62 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Vatertag"
+        },
+        {
+          "produkt": "Münchner Hell",
+          "marke": "Spaten",
+          "haendler": [
+            "METRO"
+          ],
+          "preis": 12.59,
+          "alt_preis": 14.98,
+          "einheit": "Liter",
+          "grundpreis": 1.26,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Vatertag"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Kulmbacher Mönchshof",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 12.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.3,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Weißbier",
+          "marke": "Erdinger Weißbräu",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 12.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.3,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Original Czech Lager Bier",
+          "marke": "Budweiser Budvar (CZ)",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.4,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
         }
       ]
     },
@@ -1708,7 +1708,7 @@
       "plz": "44137",
       "lat": 51.5142,
       "lon": 7.4653,
-      "anzahl": 104,
+      "anzahl": 100,
       "angebote": [
         {
           "produkt": "Premium Pils",
@@ -1736,34 +1736,6 @@
           "grundpreis": 0.98,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.59,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.18,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.69,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.38,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
           "kategorie": "Bier"
         },
         {
@@ -1840,7 +1812,7 @@
           "produkt": "Pils",
           "marke": "Krombacher",
           "haendler": [
-            "akzenta"
+            "boni Center"
           ],
           "preis": 0.79,
           "alt_preis": null,
@@ -1854,7 +1826,7 @@
           "produkt": "Pils",
           "marke": "Krombacher",
           "haendler": [
-            "boni Center"
+            "akzenta"
           ],
           "preis": 0.79,
           "alt_preis": null,
@@ -1933,20 +1905,6 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
-        },
-        {
-          "produkt": "Alkoholfreies Malzgetränk",
-          "marke": "Vitamalz",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.32,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Alkoholfreies Bier"
         },
         {
           "produkt": "Bierschinken",
@@ -2148,7 +2106,7 @@
           "produkt": "Bier",
           "marke": "Desperados",
           "haendler": [
-            "boni Center"
+            "REWE Dortmund"
           ],
           "preis": 4.99,
           "alt_preis": null,
@@ -2162,7 +2120,7 @@
           "produkt": "Bier",
           "marke": "Desperados",
           "haendler": [
-            "REWE Dortmund"
+            "boni Center"
           ],
           "preis": 4.99,
           "alt_preis": null,
@@ -2257,20 +2215,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils Partyfass",
-          "marke": "Bitburger",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 7.77,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.55,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Alkoholfreies Malzgetränk",
           "marke": "Goldmalz",
           "haendler": [
@@ -2299,8 +2243,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbier Hell",
-          "marke": "Erdinger Weißbräu",
+          "produkt": "Weißbier",
+          "marke": "Erdinger Brauhaus",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -2313,8 +2257,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbier",
-          "marke": "Erdinger Brauhaus",
+          "produkt": "Weißbier Hell",
+          "marke": "Erdinger Weißbräu",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -2397,20 +2341,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Pils",
           "marke": "Beck's",
           "haendler": [
@@ -2420,6 +2350,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Pils",
+          "marke": "Bitburger",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.26,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
@@ -2496,20 +2440,6 @@
         },
         {
           "produkt": "Bier",
-          "marke": "Beck's",
-          "haendler": [
-            "Handelshof"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.39,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-06",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
           "marke": "Jever",
           "haendler": [
             "Handelshof"
@@ -2520,6 +2450,20 @@
           "grundpreis": 1.1,
           "gueltig_von": "2026-11-30",
           "gueltig_bis": "2026-12-31",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Beck's",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.39,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-06",
           "kategorie": "Bier"
         },
         {
@@ -2549,6 +2493,62 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsener",
+          "marke": "Veltins",
+          "haendler": [
+            "REWE Dortmund"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsener",
+          "marke": "Dortmunder Kronen",
+          "haendler": [
+            "REWE Dortmund"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Vatertag"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "König Pilsener",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Beck's",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
         }
       ]
     },
@@ -2557,7 +2557,7 @@
       "plz": "45127",
       "lat": 51.4566,
       "lon": 7.0123,
-      "anzahl": 97,
+      "anzahl": 93,
       "angebote": [
         {
           "produkt": "Premium Pils",
@@ -2585,34 +2585,6 @@
           "grundpreis": 0.98,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.59,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.18,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.69,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.38,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
           "kategorie": "Bier"
         },
         {
@@ -2754,20 +2726,6 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
-        },
-        {
-          "produkt": "Alkoholfreies Malzgetränk",
-          "marke": "Vitamalz",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.32,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Alkoholfreies Bier"
         },
         {
           "produkt": "Bierschinken",
@@ -3047,20 +3005,6 @@
           "grundpreis": 0.7,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Premium Pils Partyfass",
-          "marke": "Bitburger",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 7.77,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.55,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
           "kategorie": "Bier"
         },
         {
@@ -3162,20 +3106,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Pils",
           "marke": "Beck's",
           "haendler": [
@@ -3185,6 +3115,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Pils",
+          "marke": "Bitburger",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.26,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
@@ -3261,16 +3205,16 @@
         },
         {
           "produkt": "Bier",
-          "marke": "Beck's",
+          "marke": "Jever",
           "haendler": [
-            "Handelshof"
+            "EDEKA Foodservice"
           ],
           "preis": 10.99,
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.39,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-06",
+          "gueltig_von": "2026-11-30",
+          "gueltig_bis": "2026-12-31",
           "kategorie": "Bier"
         },
         {
@@ -3289,16 +3233,16 @@
         },
         {
           "produkt": "Bier",
-          "marke": "Jever",
+          "marke": "Beck's",
           "haendler": [
-            "EDEKA Foodservice"
+            "Handelshof"
           ],
           "preis": 10.99,
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.39,
-          "gueltig_von": "2026-11-30",
-          "gueltig_bis": "2026-12-31",
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-06",
           "kategorie": "Bier"
         },
         {
@@ -3398,6 +3342,62 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Beck's",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Frische-Fässchen",
+          "marke": "Krombacher",
+          "haendler": [
+            "ALDI NORD"
+          ],
+          "preis": 10.99,
+          "alt_preis": 13.99,
+          "einheit": "Liter",
+          "grundpreis": 2.2,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Vatertag"
+        },
+        {
+          "produkt": "Premium Pilsener",
+          "marke": "Brinkhoff's No. 1",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 11.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.15,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Vatertag"
+        },
+        {
+          "produkt": "Pilsner",
+          "marke": "Radeberger Pilsner",
+          "haendler": [
+            "METRO"
+          ],
+          "preis": 11.99,
+          "alt_preis": 14.27,
+          "einheit": "Liter",
+          "grundpreis": 1.2,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
         }
       ]
     },
@@ -3406,7 +3406,7 @@
       "plz": "47051",
       "lat": 51.4316,
       "lon": 6.7626,
-      "anzahl": 89,
+      "anzahl": 85,
       "angebote": [
         {
           "produkt": "Premium Pils",
@@ -3434,34 +3434,6 @@
           "grundpreis": 0.98,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.59,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.18,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.69,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.38,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
           "kategorie": "Bier"
         },
         {
@@ -3561,20 +3533,6 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
-        },
-        {
-          "produkt": "Alkoholfreies Malzgetränk",
-          "marke": "Vitamalz",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.32,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Alkoholfreies Bier"
         },
         {
           "produkt": "Bierschinken",
@@ -3829,20 +3787,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils Partyfass",
-          "marke": "Bitburger",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 7.77,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.55,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Premium Pils",
           "marke": "Stauder",
           "haendler": [
@@ -3927,20 +3871,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Pils",
           "marke": "Beck's",
           "haendler": [
@@ -3950,6 +3880,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Pils",
+          "marke": "Bitburger",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.26,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
@@ -4012,20 +3956,6 @@
         },
         {
           "produkt": "Bier",
-          "marke": "Beck's",
-          "haendler": [
-            "Handelshof"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.39,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-06",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
           "marke": "Jever",
           "haendler": [
             "Handelshof"
@@ -4036,6 +3966,20 @@
           "grundpreis": 1.1,
           "gueltig_von": "2026-11-30",
           "gueltig_bis": "2026-12-31",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Beck's",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.39,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-06",
           "kategorie": "Bier"
         },
         {
@@ -4081,8 +4025,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Krombacher",
+          "produkt": "Premium Pils",
+          "marke": "Bitburger",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -4095,8 +4039,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
+          "produkt": "Pils",
+          "marke": "Krombacher",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -4207,8 +4151,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Alkoholfreies Malzgetränk",
-          "marke": "Vitamalz",
+          "produkt": "Fun Alkoholfrei",
+          "marke": "Jever",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -4221,8 +4165,8 @@
           "kategorie": "Alkoholfreies Bier"
         },
         {
-          "produkt": "Fun Alkoholfrei",
-          "marke": "Jever",
+          "produkt": "Alkoholfreies Malzgetränk",
+          "marke": "Vitamalz",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -4247,6 +4191,62 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
+        },
+        {
+          "produkt": "Alt",
+          "marke": "Bolten",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.82,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Vatertag"
+        },
+        {
+          "produkt": "Münchner Hell",
+          "marke": "Spaten",
+          "haendler": [
+            "METRO"
+          ],
+          "preis": 12.59,
+          "alt_preis": 14.98,
+          "einheit": "Liter",
+          "grundpreis": 1.26,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Vatertag"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Kulmbacher Mönchshof",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 12.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.3,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Weißbier",
+          "marke": "Erdinger Weißbräu",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 12.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.3,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
         }
       ]
     },
@@ -4255,7 +4255,7 @@
       "plz": "44787",
       "lat": 51.4818,
       "lon": 7.2162,
-      "anzahl": 95,
+      "anzahl": 91,
       "angebote": [
         {
           "produkt": "Premium Pils",
@@ -4283,34 +4283,6 @@
           "grundpreis": 0.98,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.59,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.18,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.69,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.38,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
           "kategorie": "Bier"
         },
         {
@@ -4466,20 +4438,6 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
-        },
-        {
-          "produkt": "Alkoholfreies Malzgetränk",
-          "marke": "Vitamalz",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.32,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Alkoholfreies Bier"
         },
         {
           "produkt": "Bierschinken",
@@ -4695,7 +4653,7 @@
           "produkt": "Bier",
           "marke": "Desperados",
           "haendler": [
-            "boni Center"
+            "REWE Dortmund"
           ],
           "preis": 4.99,
           "alt_preis": null,
@@ -4709,7 +4667,7 @@
           "produkt": "Bier",
           "marke": "Desperados",
           "haendler": [
-            "REWE Dortmund"
+            "boni Center"
           ],
           "preis": 4.99,
           "alt_preis": null,
@@ -4773,20 +4731,6 @@
           "grundpreis": 0.7,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Premium Pils Partyfass",
-          "marke": "Bitburger",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 7.77,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.55,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
           "kategorie": "Bier"
         },
         {
@@ -4888,20 +4832,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Pils",
           "marke": "Beck's",
           "haendler": [
@@ -4911,6 +4841,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Pils",
+          "marke": "Bitburger",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.26,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
@@ -4973,16 +4917,16 @@
         },
         {
           "produkt": "Bier",
-          "marke": "Beck's",
+          "marke": "Jever",
           "haendler": [
-            "Handelshof"
+            "EDEKA Foodservice"
           ],
           "preis": 10.99,
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.39,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-06",
+          "gueltig_von": "2026-11-30",
+          "gueltig_bis": "2026-12-31",
           "kategorie": "Bier"
         },
         {
@@ -5001,16 +4945,16 @@
         },
         {
           "produkt": "Bier",
-          "marke": "Jever",
+          "marke": "Beck's",
           "haendler": [
-            "EDEKA Foodservice"
+            "Handelshof"
           ],
           "preis": 10.99,
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.39,
-          "gueltig_von": "2026-11-30",
-          "gueltig_bis": "2026-12-31",
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-06",
           "kategorie": "Bier"
         },
         {
@@ -5096,6 +5040,62 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Beck's",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Frische-Fässchen",
+          "marke": "Krombacher",
+          "haendler": [
+            "ALDI NORD"
+          ],
+          "preis": 10.99,
+          "alt_preis": 13.99,
+          "einheit": "Liter",
+          "grundpreis": 2.2,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Vatertag"
+        },
+        {
+          "produkt": "Premium Pilsener",
+          "marke": "Brinkhoff's No. 1",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 11.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.15,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Vatertag"
+        },
+        {
+          "produkt": "Pilsner",
+          "marke": "Radeberger Pilsner",
+          "haendler": [
+            "METRO"
+          ],
+          "preis": 11.99,
+          "alt_preis": 14.27,
+          "einheit": "Liter",
+          "grundpreis": 1.2,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
         }
       ]
     },
@@ -5104,7 +5104,7 @@
       "plz": "42103",
       "lat": 51.2562,
       "lon": 7.1508,
-      "anzahl": 92,
+      "anzahl": 88,
       "angebote": [
         {
           "produkt": "5,0 Original Pils",
@@ -5136,20 +5136,6 @@
         },
         {
           "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.59,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.18,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
           "marke": "Krombacher",
           "haendler": [
             "PENNY"
@@ -5160,20 +5146,6 @@
           "grundpreis": 1.3,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.69,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.38,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
           "kategorie": "Bier"
         },
         {
@@ -5269,20 +5241,6 @@
           "preis": 0.79,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 1.39,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pilsener",
-          "marke": "König Pilsener",
-          "haendler": [
-            "PENNY"
-          ],
-          "preis": 0.79,
-          "alt_preis": null,
-          "einheit": "Liter",
           "grundpreis": 1.58,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
@@ -5291,6 +5249,20 @@
         {
           "produkt": "Premium Pils",
           "marke": "Bitburger",
+          "haendler": [
+            "PENNY"
+          ],
+          "preis": 0.79,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.39,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsener",
+          "marke": "König Pilsener",
           "haendler": [
             "PENNY"
           ],
@@ -5343,20 +5315,6 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
-        },
-        {
-          "produkt": "Alkoholfreies Malzgetränk",
-          "marke": "Vitamalz",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.32,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Alkoholfreies Bier"
         },
         {
           "produkt": "Bierschinken",
@@ -5597,20 +5555,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils Partyfass",
-          "marke": "Bitburger",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 7.77,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.55,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Premium Pils",
           "marke": "Stauder",
           "haendler": [
@@ -5737,20 +5681,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Pils",
           "marke": "Beck's",
           "haendler": [
@@ -5760,6 +5690,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Pils",
+          "marke": "Bitburger",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.26,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
@@ -5779,8 +5723,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
-          "marke": "Freiberger",
+          "produkt": "Pilsner",
+          "marke": "Radeberger Pilsner",
           "haendler": [
             "PENNY"
           ],
@@ -5793,8 +5737,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsner",
-          "marke": "Radeberger Pilsner",
+          "produkt": "Premium Pils",
+          "marke": "Freiberger",
           "haendler": [
             "PENNY"
           ],
@@ -5836,20 +5780,6 @@
         },
         {
           "produkt": "Bier",
-          "marke": "Beck's",
-          "haendler": [
-            "Handelshof"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.39,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-06",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
           "marke": "Jever",
           "haendler": [
             "Handelshof"
@@ -5860,6 +5790,20 @@
           "grundpreis": 1.1,
           "gueltig_von": "2026-11-30",
           "gueltig_bis": "2026-12-31",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Beck's",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.39,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-06",
           "kategorie": "Bier"
         },
         {
@@ -5945,6 +5889,62 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
+        },
+        {
+          "produkt": "Fun Alkoholfrei",
+          "marke": "Jever",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.2,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Alkoholfreies Bier"
+        },
+        {
+          "produkt": "Bayrisch Hell",
+          "marke": "Maximilian",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.82,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Alt",
+          "marke": "Bolten",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.82,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Vatertag"
+        },
+        {
+          "produkt": "Münchner Hell",
+          "marke": "Spaten",
+          "haendler": [
+            "METRO"
+          ],
+          "preis": 12.59,
+          "alt_preis": 14.98,
+          "einheit": "Liter",
+          "grundpreis": 1.26,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Vatertag"
         }
       ]
     },
@@ -6488,20 +6488,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Pils",
           "marke": "Beck's",
           "haendler": [
@@ -6511,6 +6497,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Pils",
+          "marke": "Bitburger",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.26,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
@@ -6531,20 +6531,6 @@
         },
         {
           "produkt": "Pils",
-          "marke": "Nörten-Hardenberger",
-          "haendler": [
-            "Netto Marken-Discount"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.01,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
           "marke": "Herforder",
           "haendler": [
             "Netto Marken-Discount"
@@ -6554,6 +6540,20 @@
           "einheit": "Liter",
           "grundpreis": 1.12,
           "gueltig_von": "2027-01-01",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Nörten-Hardenberger",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.01,
+          "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
         },
@@ -6631,7 +6631,7 @@
           "produkt": "Bier",
           "marke": "Beck's",
           "haendler": [
-            "Handelshof"
+            "EDEKA Foodservice"
           ],
           "preis": 10.99,
           "alt_preis": null,
@@ -6643,7 +6643,7 @@
         },
         {
           "produkt": "Bier",
-          "marke": "Beck's",
+          "marke": "Jever",
           "haendler": [
             "EDEKA Foodservice"
           ],
@@ -6651,8 +6651,8 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.39,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-06",
+          "gueltig_von": "2026-11-30",
+          "gueltig_bis": "2026-12-31",
           "kategorie": "Bier"
         },
         {
@@ -6671,16 +6671,16 @@
         },
         {
           "produkt": "Bier",
-          "marke": "Jever",
+          "marke": "Beck's",
           "haendler": [
-            "EDEKA Foodservice"
+            "Handelshof"
           ],
           "preis": 10.99,
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1.39,
-          "gueltig_von": "2026-11-30",
-          "gueltig_bis": "2026-12-31",
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-06",
           "kategorie": "Bier"
         },
         {
@@ -7211,20 +7211,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Pils",
           "marke": "Beck's",
           "haendler": [
@@ -7234,6 +7220,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Pils",
+          "marke": "Bitburger",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.26,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
@@ -7310,20 +7310,6 @@
         },
         {
           "produkt": "Bier",
-          "marke": "Beck's",
-          "haendler": [
-            "Handelshof"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.39,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-06",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
           "marke": "Jever",
           "haendler": [
             "Handelshof"
@@ -7334,6 +7320,20 @@
           "grundpreis": 1.1,
           "gueltig_von": "2026-11-30",
           "gueltig_bis": "2026-12-31",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Beck's",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.39,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-06",
           "kategorie": "Bier"
         },
         {
@@ -7435,8 +7435,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Alkoholfreies Malzgetränk",
-          "marke": "Vitamalz",
+          "produkt": "Fun Alkoholfrei",
+          "marke": "Jever",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -7449,8 +7449,8 @@
           "kategorie": "Alkoholfreies Bier"
         },
         {
-          "produkt": "Fun Alkoholfrei",
-          "marke": "Jever",
+          "produkt": "Alkoholfreies Malzgetränk",
+          "marke": "Vitamalz",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -8368,8 +8368,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Tyskie",
+          "produkt": "Original Münchner Hell",
+          "marke": "Paulaner",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -8382,8 +8382,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Original Münchner Hell",
-          "marke": "Paulaner",
+          "produkt": "Pils",
+          "marke": "Tyskie",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -8881,20 +8881,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Pils",
           "marke": "Beck's",
           "haendler": [
@@ -8904,6 +8890,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Pils",
+          "marke": "Bitburger",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.26,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
@@ -9063,8 +9063,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Alkoholfreies Malzgetränk",
-          "marke": "Vitamalz",
+          "produkt": "Fun Alkoholfrei",
+          "marke": "Jever",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -9077,8 +9077,8 @@
           "kategorie": "Alkoholfreies Bier"
         },
         {
-          "produkt": "Fun Alkoholfrei",
-          "marke": "Jever",
+          "produkt": "Alkoholfreies Malzgetränk",
+          "marke": "Vitamalz",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -9772,20 +9772,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Pils",
           "marke": "Beck's",
           "haendler": [
@@ -9795,6 +9781,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Pils",
+          "marke": "Bitburger",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.26,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
@@ -9857,20 +9857,6 @@
         },
         {
           "produkt": "Bier",
-          "marke": "Beck's",
-          "haendler": [
-            "Handelshof"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.39,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-06",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
           "marke": "Jever",
           "haendler": [
             "Handelshof"
@@ -9881,6 +9867,20 @@
           "grundpreis": 1.1,
           "gueltig_von": "2026-11-30",
           "gueltig_bis": "2026-12-31",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Beck's",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.39,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-06",
           "kategorie": "Bier"
         },
         {
@@ -9982,8 +9982,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Alkoholfreies Malzgetränk",
-          "marke": "Vitamalz",
+          "produkt": "Fun Alkoholfrei",
+          "marke": "Jever",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -9996,8 +9996,8 @@
           "kategorie": "Alkoholfreies Bier"
         },
         {
-          "produkt": "Fun Alkoholfrei",
-          "marke": "Jever",
+          "produkt": "Alkoholfreies Malzgetränk",
+          "marke": "Vitamalz",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -10691,20 +10691,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Pils",
           "marke": "Beck's",
           "haendler": [
@@ -10714,6 +10700,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Pils",
+          "marke": "Bitburger",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.26,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
@@ -10790,20 +10790,6 @@
         },
         {
           "produkt": "Bier",
-          "marke": "Beck's",
-          "haendler": [
-            "Handelshof"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.39,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-06",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
           "marke": "Jever",
           "haendler": [
             "EDEKA Foodservice"
@@ -10814,6 +10800,20 @@
           "grundpreis": 1.39,
           "gueltig_von": "2026-11-30",
           "gueltig_bis": "2026-12-31",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Beck's",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.39,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-06",
           "kategorie": "Bier"
         },
         {
@@ -11414,20 +11414,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Pils",
           "marke": "Beck's",
           "haendler": [
@@ -11437,6 +11423,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Pils",
+          "marke": "Bitburger",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.26,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
@@ -11499,20 +11499,6 @@
         },
         {
           "produkt": "Bier",
-          "marke": "Beck's",
-          "haendler": [
-            "Handelshof"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.39,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-06",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
           "marke": "Jever",
           "haendler": [
             "Handelshof"
@@ -11523,6 +11509,20 @@
           "grundpreis": 1.1,
           "gueltig_von": "2026-11-30",
           "gueltig_bis": "2026-12-31",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Beck's",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.39,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-06",
           "kategorie": "Bier"
         },
         {
@@ -11624,8 +11624,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Alkoholfreies Malzgetränk",
-          "marke": "Vitamalz",
+          "produkt": "Fun Alkoholfrei",
+          "marke": "Jever",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -11638,8 +11638,8 @@
           "kategorie": "Alkoholfreies Bier"
         },
         {
-          "produkt": "Fun Alkoholfrei",
-          "marke": "Jever",
+          "produkt": "Alkoholfreies Malzgetränk",
+          "marke": "Vitamalz",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -12266,7 +12266,7 @@
           "produkt": "Bier",
           "marke": "Desperados",
           "haendler": [
-            "boni Center"
+            "REWE Dortmund"
           ],
           "preis": 4.99,
           "alt_preis": null,
@@ -12280,7 +12280,7 @@
           "produkt": "Bier",
           "marke": "Desperados",
           "haendler": [
-            "REWE Dortmund"
+            "boni Center"
           ],
           "preis": 4.99,
           "alt_preis": null,
@@ -12305,8 +12305,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsner",
-          "marke": "Radeberger Pilsner",
+          "produkt": "Lager",
+          "marke": "Staropramen",
           "haendler": [
             "Getränke Hoffmann"
           ],
@@ -12319,8 +12319,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Lager",
-          "marke": "Staropramen",
+          "produkt": "Pilsner",
+          "marke": "Radeberger Pilsner",
           "haendler": [
             "Getränke Hoffmann"
           ],
@@ -12529,20 +12529,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Pils",
           "marke": "Beck's",
           "haendler": [
@@ -12552,6 +12538,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Pils",
+          "marke": "Bitburger",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.26,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
@@ -12614,20 +12614,6 @@
         },
         {
           "produkt": "Bier",
-          "marke": "Beck's",
-          "haendler": [
-            "Handelshof"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.39,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-06",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
           "marke": "Jever",
           "haendler": [
             "Handelshof"
@@ -12638,6 +12624,20 @@
           "grundpreis": 1.1,
           "gueltig_von": "2026-11-30",
           "gueltig_bis": "2026-12-31",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Beck's",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.39,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-06",
           "kategorie": "Bier"
         },
         {
@@ -12745,7 +12745,7 @@
       "plz": "59065",
       "lat": 51.6739,
       "lon": 7.815,
-      "anzahl": 83,
+      "anzahl": 79,
       "angebote": [
         {
           "produkt": "5,0 Original Pils",
@@ -12759,34 +12759,6 @@
           "grundpreis": 0.98,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.59,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.18,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.69,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.38,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
           "kategorie": "Bier"
         },
         {
@@ -12928,20 +12900,6 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
-        },
-        {
-          "produkt": "Alkoholfreies Malzgetränk",
-          "marke": "Vitamalz",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.32,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Alkoholfreies Bier"
         },
         {
           "produkt": "Bierschinken",
@@ -13154,20 +13112,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils Partyfass",
-          "marke": "Bitburger",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 7.77,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.55,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Alkoholfreies Malzgetränk",
           "marke": "Goldmalz",
           "haendler": [
@@ -13266,20 +13210,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Pils",
           "marke": "Beck's",
           "haendler": [
@@ -13289,6 +13219,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Pils",
+          "marke": "Bitburger",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.26,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
@@ -13365,20 +13309,6 @@
         },
         {
           "produkt": "Bier",
-          "marke": "Beck's",
-          "haendler": [
-            "Handelshof"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.39,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-06",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
           "marke": "Jever",
           "haendler": [
             "Handelshof"
@@ -13389,6 +13319,20 @@
           "grundpreis": 1.1,
           "gueltig_von": "2026-11-30",
           "gueltig_bis": "2026-12-31",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Beck's",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.39,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-06",
           "kategorie": "Bier"
         },
         {
@@ -13586,6 +13530,62 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
+        },
+        {
+          "produkt": "Büble Edelbräu",
+          "marke": "Allgäuer Brauhaus",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.4,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Weißbier",
+          "marke": "Franziskaner",
+          "haendler": [
+            "REWE"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.4,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Weißbier",
+          "marke": "Franziskaner",
+          "haendler": [
+            "REWE Dortmund"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.4,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Original Münchner Hell",
+          "marke": "Paulaner",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 13.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.4,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
         }
       ]
     },
@@ -13594,7 +13594,7 @@
       "plz": "57072",
       "lat": 50.8748,
       "lon": 8.0243,
-      "anzahl": 93,
+      "anzahl": 89,
       "angebote": [
         {
           "produkt": "Premium Pils",
@@ -13622,34 +13622,6 @@
           "grundpreis": 0.98,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.59,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.18,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.69,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.38,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
           "kategorie": "Bier"
         },
         {
@@ -13819,20 +13791,6 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
-        },
-        {
-          "produkt": "Alkoholfreies Malzgetränk",
-          "marke": "Vitamalz",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.32,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Alkoholfreies Bier"
         },
         {
           "produkt": "Bierschinken",
@@ -14017,8 +13975,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsner",
-          "marke": "Radeberger Pilsner",
+          "produkt": "Lager",
+          "marke": "Staropramen",
           "haendler": [
             "Getränke Hoffmann"
           ],
@@ -14031,8 +13989,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Lager",
-          "marke": "Staropramen",
+          "produkt": "Pilsner",
+          "marke": "Radeberger Pilsner",
           "haendler": [
             "Getränke Hoffmann"
           ],
@@ -14143,20 +14101,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils Partyfass",
-          "marke": "Bitburger",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 7.77,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.55,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Stubbi",
           "marke": "Bitburger",
           "haendler": [
@@ -14213,20 +14157,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Pils",
           "marke": "Beck's",
           "haendler": [
@@ -14236,6 +14166,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Pils",
+          "marke": "Bitburger",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.26,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
@@ -14409,6 +14353,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Fun Alkoholfrei",
+          "marke": "Jever",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.2,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Alkoholfreies Bier"
+        },
+        {
           "produkt": "Alkoholfreies Malzgetränk",
           "marke": "Vitamalz",
           "haendler": [
@@ -14423,18 +14381,60 @@
           "kategorie": "Alkoholfreies Bier"
         },
         {
-          "produkt": "Fun Alkoholfrei",
-          "marke": "Jever",
+          "produkt": "Münchner Hell",
+          "marke": "Spaten",
           "haendler": [
-            "Netto Marken-Discount"
+            "METRO"
           ],
-          "preis": 11.99,
-          "alt_preis": null,
+          "preis": 12.59,
+          "alt_preis": 14.98,
           "einheit": "Liter",
-          "grundpreis": 1.2,
+          "grundpreis": 1.26,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
-          "kategorie": "Alkoholfreies Bier"
+          "kategorie": "Vatertag"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Kulmbacher Mönchshof",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 12.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.3,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Weißbier",
+          "marke": "Erdinger Weißbräu",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 12.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.3,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Alt",
+          "marke": "Diebels",
+          "haendler": [
+            "Getränke Hoffmann"
+          ],
+          "preis": 12.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.3,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
         }
       ]
     },
@@ -14922,20 +14922,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Pils",
           "marke": "Beck's",
           "haendler": [
@@ -14945,6 +14931,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Pils",
+          "marke": "Bitburger",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.26,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
@@ -14965,20 +14965,6 @@
         },
         {
           "produkt": "Pils",
-          "marke": "Nörten-Hardenberger",
-          "haendler": [
-            "Netto Marken-Discount"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.01,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
           "marke": "Herforder",
           "haendler": [
             "Netto Marken-Discount"
@@ -14988,6 +14974,20 @@
           "einheit": "Liter",
           "grundpreis": 1.12,
           "gueltig_von": "2027-01-01",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Nörten-Hardenberger",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.01,
+          "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
         },
@@ -15021,20 +15021,6 @@
         },
         {
           "produkt": "Bier",
-          "marke": "Beck's",
-          "haendler": [
-            "Handelshof"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.39,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-06",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
           "marke": "Jever",
           "haendler": [
             "Handelshof"
@@ -15045,6 +15031,20 @@
           "grundpreis": 1.1,
           "gueltig_von": "2026-11-30",
           "gueltig_bis": "2026-12-31",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Beck's",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.39,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-06",
           "kategorie": "Bier"
         },
         {
@@ -15292,7 +15292,7 @@
       "plz": "45657",
       "lat": 51.6144,
       "lon": 7.1979,
-      "anzahl": 121,
+      "anzahl": 117,
       "angebote": [
         {
           "produkt": "5,0 Original Pils",
@@ -15306,34 +15306,6 @@
           "grundpreis": 0.98,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.59,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.18,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.69,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.38,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
           "kategorie": "Bier"
         },
         {
@@ -15489,20 +15461,6 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
-        },
-        {
-          "produkt": "Alkoholfreies Malzgetränk",
-          "marke": "Vitamalz",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.32,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Alkoholfreies Bier"
         },
         {
           "produkt": "Bierschinken",
@@ -15743,8 +15701,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsner",
-          "marke": "Radeberger Pilsner",
+          "produkt": "Lager",
+          "marke": "Staropramen",
           "haendler": [
             "Getränke Hoffmann"
           ],
@@ -15757,8 +15715,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Lager",
-          "marke": "Staropramen",
+          "produkt": "Pilsner",
+          "marke": "Radeberger Pilsner",
           "haendler": [
             "Getränke Hoffmann"
           ],
@@ -15869,20 +15827,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils Partyfass",
-          "marke": "Bitburger",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 7.77,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.55,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Premium Pils",
           "marke": "Stauder",
           "haendler": [
@@ -15925,8 +15869,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbier Hell",
-          "marke": "Erdinger Weißbräu",
+          "produkt": "Weißbier",
+          "marke": "Erdinger Brauhaus",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -15939,8 +15883,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbier",
-          "marke": "Erdinger Brauhaus",
+          "produkt": "Weißbier Hell",
+          "marke": "Erdinger Weißbräu",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -16023,20 +15967,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Pils",
           "marke": "Beck's",
           "haendler": [
@@ -16046,6 +15976,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 1,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Premium Pils",
+          "marke": "Bitburger",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.26,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
@@ -16133,6 +16077,62 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-06",
           "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pils",
+          "marke": "Krombacher",
+          "haendler": [
+            "REWE Dortmund"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.2,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsener",
+          "marke": "König Pilsener",
+          "haendler": [
+            "REWE Dortmund"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Pilsener",
+          "marke": "Veltins",
+          "haendler": [
+            "REWE Dortmund"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Weißbier",
+          "marke": "Oettinger",
+          "haendler": [
+            "Getränke Hoffmann"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.1,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
         }
       ]
     },
@@ -16141,7 +16141,7 @@
       "plz": "59821",
       "lat": 51.3963,
       "lon": 8.0631,
-      "anzahl": 98,
+      "anzahl": 94,
       "angebote": [
         {
           "produkt": "5,0 Original Pils",
@@ -16169,34 +16169,6 @@
           "grundpreis": 0.98,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
-          "marke": "Beck's",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.59,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.18,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.69,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.38,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
           "kategorie": "Bier"
         },
         {
@@ -16338,20 +16310,6 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
-        },
-        {
-          "produkt": "Alkoholfreies Malzgetränk",
-          "marke": "Vitamalz",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 0.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.32,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Alkoholfreies Bier"
         },
         {
           "produkt": "Bierschinken",
@@ -16578,20 +16536,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils Partyfass",
-          "marke": "Bitburger",
-          "haendler": [
-            "Thomas Philipps"
-          ],
-          "preis": 7.77,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.55,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2026-12-31",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Alkoholfreies Malzgetränk",
           "marke": "Goldmalz",
           "haendler": [
@@ -16620,8 +16564,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbier Hell",
-          "marke": "Erdinger Weißbräu",
+          "produkt": "Weißbier",
+          "marke": "Erdinger Brauhaus",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -16634,8 +16578,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Weißbier",
-          "marke": "Erdinger Brauhaus",
+          "produkt": "Weißbier Hell",
+          "marke": "Erdinger Weißbräu",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -16690,6 +16634,20 @@
           "kategorie": "Bier"
         },
         {
+          "produkt": "Pils",
+          "marke": "Beck's",
+          "haendler": [
+            "Kaufland"
+          ],
+          "preis": 9.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
           "produkt": "Premium Pils",
           "marke": "Bitburger",
           "haendler": [
@@ -16707,7 +16665,7 @@
           "produkt": "Pils",
           "marke": "Beck's",
           "haendler": [
-            "Kaufland"
+            "REWE Dortmund"
           ],
           "preis": 9.99,
           "alt_preis": null,
@@ -16719,15 +16677,15 @@
         },
         {
           "produkt": "Pils",
-          "marke": "Beck's",
+          "marke": "Herforder",
           "haendler": [
-            "REWE Dortmund"
+            "Netto Marken-Discount"
           ],
           "preis": 9.99,
           "alt_preis": null,
           "einheit": "Liter",
-          "grundpreis": 1,
-          "gueltig_von": "2026-12-27",
+          "grundpreis": 1.12,
+          "gueltig_von": "2027-01-01",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
         },
@@ -16756,20 +16714,6 @@
           "einheit": "Liter",
           "grundpreis": 1.01,
           "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Pils",
-          "marke": "Herforder",
-          "haendler": [
-            "Netto Marken-Discount"
-          ],
-          "preis": 9.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.12,
-          "gueltig_von": "2027-01-01",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
         },
@@ -16831,20 +16775,6 @@
         },
         {
           "produkt": "Bier",
-          "marke": "Beck's",
-          "haendler": [
-            "Handelshof"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.39,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-06",
-          "kategorie": "Bier"
-        },
-        {
-          "produkt": "Bier",
           "marke": "Jever",
           "haendler": [
             "Handelshof"
@@ -16855,6 +16785,20 @@
           "grundpreis": 1.1,
           "gueltig_von": "2026-11-30",
           "gueltig_bis": "2026-12-31",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Bier",
+          "marke": "Beck's",
+          "haendler": [
+            "Handelshof"
+          ],
+          "preis": 10.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.39,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-06",
           "kategorie": "Bier"
         },
         {
@@ -16982,6 +16926,62 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
+        },
+        {
+          "produkt": "Frische-Fässchen",
+          "marke": "Krombacher",
+          "haendler": [
+            "ALDI NORD"
+          ],
+          "preis": 10.99,
+          "alt_preis": 13.99,
+          "einheit": "Liter",
+          "grundpreis": 2.2,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Vatertag"
+        },
+        {
+          "produkt": "Premium Pilsener",
+          "marke": "Brinkhoff's No. 1",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 11.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.15,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Vatertag"
+        },
+        {
+          "produkt": "Fun Alkoholfrei",
+          "marke": "Jever",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.2,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Alkoholfreies Bier"
+        },
+        {
+          "produkt": "Fun Alkoholfrei",
+          "marke": "Jever",
+          "haendler": [
+            "Netto Marken-Discount"
+          ],
+          "preis": 11.99,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 1.2,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Alkoholfreies Bier"
         }
       ]
     }
