@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T12:10:18.447Z",
+  "generated_at": "2027-01-02T11:04:58.987Z",
   "source": "marktguru.de (inoffizielle API)",
   "query": "bier",
   "region_count": 20,
-  "offer_count": 1721,
+  "offer_count": 1731,
   "regionen": [
     {
       "stadt": "Köln",
@@ -307,20 +307,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "V+",
-          "marke": "Veltins",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 4.49,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.27,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Helles Lager",
           "marke": "Veltins",
           "haendler": [
@@ -330,6 +316,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 2.72,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "V+",
+          "marke": "Veltins",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 4.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.27,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
@@ -559,7 +559,7 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
+          "produkt": "Pilsener",
           "marke": "Beck's",
           "haendler": [
             "REWE"
@@ -573,7 +573,7 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pilsener",
+          "produkt": "Pils",
           "marke": "Beck's",
           "haendler": [
             "REWE"
@@ -859,7 +859,7 @@
       "plz": "40210",
       "lat": 51.2204,
       "lon": 6.7925,
-      "anzahl": 87,
+      "anzahl": 88,
       "angebote": [
         {
           "produkt": "Malztrunk",
@@ -929,6 +929,20 @@
           "grundpreis": 0.98,
           "gueltig_von": "2027-01-17",
           "gueltig_bis": "2027-01-23",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Svetlo Pivo",
+          "marke": "Jelen Pivo",
+          "haendler": [
+            "Thomas Philipps"
+          ],
+          "preis": 0.74,
+          "alt_preis": 0.94,
+          "einheit": "Liter",
+          "grundpreis": 1.48,
+          "gueltig_von": "2027-01-01",
+          "gueltig_bis": "2027-01-09",
           "kategorie": "Bier"
         },
         {
@@ -1686,20 +1700,6 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Vatertag"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Kulmbacher Mönchshof",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 12.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.3,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
         }
       ]
     },
@@ -1708,7 +1708,7 @@
       "plz": "44137",
       "lat": 51.5142,
       "lon": 7.4653,
-      "anzahl": 98,
+      "anzahl": 99,
       "angebote": [
         {
           "produkt": "Premium Pils",
@@ -1751,6 +1751,20 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Vatertag"
+        },
+        {
+          "produkt": "Svetlo Pivo",
+          "marke": "Jelen Pivo",
+          "haendler": [
+            "Thomas Philipps"
+          ],
+          "preis": 0.74,
+          "alt_preis": 0.94,
+          "einheit": "Liter",
+          "grundpreis": 1.48,
+          "gueltig_von": "2027-01-01",
+          "gueltig_bis": "2027-01-09",
+          "kategorie": "Bier"
         },
         {
           "produkt": "Pils",
@@ -1826,7 +1840,7 @@
           "produkt": "Pils",
           "marke": "Krombacher",
           "haendler": [
-            "REWE Dortmund"
+            "boni Center"
           ],
           "preis": 0.79,
           "alt_preis": null,
@@ -1840,7 +1854,7 @@
           "produkt": "Pils",
           "marke": "Krombacher",
           "haendler": [
-            "boni Center"
+            "REWE Dortmund"
           ],
           "preis": 0.79,
           "alt_preis": null,
@@ -2535,20 +2549,6 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
-        },
-        {
-          "produkt": "Frische-Fässchen",
-          "marke": "Krombacher",
-          "haendler": [
-            "ALDI NORD"
-          ],
-          "preis": 10.99,
-          "alt_preis": 13.99,
-          "einheit": "Liter",
-          "grundpreis": 2.2,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Vatertag"
         }
       ]
     },
@@ -2557,7 +2557,7 @@
       "plz": "45127",
       "lat": 51.4566,
       "lon": 7.0123,
-      "anzahl": 89,
+      "anzahl": 90,
       "angebote": [
         {
           "produkt": "Premium Pils",
@@ -2585,6 +2585,20 @@
           "grundpreis": 0.98,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Svetlo Pivo",
+          "marke": "Jelen Pivo",
+          "haendler": [
+            "Thomas Philipps"
+          ],
+          "preis": 0.74,
+          "alt_preis": 0.94,
+          "einheit": "Liter",
+          "grundpreis": 1.48,
+          "gueltig_von": "2027-01-01",
+          "gueltig_bis": "2027-01-09",
           "kategorie": "Bier"
         },
         {
@@ -3384,20 +3398,6 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Alkoholfreies Bier"
-        },
-        {
-          "produkt": "Bayrisch Hell",
-          "marke": "Maximilian",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 11.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.82,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
         }
       ]
     },
@@ -3406,7 +3406,7 @@
       "plz": "47051",
       "lat": 51.4316,
       "lon": 6.7626,
-      "anzahl": 86,
+      "anzahl": 87,
       "angebote": [
         {
           "produkt": "Malztrunk",
@@ -3476,6 +3476,20 @@
           "grundpreis": 0.98,
           "gueltig_von": "2027-01-17",
           "gueltig_bis": "2027-01-23",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Svetlo Pivo",
+          "marke": "Jelen Pivo",
+          "haendler": [
+            "Thomas Philipps"
+          ],
+          "preis": 0.74,
+          "alt_preis": 0.94,
+          "einheit": "Liter",
+          "grundpreis": 1.48,
+          "gueltig_von": "2027-01-01",
+          "gueltig_bis": "2027-01-09",
           "kategorie": "Bier"
         },
         {
@@ -4053,8 +4067,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Premium Pils",
-          "marke": "Bitburger",
+          "produkt": "Pils",
+          "marke": "Krombacher",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -4067,8 +4081,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Krombacher",
+          "produkt": "Premium Pils",
+          "marke": "Bitburger",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -4233,20 +4247,6 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Vatertag"
-        },
-        {
-          "produkt": "Münchner Hell",
-          "marke": "Spaten",
-          "haendler": [
-            "METRO"
-          ],
-          "preis": 12.59,
-          "alt_preis": 14.98,
-          "einheit": "Liter",
-          "grundpreis": 1.26,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Vatertag"
         }
       ]
     },
@@ -4255,7 +4255,7 @@
       "plz": "44787",
       "lat": 51.4818,
       "lon": 7.2162,
-      "anzahl": 87,
+      "anzahl": 88,
       "angebote": [
         {
           "produkt": "Premium Pils",
@@ -4283,6 +4283,20 @@
           "grundpreis": 0.98,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Svetlo Pivo",
+          "marke": "Jelen Pivo",
+          "haendler": [
+            "Thomas Philipps"
+          ],
+          "preis": 0.74,
+          "alt_preis": 0.94,
+          "einheit": "Liter",
+          "grundpreis": 1.48,
+          "gueltig_von": "2027-01-01",
+          "gueltig_bis": "2027-01-09",
           "kategorie": "Bier"
         },
         {
@@ -4345,7 +4359,7 @@
           "produkt": "Pils",
           "marke": "Krombacher",
           "haendler": [
-            "REWE Dortmund"
+            "boni Center"
           ],
           "preis": 0.79,
           "alt_preis": null,
@@ -4359,7 +4373,7 @@
           "produkt": "Pils",
           "marke": "Krombacher",
           "haendler": [
-            "boni Center"
+            "REWE Dortmund"
           ],
           "preis": 0.79,
           "alt_preis": null,
@@ -4580,20 +4594,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "V+",
-          "marke": "Veltins",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 4.49,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.27,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Helles Lager",
           "marke": "Veltins",
           "haendler": [
@@ -4603,6 +4603,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 2.72,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "V+",
+          "marke": "Veltins",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 4.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.27,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
@@ -5082,20 +5096,6 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Alkoholfreies Bier"
-        },
-        {
-          "produkt": "Bayrisch Hell",
-          "marke": "Maximilian",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 11.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.82,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
         }
       ]
     },
@@ -5104,7 +5104,7 @@
       "plz": "42103",
       "lat": 51.2562,
       "lon": 7.1508,
-      "anzahl": 86,
+      "anzahl": 87,
       "angebote": [
         {
           "produkt": "5,0 Original Pils",
@@ -5161,6 +5161,20 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Vatertag"
+        },
+        {
+          "produkt": "Svetlo Pivo",
+          "marke": "Jelen Pivo",
+          "haendler": [
+            "Thomas Philipps"
+          ],
+          "preis": 0.74,
+          "alt_preis": 0.94,
+          "einheit": "Liter",
+          "grundpreis": 1.48,
+          "gueltig_von": "2027-01-01",
+          "gueltig_bis": "2027-01-09",
+          "kategorie": "Bier"
         },
         {
           "produkt": "Pils",
@@ -5931,20 +5945,6 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Vatertag"
-        },
-        {
-          "produkt": "Bier",
-          "marke": "Kulmbacher Mönchshof",
-          "haendler": [
-            "Kaufland"
-          ],
-          "preis": 12.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.3,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
         }
       ]
     },
@@ -5970,10 +5970,10 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Regenten",
+          "produkt": "5,0 Original Pils",
+          "marke": "Oettinger",
           "haendler": [
-            "Combi"
+            "PENNY"
           ],
           "preis": 0.49,
           "alt_preis": null,
@@ -5984,10 +5984,10 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "5,0 Original Pils",
-          "marke": "Oettinger",
+          "produkt": "Pils",
+          "marke": "Regenten",
           "haendler": [
-            "PENNY"
+            "Combi"
           ],
           "preis": 0.49,
           "alt_preis": null,
@@ -6292,20 +6292,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "V+",
-          "marke": "Veltins",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 4.49,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.27,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Helles Lager",
           "marke": "Veltins",
           "haendler": [
@@ -6315,6 +6301,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 2.72,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "V+",
+          "marke": "Veltins",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 4.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.27,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
@@ -8368,8 +8368,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Original Münchner Hell",
-          "marke": "Paulaner",
+          "produkt": "Pils",
+          "marke": "Tyskie",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -8382,8 +8382,8 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Tyskie",
+          "produkt": "Original Münchner Hell",
+          "marke": "Paulaner",
           "haendler": [
             "Netto Marken-Discount"
           ],
@@ -11288,20 +11288,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "V+",
-          "marke": "Veltins",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 4.49,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.27,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Helles Lager",
           "marke": "Veltins",
           "haendler": [
@@ -11311,6 +11297,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 2.72,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "V+",
+          "marke": "Veltins",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 4.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.27,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
@@ -11972,7 +11972,7 @@
           "produkt": "Pils",
           "marke": "Krombacher",
           "haendler": [
-            "REWE Dortmund"
+            "boni Center"
           ],
           "preis": 0.79,
           "alt_preis": null,
@@ -11986,7 +11986,7 @@
           "produkt": "Pils",
           "marke": "Krombacher",
           "haendler": [
-            "boni Center"
+            "REWE Dortmund"
           ],
           "preis": 0.79,
           "alt_preis": null,
@@ -12207,20 +12207,6 @@
           "kategorie": "Alkoholfreies Bier"
         },
         {
-          "produkt": "V+",
-          "marke": "Veltins",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 4.49,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.27,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Helles Lager",
           "marke": "Veltins",
           "haendler": [
@@ -12230,6 +12216,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 2.72,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "V+",
+          "marke": "Veltins",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 4.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.27,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
@@ -12745,7 +12745,7 @@
       "plz": "59065",
       "lat": 51.6739,
       "lon": 7.815,
-      "anzahl": 77,
+      "anzahl": 78,
       "angebote": [
         {
           "produkt": "5,0 Original Pils",
@@ -12774,6 +12774,20 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Vatertag"
+        },
+        {
+          "produkt": "Svetlo Pivo",
+          "marke": "Jelen Pivo",
+          "haendler": [
+            "Thomas Philipps"
+          ],
+          "preis": 0.74,
+          "alt_preis": 0.94,
+          "einheit": "Liter",
+          "grundpreis": 1.48,
+          "gueltig_von": "2027-01-01",
+          "gueltig_bis": "2027-01-09",
+          "kategorie": "Bier"
         },
         {
           "produkt": "Pils",
@@ -13000,20 +13014,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "V+",
-          "marke": "Veltins",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 4.49,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.27,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Helles Lager",
           "marke": "Veltins",
           "haendler": [
@@ -13023,6 +13023,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 2.72,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "V+",
+          "marke": "Veltins",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 4.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.27,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
@@ -13560,20 +13574,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Original Münchner Hell",
-          "marke": "Paulaner",
-          "haendler": [
-            "Netto Marken-Discount"
-          ],
-          "preis": 13.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.4,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Pils",
           "marke": "Tyskie",
           "haendler": [
@@ -13594,7 +13594,7 @@
       "plz": "57072",
       "lat": 50.8748,
       "lon": 8.0243,
-      "anzahl": 89,
+      "anzahl": 90,
       "angebote": [
         {
           "produkt": "Premium Pils",
@@ -13622,6 +13622,20 @@
           "grundpreis": 0.98,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "Svetlo Pivo",
+          "marke": "Jelen Pivo",
+          "haendler": [
+            "Thomas Philipps"
+          ],
+          "preis": 0.74,
+          "alt_preis": 0.94,
+          "einheit": "Liter",
+          "grundpreis": 1.48,
+          "gueltig_von": "2027-01-01",
+          "gueltig_bis": "2027-01-09",
           "kategorie": "Bier"
         },
         {
@@ -14421,20 +14435,6 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
-        },
-        {
-          "produkt": "Alt",
-          "marke": "Diebels",
-          "haendler": [
-            "Getränke Hoffmann"
-          ],
-          "preis": 12.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.3,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
         }
       ]
     },
@@ -14460,10 +14460,10 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "Pils",
-          "marke": "Regenten",
+          "produkt": "5,0 Original Pils",
+          "marke": "Oettinger",
           "haendler": [
-            "Combi"
+            "PENNY"
           ],
           "preis": 0.49,
           "alt_preis": null,
@@ -14474,10 +14474,10 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "5,0 Original Pils",
-          "marke": "Oettinger",
+          "produkt": "Pils",
+          "marke": "Regenten",
           "haendler": [
-            "PENNY"
+            "Combi"
           ],
           "preis": 0.49,
           "alt_preis": null,
@@ -15292,7 +15292,7 @@
       "plz": "45657",
       "lat": 51.6144,
       "lon": 7.1979,
-      "anzahl": 117,
+      "anzahl": 118,
       "angebote": [
         {
           "produkt": "5,0 Original Pils",
@@ -15321,6 +15321,20 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Vatertag"
+        },
+        {
+          "produkt": "Svetlo Pivo",
+          "marke": "Jelen Pivo",
+          "haendler": [
+            "Thomas Philipps"
+          ],
+          "preis": 0.74,
+          "alt_preis": 0.94,
+          "einheit": "Liter",
+          "grundpreis": 1.48,
+          "gueltig_von": "2027-01-01",
+          "gueltig_bis": "2027-01-09",
+          "kategorie": "Bier"
         },
         {
           "produkt": "Pils",
@@ -15617,20 +15631,6 @@
           "kategorie": "Alkoholfreies Bier"
         },
         {
-          "produkt": "V+",
-          "marke": "Veltins",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 4.49,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.27,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Helles Lager",
           "marke": "Veltins",
           "haendler": [
@@ -15640,6 +15640,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 2.72,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "V+",
+          "marke": "Veltins",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 4.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.27,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
@@ -16119,20 +16133,6 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
-        },
-        {
-          "produkt": "Weißbier",
-          "marke": "Oettinger",
-          "haendler": [
-            "Getränke Hoffmann"
-          ],
-          "preis": 10.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.1,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
         }
       ]
     },
@@ -16141,13 +16141,13 @@
       "plz": "59821",
       "lat": 51.3963,
       "lon": 8.0631,
-      "anzahl": 92,
+      "anzahl": 93,
       "angebote": [
         {
-          "produkt": "Pils",
-          "marke": "Regenten",
+          "produkt": "5,0 Original Pils",
+          "marke": "Oettinger",
           "haendler": [
-            "Combi"
+            "PENNY"
           ],
           "preis": 0.49,
           "alt_preis": null,
@@ -16158,10 +16158,10 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "5,0 Original Pils",
-          "marke": "Oettinger",
+          "produkt": "Pils",
+          "marke": "Regenten",
           "haendler": [
-            "PENNY"
+            "Combi"
           ],
           "preis": 0.49,
           "alt_preis": null,
@@ -16184,6 +16184,20 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Vatertag"
+        },
+        {
+          "produkt": "Svetlo Pivo",
+          "marke": "Jelen Pivo",
+          "haendler": [
+            "Thomas Philipps"
+          ],
+          "preis": 0.74,
+          "alt_preis": 0.94,
+          "einheit": "Liter",
+          "grundpreis": 1.48,
+          "gueltig_von": "2027-01-01",
+          "gueltig_bis": "2027-01-09",
+          "kategorie": "Bier"
         },
         {
           "produkt": "Pils",
@@ -16424,20 +16438,6 @@
           "kategorie": "Bier"
         },
         {
-          "produkt": "V+",
-          "marke": "Veltins",
-          "haendler": [
-            "trinkgut"
-          ],
-          "preis": 4.49,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 2.27,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Bier"
-        },
-        {
           "produkt": "Helles Lager",
           "marke": "Veltins",
           "haendler": [
@@ -16447,6 +16447,20 @@
           "alt_preis": null,
           "einheit": "Liter",
           "grundpreis": 2.72,
+          "gueltig_von": "2026-12-27",
+          "gueltig_bis": "2027-01-02",
+          "kategorie": "Bier"
+        },
+        {
+          "produkt": "V+",
+          "marke": "Veltins",
+          "haendler": [
+            "trinkgut"
+          ],
+          "preis": 4.49,
+          "alt_preis": null,
+          "einheit": "Liter",
+          "grundpreis": 2.27,
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Bier"
@@ -16940,20 +16954,6 @@
           "gueltig_von": "2026-12-27",
           "gueltig_bis": "2027-01-02",
           "kategorie": "Vatertag"
-        },
-        {
-          "produkt": "Fun Alkoholfrei",
-          "marke": "Jever",
-          "haendler": [
-            "Netto Marken-Discount"
-          ],
-          "preis": 11.99,
-          "alt_preis": null,
-          "einheit": "Liter",
-          "grundpreis": 1.2,
-          "gueltig_von": "2026-12-27",
-          "gueltig_bis": "2027-01-02",
-          "kategorie": "Alkoholfreies Bier"
         },
         {
           "produkt": "Fun Alkoholfrei",
